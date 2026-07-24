@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "platform": "tui",
+  "policy": {
+    "selection": "Persistent interactive applications runnable from immutable source with synthetic local data and no personal credentials or public network dependency.",
+    "safety": "Every configuration uses an isolated HOME. File and Git applications run in disposable fixture directories. API clients start without saved requests or credentials.",
+    "phases": [
+      "scan",
+      "fuzz"
+    ]
+  },
+  "reviews": [
+    {
+      "id": "bottom-tui",
+      "decision": "qualify",
+      "reason": "Persistent standalone system-monitor TUI; volatile metrics make it a useful signature-normalization stress target.",
+      "adapter": {
+        "tier": "A",
+        "setup": [
+          "cargo build --release --locked"
+        ],
+        "target": "./target/release/btm",
+        "tags": ["tui", "rust", "system-monitor", "volatile", "safe-local"]
+      }
+    },
+    {
+      "id": "bubbletea-tui",
+      "decision": "reject",
+      "reason": "TUI framework repository, not one stable end-user application; examples are corpus fixtures rather than OSS app targets."
+    },
+    {
+      "id": "codewhale-tui",
+      "decision": "reject",
+      "reason": "AI agent harness whose meaningful operation can execute tools and requires model/service configuration; unsafe for generic fuzzing."
+    },
+    {
+      "id": "deepseek-reasonix-tui",
+      "decision": "reject",
+      "reason": "AI coding agent requiring external model credentials and capable of source/tool mutation."
+    },
+    {
+      "id": "dive-tui",
+      "decision": "defer",
+      "reason": "Real persistent TUI, but it needs a Docker/OCI image source and currently the lab has no bounded Docker fixture lifecycle or cleanup adapter."
+    },
+    {
+      "id": "fx-tui",
+      "decision": "qualify",
+      "reason": "Persistent JSON browser with a deterministic local document fixture.",
+      "adapter": {
+        "tier": "A",
+        "setup": [
+          "mkdir -p .lab-bin .lab-fixture && go build -o .lab-bin/fx .",
+          "printf '%s\\n' '{\"users\":[{\"id\":1,\"name\":\"Ada\",\"active\":true},{\"id\":2,\"name\":\"Linus\",\"active\":false}],\"meta\":{\"count\":2,\"next\":null}}' > .lab-fixture/data.json"
+        ],
+        "target": "./.lab-bin/fx .lab-fixture/data.json",
+        "tags": ["tui", "go", "json", "fixture", "safe-local"]
+      }
+    },
+    {
+      "id": "gh-dash-tui",
+      "decision": "reject",
+      "reason": "Requires authenticated GitHub API state; the lab intentionally strips GitHub credentials and must not fuzz a real account."
+    },
+    {
+      "id": "goaccess-tui",
+      "decision": "defer",
+      "reason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter."
+    },
+    {
+      "id": "lipgloss-tui",
+      "decision": "reject",
+      "reason": "Terminal styling library, not an end-user application."
+    },
+    {
+      "id": "lnav-tui",
+      "decision": "defer",
+      "reason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter."
+    },
+    {
+      "id": "nnn-tui",
+      "decision": "qualify",
+      "reason": "Persistent local file manager with a disposable directory tree.",
+      "adapter": {
+        "tier": "A",
+        "setup": [
+          "make -j2",
+          "mkdir -p .lab-fixture/docs .lab-fixture/src && printf 'alpha\\n' > .lab-fixture/docs/readme.txt && printf 'int main(void) { return 0; }\\n' > .lab-fixture/src/main.c && printf '\\n.reproit/\\n' > .lab-fixture/.gitignore"
+        ],
+        "workingDirectory": ".lab-fixture",
+        "target": "../nnn -d",
+        "tags": ["tui", "c", "file-manager", "fixture", "safe-local"]
+      }
+    },
+    {
+      "id": "oh-my-pi-tui",
+      "decision": "reject",
+      "reason": "AI coding agent with browser, LSP, subagent, and mutation capabilities; not safe for an unguided fuzz campaign."
+    },
+    {
+      "id": "oha-tui",
+      "decision": "defer",
+      "reason": "Interactive load generator requires a controlled loopback HTTP service and request-rate guard; the TUI harness has no auxiliary-service lifecycle yet."
+    },
+    {
+      "id": "openinterpreter-tui",
+      "decision": "reject",
+      "reason": "Model-backed coding agent capable of executing code; requires external configuration and is unsafe for generic fuzzing."
+    },
+    {
+      "id": "opentui-tui",
+      "decision": "reject",
+      "reason": "TUI framework/library repository rather than one stable end-user application."
+    },
+    {
+      "id": "posting-tui",
+      "decision": "qualify",
+      "reason": "Persistent API-client TUI; an empty isolated configuration exercises the UI without issuing a valid external request.",
+      "adapter": {
+        "tier": "B",
+        "setup": [
+          "uv sync --frozen --no-dev",
+          "mkdir -p .lab-fixture/home"
+        ],
+        "workingDirectory": ".lab-fixture",
+        "target": "../.venv/bin/posting",
+        "tags": ["tui", "python", "api-client", "empty-profile", "safe-local"]
+      }
+    },
+    {
+      "id": "ratatui-tui",
+      "decision": "reject",
+      "reason": "TUI framework repository; its examples belong in the deterministic fixture corpus, not the OSS application lab."
+    },
+    {
+      "id": "rich-tui",
+      "decision": "reject",
+      "reason": "Rendering library whose demos terminate; not a persistent interactive application."
+    },
+    {
+      "id": "superfile-tui",
+      "decision": "qualify",
+      "reason": "Persistent local file manager suitable for an isolated synthetic tree.",
+      "adapter": {
+        "tier": "A",
+        "setup": [
+          "mkdir -p .lab-bin .lab-fixture/docs .lab-fixture/media && go build -o .lab-bin/spf .",
+          "printf 'lab document\\n' > .lab-fixture/docs/notes.txt && printf 'not-real-media\\n' > .lab-fixture/media/sample.dat"
+        ],
+        "workingDirectory": ".lab-fixture",
+        "target": "../.lab-bin/spf",
+        "tags": ["tui", "go", "file-manager", "fixture", "safe-local"]
+      }
+    },
+    {
+      "id": "terminal-gui-tui",
+      "decision": "reject",
+      "reason": ".NET TUI toolkit and demo catalog, not one end-user application with a stable behavioral contract."
+    },
+    {
+      "id": "textual-tui",
+      "decision": "reject",
+      "reason": "Python TUI application framework; examples should be curated as corpus fixtures instead."
+    },
+    {
+      "id": "tig-tui",
+      "decision": "qualify",
+      "reason": "Persistent Git browser with a fully disposable repository fixture.",
+      "adapter": {
+        "tier": "A",
+        "setup": [
+          "make configure && ./configure && make -j2",
+          "git init .lab-fixture && git -C .lab-fixture config user.email lab@example.invalid && git -C .lab-fixture config user.name reproit-lab && printf 'first\\n' > .lab-fixture/story.txt && git -C .lab-fixture add story.txt && git -C .lab-fixture commit -m first && printf 'second\\n' >> .lab-fixture/story.txt && git -C .lab-fixture commit -am second && printf '\\n.reproit/\\n' >> .lab-fixture/.git/info/exclude"
+        ],
+        "workingDirectory": ".lab-fixture",
+        "target": "../src/tig --all",
+        "tags": ["tui", "c", "git", "fixture", "safe-local"]
+      }
+    },
+    {
+      "id": "witr-tui",
+      "decision": "reject",
+      "reason": "Short-lived diagnostic CLI/prompt around a user-supplied port or PID, not a persistent application state space."
+    },
+    {
+      "id": "wtf-tui",
+      "decision": "defer",
+      "reason": "Real dashboard TUI, but most modules contact external services and a verified local-only module configuration is required before fuzzing."
+    },
+    {
+      "id": "yazi-tui",
+      "decision": "qualify",
+      "reason": "Persistent production file manager with a disposable directory tree and no required service credentials.",
+      "adapter": {
+        "tier": "A",
+        "setup": [
+          "cargo build --release --locked",
+          "mkdir -p .lab-fixture/docs .lab-fixture/src && printf 'hello\\n' > .lab-fixture/docs/readme.txt && printf 'fn main() {}\\n' > .lab-fixture/src/main.rs"
+        ],
+        "workingDirectory": ".lab-fixture",
+        "target": "../target/release/yazi",
+        "tags": ["tui", "rust", "file-manager", "fixture", "safe-local"]
+      }
+    }
+  ]
+}

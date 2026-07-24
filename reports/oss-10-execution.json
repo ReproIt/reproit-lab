@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "campaign": "oss-10-qualified-execution",
+  "generatedDate": "2026-07-19",
+  "sourcePolicy": {
+    "preservedLocalArtifactsOnly": true,
+    "applicationsExecuted": false,
+    "evidenceOverwritten": false,
+    "abstainInterpretation": "No authoritative satisfaction or violation conclusion."
+  },
+  "summary": {
+    "targets": 10,
+    "scan": {
+      "completeTargets": 10,
+      "violationTargets": 1,
+      "abstainTargets": 9,
+      "issues": 1,
+      "screensScanned": 288,
+      "screensWithFindings": 1,
+      "evidence": {
+        "VIOLATION": 1,
+        "SATISFIED": 0,
+        "ABSTAIN": 42,
+        "evaluated": 43
+      }
+    },
+    "fuzz": {
+      "completeNoFindingTargets": 9,
+      "toolFailureTargets": 1,
+      "seedsRequested": 27,
+      "seedsRun": 27,
+      "evidence": {
+        "VIOLATION": 0,
+        "SATISFIED": 0,
+        "ABSTAIN": 106,
+        "evaluated": 106
+      }
+    },
+    "rootBatchEight": {
+      "targets": 8,
+      "targetIds": [
+        "vert-web",
+        "pokemon-cards-css-web",
+        "yazi-tui",
+        "fx-tui",
+        "superfile-tui",
+        "bottom-tui",
+        "tig-tui",
+        "posting-tui"
+      ],
+      "scanScreens": 259,
+      "scanIssues": 0,
+      "fuzzCompleteNoFindingTargets": 8,
+      "fuzzSeedsRequested": 24,
+      "fuzzSeedsRun": 24,
+      "fuzzEvidenceStatus": "ABSTAIN"
+    }
+  },
+  "targets": [
+    {
+      "id": "slidev-web",
+      "platform": "web",
+      "revision": "905b44baee64507bd332162f6d49cf76cc8d6ee0",
+      "cohort": "special-case",
+      "scan": {
+        "status": "finding_candidate",
+        "complete": true,
+        "exitCode": 1,
+        "screensScanned": 1,
+        "screensWithFindings": 1,
+        "issues": 1,
+        "evidenceStatus": "VIOLATION",
+        "evidence": {
+          "VIOLATION": 1,
+          "SATISFIED": 0,
+          "ABSTAIN": 2,
+          "evaluated": 3
+        },
+        "finding": {
+          "screen": "/",
+          "oracle": "blank-screen",
+          "classification": "specialist",
+          "detail": "The route rendered zero visible text nodes and zero tappable controls."
+        },
+        "normalizedPhaseEvidence": {
+          "status": "VIOLATION",
+          "counts": {
+            "VIOLATION": 1,
+            "SATISFIED": 0,
+            "ABSTAIN": 0
+          },
+          "note": "The normalized phase report omits two ABSTAIN evaluations present in stdout."
+        },
+        "sourceArtifacts": [
+          "artifacts/slidev-web/scan.stdout.log",
+          "artifacts/slidev-web/scan.stderr.log",
+          "artifacts/slidev-web/scan-valid.report.json"
+        ]
+      },
+      "fuzz": {
+        "status": "tool_failure",
+        "phaseCompleteReported": true,
+        "structuredOutcomePresent": false,
+        "exitCode": 1,
+        "failure": {
+          "kind": "tool",
+          "stage": "reproit_command",
+          "message": "jointly minimized causal capsule failed final clean confirmation"
+        },
+        "evidenceStatus": "unreported",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "found": null,
+        "seedsRequested": null,
+        "seedsRun": null,
+        "note": "An intermediate crash candidate exists, but failed confirmation is not a valid fuzz finding outcome.",
+        "sourceArtifacts": [
+          "artifacts/slidev-web/fuzz.stdout.log",
+          "artifacts/slidev-web/fuzz.stderr.log",
+          "artifacts/slidev-web/fuzz-valid.report.json",
+          "artifacts/slidev-web/evidence/findings/f85782a3b369/fuzz.md"
+        ]
+      }
+    },
+    {
+      "id": "nnn-tui",
+      "platform": "tui",
+      "revision": "458a1510a53b6a1faf3598576ef53e20a8c47153",
+      "cohort": "special-case",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 28,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/nnn-tui/scan.stdout.log",
+          "artifacts/nnn-tui/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/nnn-tui/fuzz.stdout.log",
+          "artifacts/nnn-tui/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "vert-web",
+      "platform": "web",
+      "revision": "e1c83ba4adf067c2ff60fa192e0cb029715d596a",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 5,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 28,
+          "evaluated": 28
+        },
+        "sourceArtifacts": [
+          "artifacts/vert-web/scan.stdout.log",
+          "artifacts/vert-web/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 76,
+          "evaluated": 76
+        },
+        "sourceArtifacts": [
+          "artifacts/vert-web/fuzz.stdout.log",
+          "artifacts/vert-web/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "pokemon-cards-css-web",
+      "platform": "web",
+      "revision": "acb1197633e749a1fba4412231db2f6581586d00",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 2,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 12,
+          "evaluated": 12
+        },
+        "sourceArtifacts": [
+          "artifacts/pokemon-cards-css-web/scan.stdout.log",
+          "artifacts/pokemon-cards-css-web/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 30,
+          "evaluated": 30
+        },
+        "sourceArtifacts": [
+          "artifacts/pokemon-cards-css-web/fuzz.stdout.log",
+          "artifacts/pokemon-cards-css-web/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "yazi-tui",
+      "platform": "tui",
+      "revision": "dbb0cc0d556d73935ebdc1e3d61a2a8aa27059d2",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 43,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/yazi-tui/scan.stdout.log",
+          "artifacts/yazi-tui/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/yazi-tui/fuzz.stdout.log",
+          "artifacts/yazi-tui/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "fx-tui",
+      "platform": "tui",
+      "revision": "bb2c34476500c3393fdc62d50ca5a2080e60bf06",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 56,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/fx-tui/scan.stdout.log",
+          "artifacts/fx-tui/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/fx-tui/fuzz.stdout.log",
+          "artifacts/fx-tui/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "superfile-tui",
+      "platform": "tui",
+      "revision": "b59636a9034bde4337a6d873f2a95c9cc509985f",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 43,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/superfile-tui/scan.stdout.log",
+          "artifacts/superfile-tui/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "note": "Seed 3 had one finding filtered by the configured oracle selection, then completed clean.",
+        "sourceArtifacts": [
+          "artifacts/superfile-tui/fuzz.stdout.log",
+          "artifacts/superfile-tui/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "bottom-tui",
+      "platform": "tui",
+      "revision": "eb9b027c0368faa1bd22a1f9a17860711a42af53",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 27,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/bottom-tui/scan.stdout.log",
+          "artifacts/bottom-tui/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/bottom-tui/fuzz.stdout.log",
+          "artifacts/bottom-tui/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "tig-tui",
+      "platform": "tui",
+      "revision": "1d81bbbfac967b552ab86e6e8449273c89d299e6",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 48,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/tig-tui/scan.stdout.log",
+          "artifacts/tig-tui/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/tig-tui/fuzz.stdout.log",
+          "artifacts/tig-tui/fuzz.stderr.log"
+        ]
+      }
+    },
+    {
+      "id": "posting-tui",
+      "platform": "tui",
+      "revision": "56703a11513e8e74e681b4f859f31945b71e746f",
+      "cohort": "root-batch-eight",
+      "scan": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "screensScanned": 35,
+        "screensWithFindings": 0,
+        "issues": 0,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/posting-tui/scan.stdout.log",
+          "artifacts/posting-tui/scan.stderr.log"
+        ]
+      },
+      "fuzz": {
+        "status": "complete_no_findings",
+        "complete": true,
+        "found": false,
+        "seedsRequested": 3,
+        "seedsRun": 3,
+        "evidenceStatus": "ABSTAIN",
+        "evidence": {
+          "VIOLATION": 0,
+          "SATISFIED": 0,
+          "ABSTAIN": 0,
+          "evaluated": 0
+        },
+        "sourceArtifacts": [
+          "artifacts/posting-tui/fuzz.stdout.log",
+          "artifacts/posting-tui/fuzz.stderr.log"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "reproit-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lab": "node src/lab.mjs",
+    "list": "node src/lab.mjs list",
+    "discover": "node src/discovery.mjs discover",
+    "import": "node src/discovery.mjs import",
+    "campaign:100": "node src/campaign100.mjs",
+    "review": "node src/review.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "cloud": "bash scripts/cloud-dogfood.sh"
+  }
+}

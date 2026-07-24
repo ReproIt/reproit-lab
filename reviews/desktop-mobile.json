@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": "targets.json",
+  "policy": {
+    "immutableRevisionRequired": true,
+    "destructiveFuzzingDefault": false,
+    "androidEmulatorJankOracles": "excluded",
+    "androidResetBetweenRuns": true,
+    "windowsResetBetweenRuns": true,
+    "credentialsAllowed": false,
+    "externalSideEffectsAllowed": false
+  },
+  "summary": {
+    "defer": 64,
+    "reject": 20
+  },
+  "reviews": [
+    {
+      "id": "alerter-android",
+      "decision": "defer",
+      "reason": "Small native Android sample app with many dialogs and transient UI states. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 1,
+      "qualificationPlan": {
+        "host": "macOS or Linux with Android SDK, JDK 17, adb, Appium, and a clean emulator",
+        "setup": [
+          "./gradlew --no-daemon :app:assembleDebug"
+        ],
+        "artifact": "app/build/outputs/apk/debug/app-debug.apk",
+        "launch": [
+          "adb install -r app/build/outputs/apk/debug/app-debug.apk"
+        ],
+        "reproit": "reproit scan --android --record",
+        "safety": [
+          "Reset app data before each run.",
+          "Exclude Android emulator-jank oracles."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "alt-sendme-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "anarlog-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "arnis-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "awesome-electron-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "awesome-tauri-tauri",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "bangumi-android",
+      "decision": "defer",
+      "reason": "Real Compose Android client with rich navigation; useful for semantics reconciliation. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 2,
+      "qualificationPlan": {
+        "host": "macOS or Linux with Android SDK, JDK 17, adb, Appium, and a clean emulator",
+        "setup": [
+          "./gradlew --no-daemon :app:assembleDebug"
+        ],
+        "artifact": "app/build/outputs/apk/debug/app-debug.apk",
+        "launch": [
+          "adb install -r app/build/outputs/apk/debug/app-debug.apk"
+        ],
+        "reproit": "reproit scan --android --record",
+        "safety": [
+          "Run logged out.",
+          "Do not fuzz authentication.",
+          "Exclude Android emulator-jank oracles."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "bloc-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "bongocat-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "cc-switch-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "clash-nyanpasu-tauri",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "researchDecision": "defer-unsafe"
+    },
+    {
+      "id": "clash-party-electron",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "researchDecision": "defer-unsafe"
+    },
+    {
+      "id": "dbx-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "deskreen-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "desktop-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "dev-sidecar-electron",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "researchDecision": "defer-unsafe"
+    },
+    {
+      "id": "devtoys-winui",
+      "decision": "defer",
+      "reason": "Large real Windows desktop product with diverse native controls and no account requirement. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 9,
+      "qualificationPlan": {
+        "host": "x86 Windows VM reached through black@zgx-5a09.local then strix; Visual Studio 2022 workloads from vs2022.vsconfig",
+        "setup": [
+          "init.cmd",
+          "build.cmd"
+        ],
+        "artifact": "Build output produced by the repository NUKE build",
+        "launch": [
+          "Launch the unpackaged DevToys executable from the build output"
+        ],
+        "reproit": "reproit scan --windows --record",
+        "safety": [
+          "Restore a clean VM snapshot before each campaign.",
+          "Keep file-writing tools inside a disposable directory."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "dio-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "electron-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "electron-react-boilerplate-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "ente-flutter",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "flame-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "flclash-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "flet-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "fluentui-system-icons-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "flutter-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "getx-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "gopeed-flutter",
+      "decision": "defer",
+      "reason": "Cross-platform Flutter download manager with substantial native control coverage. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 7,
+      "qualificationPlan": {
+        "host": "macOS with Flutter stable, Go, and repository bind-generation prerequisites",
+        "setup": [
+          "cd ui/flutter && flutter pub get"
+        ],
+        "artifact": "Flutter debug application; native Go binding must be built by the repository workflow",
+        "launch": [
+          "cd ui/flutter && flutter run -d macos --debug"
+        ],
+        "reproit": "reproit scan --flutter --record",
+        "safety": [
+          "Use an isolated HOME and empty download directory.",
+          "Serve test downloads only from localhost."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "gsy-github-app-flutter-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "hula-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "kap-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "kazumi-flutter",
+      "decision": "defer",
+      "reason": "Self-contained Flutter product with desktop and Android entry points. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 3,
+      "qualificationPlan": {
+        "host": "macOS with Flutter stable and Xcode command-line tools, or Android emulator",
+        "setup": [
+          "git submodule update --init --recursive",
+          "flutter pub get"
+        ],
+        "artifact": "Flutter debug application",
+        "launch": [
+          "flutter run -d macos --debug"
+        ],
+        "reproit": "reproit scan --flutter --record",
+        "safety": [
+          "Use an empty isolated HOME.",
+          "For Android, exclude emulator-jank oracles."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "lively-winui",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "localsend-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "lowdb-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "mahapps-metro-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "maui-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "microsoft-ui-xaml-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "moonlight-android-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "researchDecision": "defer-unsafe"
+    },
+    {
+      "id": "motrix-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "note-gen-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "nuclear-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "omi-flutter",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "opcode-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "open-source-ios-apps-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "pake-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "pakeplus-android-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "pakeplus-ios-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "pakeplus-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "pear-desktop-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "picgo-electron",
+      "decision": "defer",
+      "reason": "Moderate Electron/Vue application with settings, lists, dialogs, and tray behavior. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 4,
+      "qualificationPlan": {
+        "host": "macOS or Linux with Node 20 and corepack",
+        "setup": [
+          "corepack pnpm install --frozen-lockfile"
+        ],
+        "artifact": "Electron development application",
+        "launch": [
+          "corepack pnpm dev"
+        ],
+        "reproit": "reproit scan --electron --record",
+        "safety": [
+          "Use an isolated HOME.",
+          "Do not configure upload providers or credentials."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "pilipala-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "piliplus-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "pixez-flutter-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "pixiv-shaft-android",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "plain-app-android",
+      "decision": "defer",
+      "reason": "Modern Compose Multiplatform app with broad Android semantics and offline screens. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 8,
+      "qualificationPlan": {
+        "host": "macOS or Linux with Android SDK, JDK 17, adb, Appium, and a clean emulator",
+        "setup": [
+          "./gradlew --no-daemon :app:assembleDebug"
+        ],
+        "artifact": "app/build/outputs/apk/debug/app-debug.apk",
+        "launch": [
+          "adb install -r app/build/outputs/apk/debug/app-debug.apk"
+        ],
+        "reproit": "reproit scan --android --record",
+        "safety": [
+          "Deny contacts/files permissions unless a case explicitly requires them.",
+          "Exclude Android emulator-jank oracles."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "playwright-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "pot-desktop-tauri",
+      "decision": "defer",
+      "reason": "Compact Tauri application with hotkeys, settings, menus, and multiple windows. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 5,
+      "qualificationPlan": {
+        "host": "macOS with Node 20, corepack, Rust stable, and Tauri v1 prerequisites",
+        "setup": [
+          "corepack pnpm install --frozen-lockfile"
+        ],
+        "artifact": "Tauri development application",
+        "launch": [
+          "corepack pnpm tauri dev"
+        ],
+        "reproit": "reproit scan --tauri --record",
+        "safety": [
+          "Use an isolated HOME.",
+          "Disable global hotkeys and autostart after the run.",
+          "Do not configure external translation services."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "pyqt-fluent-widgets-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "quasar-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "rapidraw-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "react-native-nw-react-calculator-android",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "readest-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "responsively-app-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "rethink-app-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "researchDecision": "defer-unsafe"
+    },
+    {
+      "id": "rtranslator-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "researchDecision": "defer-unsafe"
+    },
+    {
+      "id": "rustdesk-flutter",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "rustdesk-server-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "rytunex-winui",
+      "decision": "defer",
+      "reason": "Native Windows utility with many WinUI controls; valuable only in read-only navigation mode. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 10,
+      "qualificationPlan": {
+        "host": "x86 Windows VM reached through black@zgx-5a09.local then strix; Visual Studio 2022 with Windows App SDK",
+        "setup": [
+          "dotnet restore"
+        ],
+        "artifact": "Windows application build output",
+        "launch": [
+          "Build and launch the startup project with Release signing disabled"
+        ],
+        "reproit": "reproit scan --windows --record",
+        "safety": [
+          "Restore a clean VM snapshot after each run.",
+          "Never fuzz tweak/apply/system-modification controls."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "seelen-ui-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "simpmusic-android",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "siyuan-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "steamtools-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "researchDecision": "defer-unsafe"
+    },
+    {
+      "id": "supertonic-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "switchhosts-electron",
+      "decision": "defer",
+      "reason": "Tauri desktop product with an existing Playwright suite and deterministic local UI. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "priority": 6,
+      "qualificationPlan": {
+        "host": "macOS with Node 20, Rust stable, and Tauri v2 prerequisites",
+        "setup": [
+          "npm ci"
+        ],
+        "artifact": "Tauri development application",
+        "launch": [
+          "npm run tauri:dev"
+        ],
+        "reproit": "reproit scan --tauri --record",
+        "safety": [
+          "Use an isolated HOME.",
+          "Never approve privilege escalation.",
+          "Do not fuzz apply/activate host-file actions."
+        ]
+      },
+      "researchDecision": "promote"
+    },
+    {
+      "id": "terax-ai-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "theia-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "trilium-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "uno-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "upscayl-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "vscode-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    },
+    {
+      "id": "yaak-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "youtube-dl-gui-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "researchDecision": "qualify-later"
+    },
+    {
+      "id": "zulip-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "researchDecision": "defer-heavy"
+    }
+  ]
+}

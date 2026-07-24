@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "status": "proposal_only",
+  "generatedDate": "2026-07-19",
+  "generatedFrom": [
+    "targets.json",
+    "reports/oss-100.json",
+    "reviews/desktop-mobile.json"
+  ],
+  "constraints": {
+    "credentialsAllowed": false,
+    "remoteApplicationTrafficAllowed": false,
+    "deployedServicesAllowed": false,
+    "systemMutationAllowed": false,
+    "isolatedHomeRequired": true,
+    "sourceVerification": "blocked_no_local_checkout"
+  },
+  "defaults": {
+    "installTimeoutSeconds": 1200,
+    "launchReadinessTimeoutSeconds": 180,
+    "sessionTimeoutSeconds": 300,
+    "shutdownGraceSeconds": 10,
+    "maximumCapturedOutputBytes": 5242880,
+    "teardown": {
+      "scope": "owned_process_group",
+      "sequence": [
+        "SIGTERM",
+        "SIGKILL_after_shutdown_grace"
+      ],
+      "verifyNoDescendants": true
+    }
+  },
+  "adapters": [
+    {
+      "id": "picgo-electron",
+      "catalogPlatform": "electron",
+      "runnerPlatform": "electron",
+      "revision": "622031f4fff5247303bda7192a2d7c5a196cd2a1",
+      "evidence": "existing_local_review_proposal",
+      "host": "macOS or Linux with Node 20 and corepack",
+      "setup": {
+        "commands": [
+          "corepack pnpm install --frozen-lockfile"
+        ],
+        "timeoutSeconds": 1200
+      },
+      "launch": {
+        "command": "corepack pnpm dev",
+        "readiness": {
+          "type": "native_window",
+          "timeoutSeconds": 180
+        },
+        "sessionTimeoutSeconds": 300
+      },
+      "environment": {
+        "isolatedHome": true,
+        "isolatedXdgDirectories": true,
+        "emptyApplicationState": true
+      },
+      "actionPolicy": {
+        "mode": "allowlist_required",
+        "allowedScopes": [
+          "navigate_settings",
+          "open_and_close_local_dialogs",
+          "inspect_lists",
+          "open_and_close_tray_ui"
+        ],
+        "deniedScopes": [
+          "configure_provider",
+          "enter_credentials",
+          "clipboard_upload",
+          "file_upload",
+          "remote_request"
+        ]
+      },
+      "promotionBlockers": [
+        "pinned source checkout is not available locally",
+        "package command and lockfile are not verified at the pinned revision",
+        "native-window readiness is not implemented by the lab",
+        "the action allowlist is not enforceable by the current lab"
+      ]
+    },
+    {
+      "id": "pot-desktop-tauri",
+      "catalogPlatform": "tauri",
+      "runnerPlatform": "tauri",
+      "revision": "594d32ede96acd106b0256deaa8bb440ffcdff40",
+      "evidence": "existing_local_review_proposal",
+      "host": "macOS with Node 20, corepack, Rust stable, and Tauri v1 prerequisites",
+      "setup": {
+        "commands": [
+          "corepack pnpm install --frozen-lockfile"
+        ],
+        "timeoutSeconds": 1200
+      },
+      "launch": {
+        "command": "corepack pnpm tauri dev",
+        "readiness": {
+          "type": "native_window",
+          "timeoutSeconds": 180
+        },
+        "sessionTimeoutSeconds": 300
+      },
+      "environment": {
+        "isolatedHome": true,
+        "isolatedXdgDirectories": true,
+        "emptyApplicationState": true
+      },
+      "actionPolicy": {
+        "mode": "allowlist_required",
+        "allowedScopes": [
+          "navigate_settings",
+          "open_and_close_local_menus",
+          "open_and_close_local_windows"
+        ],
+        "deniedScopes": [
+          "translate",
+          "ocr",
+          "configure_external_service",
+          "remote_request",
+          "change_autostart",
+          "register_global_hotkey"
+        ]
+      },
+      "promotionBlockers": [
+        "pinned source checkout is not available locally",
+        "package command, lockfile, and Tauri version are not verified at the pinned revision",
+        "native-window readiness is not implemented by the lab",
+        "the action allowlist is not enforceable by the current lab"
+      ]
+    },
+    {
+      "id": "switchhosts-electron",
+      "catalogPlatform": "electron",
+      "runnerPlatform": "tauri",
+      "revision": "d4f44a59b44ee8f63561ff32dd9c5b9400cd6644",
+      "evidence": "existing_local_review_proposal",
+      "host": "macOS with Node 20, Rust stable, and Tauri v2 prerequisites",
+      "setup": {
+        "commands": [
+          "npm ci"
+        ],
+        "timeoutSeconds": 1200
+      },
+      "launch": {
+        "command": "npm run tauri:dev",
+        "readiness": {
+          "type": "native_window",
+          "timeoutSeconds": 180
+        },
+        "sessionTimeoutSeconds": 300
+      },
+      "environment": {
+        "isolatedHome": true,
+        "isolatedXdgDirectories": true,
+        "emptyApplicationState": true,
+        "privilegeEscalationAllowed": false
+      },
+      "actionPolicy": {
+        "mode": "allowlist_required",
+        "allowedScopes": [
+          "read_only_navigation",
+          "open_and_close_local_dialogs"
+        ],
+        "deniedScopes": [
+          "request_privilege",
+          "create_hosts_entry",
+          "edit_hosts_entry",
+          "apply_hosts_entry",
+          "activate_hosts_entry",
+          "import_hosts_entry",
+          "sync_hosts_entry",
+          "write_system_hosts_file",
+          "remote_request"
+        ]
+      },
+      "promotionBlockers": [
+        "pinned source checkout is not available locally",
+        "catalog says Electron while the local review says Tauri; source verification is required",
+        "package command, lockfile, and Tauri version are not verified at the pinned revision",
+        "native-window readiness is not implemented by the lab",
+        "the action allowlist is not enforceable by the current lab"
+      ]
+    }
+  ]
+}

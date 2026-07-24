@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "campaignSource": "reports/oss-100.json",
+  "scope": ["flutter", "android", "winui"],
+  "policy": {
+    "credentialsAllowed": false,
+    "runtimeExternalNetworkAllowed": false,
+    "maintainerContacted": false,
+    "sharedCatalogModified": false,
+    "androidEmulatorJankOracle": "disabled",
+    "nativeExecutionRequiredBeforePromotion": true
+  },
+  "hostEvidence": {
+    "flutter": "3.44.2 stable, Dart 3.12.2",
+    "androidSdkPlatforms": [34, 35, 36, 36.1],
+    "androidBuildTools": ["34.0.0", "35.0.0", "36.0.0"],
+    "androidAvd": "five arm64-v8a AVDs, including ReproitValidation_API36",
+    "androidDeviceAtReview": "none attached",
+    "jdk": ["Zulu 17.0.19", "Android Studio JBR 21.0.9"],
+    "appium": "installed with uiautomator2 8.0.0 and xcuitest 11.16.2",
+    "windowsVm": "blocked: ssh to black@zgx-5a09.local returned No route to host"
+  },
+  "summary": {
+    "deferredTargetsReviewed": 18,
+    "pinnedSourceReviewed": 6,
+    "metadataOnlyReviewed": 12,
+    "conditionalLocalCandidates": 4,
+    "readyForNativeExecution": 0
+  },
+  "proposedAdapters": [
+    {
+      "id": "localsend-flutter",
+      "revision": "645ad01d73474afe1c173cb958554532b16eb8c0",
+      "sourceEvidence": "pinned checkout",
+      "decision": "conditional_candidate",
+      "hostRoute": "macos-ios-simulator",
+      "projectDir": "app",
+      "toolchain": "repository Flutter submodule c6f67dede3d4aa1aa7a69dd56a3494a5cde6cc80 (project requests Flutter 3.41.9)",
+      "setup": [
+        "git submodule update --init --depth 1 submodules/flutter",
+        "cd app && ../submodules/flutter/bin/flutter pub get"
+      ],
+      "launch": {
+        "platform": "flutter",
+        "bundleId": "org.localsend.localsendApp",
+        "driver": "test_driver/integration_test.dart",
+        "device": "dedicated reset iOS simulator"
+      },
+      "bounds": {
+        "setupTimeoutSec": 1200,
+        "launchTimeoutSec": 180,
+        "phaseTimeoutSec": 300,
+        "actionBudget": 40
+      },
+      "safety": [
+        "deny local-network, photos, files, and notification permissions",
+        "disable simulator network before launch",
+        "allow only navigation through receive, settings, and about screens",
+        "deny send, file-picker, URL-launch, autostart, and install-package actions",
+        "erase the simulator after each run"
+      ],
+      "blockers": [
+        "lab.mjs cannot express native host routing, simulator reset, app config, or denylisted actions",
+        "the Flutter runner requires a Reproit integration-test overlay not present upstream",
+        "the dependency cache was not proven complete, so setup may require package downloads"
+      ]
+    },
+    {
+      "id": "kazumi-flutter",
+      "revision": "9d4fbee95762c42376507e329bb9ad197da927f4",
+      "sourceEvidence": "pinned checkout",
+      "decision": "conditional_candidate",
+      "hostRoute": "macos-ios-simulator",
+      "projectDir": ".",
+      "toolchain": "Flutter 3.44.5 required; host has 3.44.2; repository pins fastlane/.flutter at f94f4fc76b4d74543ed9b085bbd75341ef65de22",
+      "setup": [
+        "git submodule update --init --depth 1 fastlane/.flutter",
+        "fastlane/.flutter/bin/flutter pub get"
+      ],
+      "launch": {
+        "platform": "flutter",
+        "bundleId": "com.example.kazumi",
+        "driver": "test_driver/integration_test.dart",
+        "device": "dedicated reset iOS simulator"
+      },
+      "bounds": {
+        "setupTimeoutSec": 1200,
+        "launchTimeoutSec": 180,
+        "phaseTimeoutSec": 300,
+        "actionBudget": 30
+      },
+      "safety": [
+        "disable simulator network before launch",
+        "deny notification, local-network, photos, and media permissions",
+        "allow onboarding, empty library, settings, and about only",
+        "deny rule import, WebDAV, DLNA, playback, download, update, and URL-launch actions",
+        "erase the simulator after each run"
+      ],
+      "blockers": [
+        "host Flutter is below the exact project requirement",
+        "pubspec contains pinned Git dependencies and the local dependency cache was not proven complete",
+        "the Flutter runner requires a Reproit integration-test overlay not present upstream",
+        "lab.mjs lacks native lifecycle and action-denylist fields"
+      ]
+    },
+    {
+      "id": "simpmusic-android",
+      "revision": "2a2e8ecd5740b85642e4736664537395419a7a4e",
+      "sourceEvidence": "pinned checkout",
+      "decision": "conditional_candidate",
+      "hostRoute": "macos-android-emulator",
+      "projectDir": ".",
+      "setup": [
+        "git submodule update --init --depth 1 core",
+        "JAVA_HOME=/Applications/Android Studio.app/Contents/jbr/Contents/Home ./gradlew --no-daemon :androidApp:assembleDebug"
+      ],
+      "artifact": "androidApp/build/outputs/apk/debug/androidApp-debug.apk",
+      "launch": {
+        "platform": "android",
+        "appPackage": "com.maxrave.simpmusic.dev",
+        "appActivity": ".MainActivity",
+        "appiumUrl": "http://127.0.0.1:4723",
+        "device": "ReproitValidation_API36"
+      },
+      "bounds": {
+        "setupTimeoutSec": 1800,
+        "launchTimeoutSec": 180,
+        "phaseTimeoutSec": 300,
+        "actionBudget": 30
+      },
+      "safety": [
+        "cold-boot and wipe the AVD before the run",
+        "disable emulator network after install and before launch",
+        "deny media and notification permissions",
+        "allow logged-out navigation and settings only",
+        "deny playback, download, sign-in, AI key, Discord token, and external-link actions",
+        "disable the jank oracle and wipe the AVD after the run"
+      ],
+      "blockers": [
+        "compileSdk 37 is required but Android platform 37 is not installed",
+        "the core git submodule is required and was not initialized during review",
+        "the dependency cache was not proven complete",
+        "lab.mjs lacks emulator, Appium, reset, permissions, and denylist lifecycle fields"
+      ]
+    },
+    {
+      "id": "devtoys-winui",
+      "revision": "7e12df8448aa1f6aec4a8736b3e06a1c90530715",
+      "sourceEvidence": "pinned checkout",
+      "decision": "conditional_candidate",
+      "hostRoute": "windows-x86_64-vm",
+      "projectDir": ".",
+      "setup": [
+        "powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .\\init.ps1",
+        "powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File .\\build.ps1 Compile --configuration Debug"
+      ],
+      "artifact": "src/app/dev/platforms/desktop/DevToys.Windows/bin/Debug/<target-framework>/DevToys.exe",
+      "launch": {
+        "platform": "winui",
+        "executable": "resolved DevToys.exe build output",
+        "windowTitle": "DevToys"
+      },
+      "bounds": {
+        "setupTimeoutSec": 1800,
+        "launchTimeoutSec": 180,
+        "phaseTimeoutSec": 300,
+        "actionBudget": 50
+      },
+      "safety": [
+        "restore a clean VM snapshot before and after each run",
+        "clear the clipboard before launch",
+        "use a disposable working directory as the only file root",
+        "disable VM network before application launch",
+        "deny extension installation, clipboard write, shell launch, and paths outside the disposable root"
+      ],
+      "blockers": [
+        "Windows VM gateway is unreachable from this host",
+        "the pinned Windows app is WPF plus BlazorWebView, not WinUI 3, although Reproit's Windows UIA backend supports WPF",
+        "init.ps1 restores NuGet and Monaco assets, and the VM cache state is unknown",
+        "the exact target-framework segment and executable path must be resolved by one native build",
+        "lab.mjs lacks remote-host, VM reset, executable discovery, and process cleanup fields"
+      ]
+    }
+  ],
+  "reviewedTargets": [
+    {"id":"rustdesk-flutter","review":"metadata_only","decision":"defer","blocker":"remote desktop and system integration require network and a stronger action policy"},
+    {"id":"localsend-flutter","review":"pinned_source","decision":"conditional_candidate"},
+    {"id":"flclash-flutter","review":"metadata_only","decision":"defer","blocker":"proxy and VPN state are outside a safe credentials-free smoke"},
+    {"id":"ente-flutter","review":"metadata_only","decision":"defer","blocker":"cloud account product and large monorepo; no bounded offline entry point verified"},
+    {"id":"kazumi-flutter","review":"pinned_source","decision":"conditional_candidate"},
+    {"id":"gopeed-flutter","review":"metadata_only","decision":"defer","blocker":"download manager and native Go binding; localhost-only policy not verified at the pin"},
+    {"id":"piliplus-flutter","review":"metadata_only","decision":"defer","blocker":"external media client; offline logged-out route not verified at the pin"},
+    {"id":"gsy-github-app-flutter-flutter","review":"metadata_only","decision":"defer","blocker":"GitHub client; offline logged-out route and exact build root not verified at the pin"},
+    {"id":"pilipala-flutter","review":"metadata_only","decision":"defer","blocker":"external media client; offline logged-out route not verified at the pin"},
+    {"id":"supertonic-flutter","review":"metadata_only","decision":"defer","blocker":"native ONNX model assets and bounded offline setup not verified at the pin"},
+    {"id":"steamtools-android","review":"metadata_only","decision":"defer","blocker":"network and proxy modification surface is unsafe"},
+    {"id":"rtranslator-android","review":"metadata_only","decision":"defer","blocker":"microphone, peer networking, and model provisioning surface is not bounded"},
+    {"id":"simpmusic-android","review":"pinned_source","decision":"conditional_candidate"},
+    {"id":"pixiv-shaft-android","review":"pinned_source","decision":"defer","blocker":"build includes Firebase configuration and a default external event endpoint; no credentials-free offline flavor exists"},
+    {"id":"moonlight-android-android","review":"metadata_only","decision":"defer","blocker":"LAN host discovery and pairing require a separate isolated server fixture"},
+    {"id":"devtoys-winui","review":"pinned_source","decision":"conditional_candidate"},
+    {"id":"lively-winui","review":"metadata_only","decision":"defer","blocker":"wallpaper, screensaver, media, and desktop integration are too destructive for navigation-only smoke"},
+    {"id":"rytunex-winui","review":"pinned_source","decision":"defer","blocker":"optimizer directly changes Windows services, packages, registry, and policy; read-only enforcement is not available"}
+  ]
+}

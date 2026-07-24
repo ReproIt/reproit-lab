@@ -1,0 +1,1352 @@
+{
+  "schemaVersion": 1,
+  "campaign": "oss-100",
+  "generatedDate": "2026-07-19",
+  "selectionPolicy": {
+    "quotas": {
+      "web": 35,
+      "tui": 15,
+      "electron": 15,
+      "tauri": 15,
+      "flutter": 10,
+      "android": 5,
+      "winui": 5
+    },
+    "ordering": "qualified first, then deferred, rejected, and unreviewed; stars descending",
+    "immutableRevisions": true,
+    "maintainerContact": false
+  },
+  "summary": {
+    "selected": 100,
+    "byPlatform": {
+      "android": 5,
+      "electron": 15,
+      "flutter": 10,
+      "tauri": 15,
+      "tui": 15,
+      "web": 35,
+      "winui": 5
+    },
+    "byMetadataStatus": {
+      "defer": 71,
+      "qualify": 10,
+      "reject": 19
+    },
+    "byExecutionStatus": {
+      "not_eligible": 90,
+      "ready_for_prepare": 1,
+      "smoke_completed": 8,
+      "smoke_target_failure": 1
+    }
+  },
+  "targets": [
+    {
+      "id": "slidev-web",
+      "platform": "web",
+      "repository": "https://github.com/slidevjs/slidev.git",
+      "revision": "905b44baee64507bd332162f6d49cf76cc8d6ee0",
+      "starsAtSelection": 47611,
+      "license": "MIT",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_target_failure",
+      "reviewReason": "The bundled starter is a self-contained interactive presentation with navigation and presenter controls.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 2,
+        "successfulCommands": 2
+      },
+      "smoke": {
+        "status": "target_failure",
+        "phaseStatus": "missing",
+        "complete": false,
+        "screensScanned": null,
+        "issues": null,
+        "evidence": {
+          "status": "unreported",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 0
+          },
+          "source": "missing_evidence_outcome"
+        },
+        "coverageGaps": [
+          "missing_scan_phase",
+          "target_failure",
+          "scan_not_complete",
+          "missing_screen_coverage",
+          "missing_evidence_outcome"
+        ],
+        "failure": {
+          "kind": "target",
+          "stage": "target_runtime"
+        }
+      }
+    },
+    {
+      "id": "vert-web",
+      "platform": "web",
+      "repository": "https://github.com/VERT-sh/VERT.git",
+      "revision": "e1c83ba4adf067c2ff60fa192e0cb029715d596a",
+      "starsAtSelection": 15238,
+      "license": "AGPL-3.0",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Self-contained local-first file conversion application; core image/document flows run in browser WASM without credentials.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 1,
+        "successfulCommands": 1
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 5,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "pokemon-cards-css-web",
+      "platform": "web",
+      "repository": "https://github.com/simeydotme/pokemon-cards-css.git",
+      "revision": "acb1197633e749a1fba4412231db2f6581586d00",
+      "starsAtSelection": 7759,
+      "license": "GPL-3.0",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Self-contained interactive card gallery with filters and visual effects; no account or external mutation surface.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 1,
+        "successfulCommands": 1
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 2,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "freecodecamp-web",
+      "platform": "web",
+      "repository": "https://github.com/freeCodeCamp/freeCodeCamp.git",
+      "revision": "1e192373bb7092a1732b01aceab38d98a3a99131",
+      "starsAtSelection": 451535,
+      "license": "BSD-3-Clause",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Large learning platform requiring database, API, seeded data, and multiple processes for useful coverage."
+    },
+    {
+      "id": "immich-web",
+      "platform": "web",
+      "repository": "https://github.com/immich-app/immich.git",
+      "revision": "557189d7a8c182b3f4271bb31db2228f3844b68b",
+      "starsAtSelection": 107248,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Photo-management product requires its server, database, cache, and media fixtures."
+    },
+    {
+      "id": "vue-element-admin-web",
+      "platform": "web",
+      "repository": "https://github.com/PanJiaChen/vue-element-admin.git",
+      "revision": "6858a9ad67483025f6a9432a926beb9327037be3",
+      "starsAtSelection": 90253,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable admin template, but it has no lockfile and relies on a remote mock/login API, so the pinned source is neither deterministic nor isolated."
+    },
+    {
+      "id": "nextchat-web",
+      "platform": "web",
+      "repository": "https://github.com/ChatGPTNextWeb/NextChat.git",
+      "revision": "706a18b95b714ab29b2a4842d3b9ff4f887935d5",
+      "starsAtSelection": 88439,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Coverage exploration can submit the composer and contact a configured upstream API; defer until the lab enforces an action deny-list and outbound network isolation."
+    },
+    {
+      "id": "ruview-web",
+      "platform": "web",
+      "repository": "https://github.com/ruvnet/RuView.git",
+      "revision": "e6f26e9ac982aadaa18c8271ec65d29a302e49ec",
+      "starsAtSelection": 79904,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Wireless-sensing product depends on native capture/hardware and backend services; browser UI alone is not representative."
+    },
+    {
+      "id": "union-web",
+      "platform": "web",
+      "repository": "https://github.com/unionlabs/union.git",
+      "revision": "a934195d1ff218ced97354836266180e1ff6b6a9",
+      "starsAtSelection": 73911,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Blockchain infrastructure monorepo requires network services, wallets, and a configured local stack."
+    },
+    {
+      "id": "superset-web",
+      "platform": "web",
+      "repository": "https://github.com/apache/superset.git",
+      "revision": "3818152191286f3d6e35f7273a17fa3048611641",
+      "starsAtSelection": 73773,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Analytics product needs Python services, metadata database, authentication, and seeded datasets."
+    },
+    {
+      "id": "memos-web",
+      "platform": "web",
+      "repository": "https://github.com/usememos/memos.git",
+      "revision": "a9ac008a689cf45b977ae47d904ac5392f055851",
+      "starsAtSelection": 61471,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Real application, but useful workflows require the Go server, persistent database, and deterministic account bootstrap."
+    },
+    {
+      "id": "coolify-web",
+      "platform": "web",
+      "repository": "https://github.com/coollabsio/coolify.git",
+      "revision": "e7dff30b7c998c301fd91bd169727b90c59ec291",
+      "starsAtSelection": 58264,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Infrastructure management product requires a multi-service Docker environment and privileged host integration."
+    },
+    {
+      "id": "gitea-web",
+      "platform": "web",
+      "repository": "https://github.com/go-gitea/gitea.git",
+      "revision": "f803f8e26946aceb2e3e309ea85dd90a19205f88",
+      "starsAtSelection": 56772,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Real application, but useful testing requires a built server plus deterministic database, repository, and account fixtures."
+    },
+    {
+      "id": "appwrite-web",
+      "platform": "web",
+      "repository": "https://github.com/appwrite/appwrite.git",
+      "revision": "f962b03a6ecab2e69e59dbb21676346cb5eccdea",
+      "starsAtSelection": 56549,
+      "license": "BSD-3-Clause",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Service-heavy backend platform requiring Docker services and project setup before its console is meaningful."
+    },
+    {
+      "id": "plane-web",
+      "platform": "web",
+      "repository": "https://github.com/makeplane/plane.git",
+      "revision": "dc9d80b2d2a499b967f0b541e083b283f463719f",
+      "starsAtSelection": 54264,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Project-management product requires API, database, cache, object storage, and seeded workspace/account services."
+    },
+    {
+      "id": "cobalt-web",
+      "platform": "web",
+      "repository": "https://github.com/imputnet/cobalt.git",
+      "revision": "a636575b09de1fc55d9b8cd98cac88f5f2f16b42",
+      "starsAtSelection": 41489,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Frontend depends on a separately configured media-download API and exercises third-party network services."
+    },
+    {
+      "id": "vue2-elm-web",
+      "platform": "web",
+      "repository": "https://github.com/bailicangdu/vue2-elm.git",
+      "revision": "b85ff0220366be863868269177a4abf74c7a85ca",
+      "starsAtSelection": 41052,
+      "license": "GPL-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Legacy food-ordering clone depends on a separate API service and external map/payment-like workflows."
+    },
+    {
+      "id": "ruoyi-vue-pro-web",
+      "platform": "web",
+      "repository": "https://github.com/YunaiV/ruoyi-vue-pro.git",
+      "revision": "e4e460d563a3b6f0b5255f9b061b258128ffd822",
+      "starsAtSelection": 38153,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Enterprise admin product requires a Java backend, database, Redis, and seeded permissions/account data."
+    },
+    {
+      "id": "filebrowser-web",
+      "platform": "web",
+      "repository": "https://github.com/filebrowser/filebrowser.git",
+      "revision": "fe7efb2e6afe66774cd86a5b0a03033bd514d0c0",
+      "starsAtSelection": 35475,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Real application, but representative testing needs a built Go server, a disposable filesystem fixture, and authentication bootstrap."
+    },
+    {
+      "id": "yesplaymusic-web",
+      "platform": "web",
+      "repository": "https://github.com/qier222/YesPlayMusic.git",
+      "revision": "df075cca247eab7bf8686155cb8cc9a1f4c7e271",
+      "starsAtSelection": 33033,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Coverage exploration can trigger playback, search, login, or unofficial third-party API traffic; defer until action deny-lists and outbound network isolation are enforced."
+    },
+    {
+      "id": "chat-ui-web",
+      "platform": "web",
+      "repository": "https://github.com/huggingface/chat-ui.git",
+      "revision": "ffa7f16258691c555f895c7b4e8367047c038743",
+      "starsAtSelection": 10817,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Chat application requires model endpoint configuration and MongoDB for representative workflows."
+    },
+    {
+      "id": "react-web",
+      "platform": "web",
+      "repository": "https://github.com/react/react.git",
+      "revision": "c0c39a6b3907eaab35f43074949e2957a2a734c1",
+      "starsAtSelection": 246386,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "UI library source repository and documentation, not an end-user application."
+    },
+    {
+      "id": "vue-web",
+      "platform": "web",
+      "repository": "https://github.com/vuejs/vue.git",
+      "revision": "9e88707940088cb1f4cd7dd210c9168a50dc347c",
+      "starsAtSelection": 210119,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Vue 2 framework source repository, not an end-user application."
+    },
+    {
+      "id": "next-js-web",
+      "platform": "web",
+      "repository": "https://github.com/vercel/next.js.git",
+      "revision": "1bd2fd585aac793ca2589e6f18f17a412fd11005",
+      "starsAtSelection": 140747,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Web framework monorepo, not an end-user application."
+    },
+    {
+      "id": "react-native-web",
+      "platform": "web",
+      "repository": "https://github.com/react/react-native.git",
+      "revision": "042833e6995f81abe8edb8f55aac52693e60332c",
+      "starsAtSelection": 126177,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Native mobile framework source repository misclassified as web."
+    },
+    {
+      "id": "ui-web",
+      "platform": "web",
+      "repository": "https://github.com/shadcn-ui/ui.git",
+      "revision": "3cdaa6eb2f0da27aca8598cb752c32d840e06940",
+      "starsAtSelection": 118756,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Component registry, CLI, and documentation monorepo, not an end-user application."
+    },
+    {
+      "id": "free-programming-books-zh-cn-web",
+      "platform": "web",
+      "repository": "https://github.com/justjavac/free-programming-books-zh_CN.git",
+      "revision": "2ca0d17c40c04d530938280bfcc0d65174052b27",
+      "starsAtSelection": 117324,
+      "license": "GPL-3.0",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Curated book-link collection, not an executable application."
+    },
+    {
+      "id": "ui-ux-pro-max-skill-web",
+      "platform": "web",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "revision": "3da52ff1cab1be91848072ec1be5f493d730fd5f",
+      "starsAtSelection": 104084,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "AI coding skill and design reference data, not an executable web application."
+    },
+    {
+      "id": "create-react-app-web",
+      "platform": "web",
+      "repository": "https://github.com/react/create-react-app.git",
+      "revision": "6254386531d263688ccfa542d0e628fbc0de0b28",
+      "starsAtSelection": 103306,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Deprecated application scaffolding tool, not an end-user application."
+    },
+    {
+      "id": "ant-design-web",
+      "platform": "web",
+      "repository": "https://github.com/ant-design/ant-design.git",
+      "revision": "7b6b27185376b6ecb105b3fd7a173e995a88bd33",
+      "starsAtSelection": 98643,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Component library and documentation monorepo, not an end-user application."
+    },
+    {
+      "id": "material-ui-web",
+      "platform": "web",
+      "repository": "https://github.com/mui/material-ui.git",
+      "revision": "ccd10f7e888dca0e15b6f9e69e285aad0590c502",
+      "starsAtSelection": 98565,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "React component library and documentation monorepo, not an end-user application."
+    },
+    {
+      "id": "storybook-web",
+      "platform": "web",
+      "repository": "https://github.com/storybookjs/storybook.git",
+      "revision": "5e07a71e4debfa06666dd2543ba7e5bdc01c5e9e",
+      "starsAtSelection": 90653,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Component-development framework monorepo; repository fixtures are framework tests rather than an end-user app."
+    },
+    {
+      "id": "33-js-concepts-web",
+      "platform": "web",
+      "repository": "https://github.com/leonardomso/33-js-concepts.git",
+      "revision": "16d0d95c02b19df6a8c841f1a0012d7b7367a340",
+      "starsAtSelection": 66485,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Educational link collection, not an executable end-user application."
+    },
+    {
+      "id": "docusaurus-web",
+      "platform": "web",
+      "repository": "https://github.com/facebook/docusaurus.git",
+      "revision": "80319585a49a2bce46cd2e157b2d13a8b691b8e0",
+      "starsAtSelection": 65565,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Documentation framework monorepo, not an end-user application."
+    },
+    {
+      "id": "nuxt-web",
+      "platform": "web",
+      "repository": "https://github.com/nuxt/nuxt.git",
+      "revision": "33f0fdb9d208355c5f76e4d56211d90b6a77c3bd",
+      "starsAtSelection": 60662,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Vue application framework monorepo, not an end-user application."
+    },
+    {
+      "id": "yazi-tui",
+      "platform": "tui",
+      "repository": "https://github.com/sxyazi/yazi.git",
+      "revision": "dbb0cc0d556d73935ebdc1e3d61a2a8aa27059d2",
+      "starsAtSelection": 40203,
+      "license": "MIT",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Persistent production file manager with a disposable directory tree and no required service credentials.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 2,
+        "successfulCommands": 2
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 43,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "nnn-tui",
+      "platform": "tui",
+      "repository": "https://github.com/jarun/nnn.git",
+      "revision": "458a1510a53b6a1faf3598576ef53e20a8c47153",
+      "starsAtSelection": 21695,
+      "license": "BSD-2-Clause",
+      "metadataStatus": "qualify",
+      "executionStatus": "ready_for_prepare",
+      "reviewReason": "Persistent local file manager with a disposable directory tree."
+    },
+    {
+      "id": "fx-tui",
+      "platform": "tui",
+      "repository": "https://github.com/antonmedv/fx.git",
+      "revision": "bb2c34476500c3393fdc62d50ca5a2080e60bf06",
+      "starsAtSelection": 20528,
+      "license": "MIT",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Persistent JSON browser with a deterministic local document fixture.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 2,
+        "successfulCommands": 2
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 56,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "superfile-tui",
+      "platform": "tui",
+      "repository": "https://github.com/yorukot/superfile.git",
+      "revision": "b59636a9034bde4337a6d873f2a95c9cc509985f",
+      "starsAtSelection": 18646,
+      "license": "MIT",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Persistent local file manager suitable for an isolated synthetic tree.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 2,
+        "successfulCommands": 2
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 43,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "bottom-tui",
+      "platform": "tui",
+      "repository": "https://github.com/ClementTsang/bottom.git",
+      "revision": "eb9b027c0368faa1bd22a1f9a17860711a42af53",
+      "starsAtSelection": 13721,
+      "license": "MIT",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Persistent standalone system-monitor TUI; volatile metrics make it a useful signature-normalization stress target.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 1,
+        "successfulCommands": 1
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 27,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "tig-tui",
+      "platform": "tui",
+      "repository": "https://github.com/jonas/tig.git",
+      "revision": "1d81bbbfac967b552ab86e6e8449273c89d299e6",
+      "starsAtSelection": 13272,
+      "license": "GPL-2.0",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Persistent Git browser with a fully disposable repository fixture.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 2,
+        "successfulCommands": 2
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 48,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "posting-tui",
+      "platform": "tui",
+      "repository": "https://github.com/darrenburns/posting.git",
+      "revision": "56703a11513e8e74e681b4f859f31945b71e746f",
+      "starsAtSelection": 12133,
+      "license": "Apache-2.0",
+      "metadataStatus": "qualify",
+      "executionStatus": "smoke_completed",
+      "reviewReason": "Persistent API-client TUI; an empty isolated configuration exercises the UI without issuing a valid external request.",
+      "prepare": {
+        "status": "prepared",
+        "setupCommands": 2,
+        "successfulCommands": 2
+      },
+      "smoke": {
+        "status": "pass",
+        "phaseStatus": "pass",
+        "complete": true,
+        "screensScanned": 35,
+        "issues": 0,
+        "evidence": {
+          "status": "ABSTAIN",
+          "counts": {
+            "VIOLATION": 0,
+            "SATISFIED": 0,
+            "ABSTAIN": 1
+          },
+          "source": "explicit_outcome"
+        },
+        "coverageGaps": []
+      }
+    },
+    {
+      "id": "dive-tui",
+      "platform": "tui",
+      "repository": "https://github.com/wagoodman/dive.git",
+      "revision": "d6c691947f8fda635c952a17ee3b7555379d58f0",
+      "starsAtSelection": 54308,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Real persistent TUI, but it needs a Docker/OCI image source and currently the lab has no bounded Docker fixture lifecycle or cleanup adapter."
+    },
+    {
+      "id": "goaccess-tui",
+      "platform": "tui",
+      "repository": "https://github.com/allinurl/goaccess.git",
+      "revision": "45780510636acf5623ae06e00fe04e54ad6f899b",
+      "starsAtSelection": 20694,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter."
+    },
+    {
+      "id": "wtf-tui",
+      "platform": "tui",
+      "repository": "https://github.com/wtfutil/wtf.git",
+      "revision": "ee40814e64bd9c9deffc5b1eead4232819f24e8f",
+      "starsAtSelection": 17001,
+      "license": "MPL-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Real dashboard TUI, but most modules contact external services and a verified local-only module configuration is required before fuzzing."
+    },
+    {
+      "id": "lnav-tui",
+      "platform": "tui",
+      "repository": "https://github.com/tstack/lnav.git",
+      "revision": "8c3672b33ccea92ec729a47895039c6668222eb0",
+      "starsAtSelection": 10430,
+      "license": "BSD-2-Clause",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter."
+    },
+    {
+      "id": "oha-tui",
+      "platform": "tui",
+      "repository": "https://github.com/hatoo/oha.git",
+      "revision": "6af886c63fe1995825c30840c48c25be75c129bd",
+      "starsAtSelection": 10393,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Interactive load generator requires a controlled loopback HTTP service and request-rate guard; the TUI harness has no auxiliary-service lifecycle yet."
+    },
+    {
+      "id": "openinterpreter-tui",
+      "platform": "tui",
+      "repository": "https://github.com/openinterpreter/openinterpreter.git",
+      "revision": "764a96ee05853d5494d7e711eefecec57ab712ef",
+      "starsAtSelection": 64335,
+      "license": "Apache-2.0",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Model-backed coding agent capable of executing code; requires external configuration and is unsafe for generic fuzzing."
+    },
+    {
+      "id": "rich-tui",
+      "platform": "tui",
+      "repository": "https://github.com/Textualize/rich.git",
+      "revision": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f",
+      "starsAtSelection": 56837,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Rendering library whose demos terminate; not a persistent interactive application."
+    },
+    {
+      "id": "bubbletea-tui",
+      "platform": "tui",
+      "repository": "https://github.com/charmbracelet/bubbletea.git",
+      "revision": "fc707bb7ea0161405bb6c653ec93f6a9c6a72fe1",
+      "starsAtSelection": 43665,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "TUI framework repository, not one stable end-user application; examples are corpus fixtures rather than OSS app targets."
+    },
+    {
+      "id": "vscode-electron",
+      "platform": "electron",
+      "repository": "https://github.com/microsoft/vscode.git",
+      "revision": "fbf54ced95148274ff70193864778ded9986cef2",
+      "starsAtSelection": 187409,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "motrix-electron",
+      "platform": "electron",
+      "repository": "https://github.com/agalwood/Motrix.git",
+      "revision": "7012040fec926e16fe8f6c403cf038527f5c18b9",
+      "starsAtSelection": 52229,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "upscayl-electron",
+      "platform": "electron",
+      "repository": "https://github.com/upscayl/upscayl.git",
+      "revision": "a00d55fee90e0f9435d5eaa86e76700df8199af8",
+      "starsAtSelection": 46820,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "siyuan-electron",
+      "platform": "electron",
+      "repository": "https://github.com/siyuan-note/siyuan.git",
+      "revision": "41f2861c87575ff5ac4b50a0520b1a4fe55b4a70",
+      "starsAtSelection": 45036,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "trilium-electron",
+      "platform": "electron",
+      "repository": "https://github.com/TriliumNext/Trilium.git",
+      "revision": "1b5703907eb902768a477d74b009532f3c10a43c",
+      "starsAtSelection": 36828,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "pear-desktop-electron",
+      "platform": "electron",
+      "repository": "https://github.com/pear-devs/pear-desktop.git",
+      "revision": "7ac63006cf35a802a7ec5bc8c00cfb8b794e5e6f",
+      "starsAtSelection": 32673,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "switchhosts-electron",
+      "platform": "electron",
+      "repository": "https://github.com/oldj/SwitchHosts.git",
+      "revision": "d4f44a59b44ee8f63561ff32dd9c5b9400cd6644",
+      "starsAtSelection": 26931,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Tauri desktop product with an existing Playwright suite and deterministic local UI. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing."
+    },
+    {
+      "id": "picgo-electron",
+      "platform": "electron",
+      "repository": "https://github.com/Molunerfinn/PicGo.git",
+      "revision": "622031f4fff5247303bda7192a2d7c5a196cd2a1",
+      "starsAtSelection": 26899,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Moderate Electron/Vue application with settings, lists, dialogs, and tray behavior. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing."
+    },
+    {
+      "id": "zulip-electron",
+      "platform": "electron",
+      "repository": "https://github.com/zulip/zulip.git",
+      "revision": "5784ebe8ca8aeab0358831295144ed94b1e1481a",
+      "starsAtSelection": 25473,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "clash-party-electron",
+      "platform": "electron",
+      "repository": "https://github.com/mihomo-party-org/clash-party.git",
+      "revision": "6d26c695115378bd827d18fc0e5cf305341d36ea",
+      "starsAtSelection": 25316,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist."
+    },
+    {
+      "id": "responsively-app-electron",
+      "platform": "electron",
+      "repository": "https://github.com/responsively-org/responsively-app.git",
+      "revision": "426e7e8ed44273c6c659d5acc2d517280f7967ea",
+      "starsAtSelection": 25016,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "dev-sidecar-electron",
+      "platform": "electron",
+      "repository": "https://github.com/docmirror/dev-sidecar.git",
+      "revision": "da1721e4e208ab1522dd1e926b253dd3de8af604",
+      "starsAtSelection": 23120,
+      "license": "MPL-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist."
+    },
+    {
+      "id": "desktop-electron",
+      "platform": "electron",
+      "repository": "https://github.com/desktop/desktop.git",
+      "revision": "d9080117b1fd01193d3eee51ae243714468c8176",
+      "starsAtSelection": 21671,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "theia-electron",
+      "platform": "electron",
+      "repository": "https://github.com/eclipse-theia/theia.git",
+      "revision": "3351cf1363eb15fad7088cfc9e6857377baf0acc",
+      "starsAtSelection": 21590,
+      "license": "EPL-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "deskreen-electron",
+      "platform": "electron",
+      "repository": "https://github.com/pavlobu/deskreen.git",
+      "revision": "b5dc3d4d1a74ec38091d36578fd84174db3792bc",
+      "starsAtSelection": 21129,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "cc-switch-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/farion1231/cc-switch.git",
+      "revision": "50270d5e42c7f7c0e816ad8f33103bd4e12b72dd",
+      "starsAtSelection": 115725,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "pake-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/tw93/Pake.git",
+      "revision": "22fdb925ad0527b15eb740fce0d16c14cda6846f",
+      "starsAtSelection": 59713,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "readest-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/readest/readest.git",
+      "revision": "fe1060845ed2ca93a7366154e3f91f2ec2d139f6",
+      "starsAtSelection": 22254,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "opcode-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/winfunc/opcode.git",
+      "revision": "70c16d8a4910db48cd9684aeacdd431caefd7d71",
+      "starsAtSelection": 22164,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "bongocat-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/ayangweb/BongoCat.git",
+      "revision": "44f44bcf2b17b8e16463ad479a477a949d01cc9a",
+      "starsAtSelection": 21770,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "pot-desktop-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/pot-app/pot-desktop.git",
+      "revision": "594d32ede96acd106b0256deaa8bb440ffcdff40",
+      "starsAtSelection": 18999,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Compact Tauri application with hotkeys, settings, menus, and multiple windows. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing."
+    },
+    {
+      "id": "yaak-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/mountain-loop/yaak.git",
+      "revision": "e20a184c70798505e6472986f74fd237e6b5f92d",
+      "starsAtSelection": 18843,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "nuclear-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/nukeop/nuclear.git",
+      "revision": "d391fd7596a1436f949098303e61c5d0d67a9d7a",
+      "starsAtSelection": 18021,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "seelen-ui-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/eythaann/Seelen-UI.git",
+      "revision": "7072e32af46cde5938bdfcac0f126bfc16b5382b",
+      "starsAtSelection": 17303,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "arnis-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/louis-e/arnis.git",
+      "revision": "d52229f7377c035f5ba705e21e55d4e6dc8a6cbf",
+      "starsAtSelection": 16755,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "pakeplus-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/Sjj1024/PakePlus.git",
+      "revision": "50b98cd3e6e3de753ac8441a444ae6590316b3fc",
+      "starsAtSelection": 13549,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "clash-nyanpasu-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/libnyanpasu/clash-nyanpasu.git",
+      "revision": "d2039e55f475cba5e9e4e8c5abadd3ca406aff95",
+      "starsAtSelection": 13077,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist."
+    },
+    {
+      "id": "note-gen-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/codexu/note-gen.git",
+      "revision": "b3813b4cf5d3013b5b9be75b9b393daa7bcdabeb",
+      "starsAtSelection": 12281,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "rustdesk-server-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/rustdesk/rustdesk-server.git",
+      "revision": "91fb928c6e9e7e61c9c8f569057e0a71b591c25b",
+      "starsAtSelection": 10046,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "dbx-tauri",
+      "platform": "tauri",
+      "repository": "https://github.com/t8y2/dbx.git",
+      "revision": "ce7739fcda97f45531fc23166acbfe7558b9b6de",
+      "starsAtSelection": 9681,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "rustdesk-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/rustdesk/rustdesk.git",
+      "revision": "137298e05a10ebac2b12c933b7efebc7c217adec",
+      "starsAtSelection": 118024,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "localsend-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/localsend/localsend.git",
+      "revision": "645ad01d73474afe1c173cb958554532b16eb8c0",
+      "starsAtSelection": 84975,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "flclash-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/chen08209/FlClash.git",
+      "revision": "ac2f6b919ec1ad395b61b4bb1e714a39c750babe",
+      "starsAtSelection": 44929,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "ente-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/ente/ente.git",
+      "revision": "a847a5a12c4c2a55a9b46c7af79a37c1686f0352",
+      "starsAtSelection": 27612,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "kazumi-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/Predidit/Kazumi.git",
+      "revision": "9d4fbee95762c42376507e329bb9ad197da927f4",
+      "starsAtSelection": 27522,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Self-contained Flutter product with desktop and Android entry points. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing."
+    },
+    {
+      "id": "gopeed-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/GopeedLab/gopeed.git",
+      "revision": "c01d11305ce718fabba3a8175e5fec24d78281a8",
+      "starsAtSelection": 25185,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Cross-platform Flutter download manager with substantial native control coverage. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing."
+    },
+    {
+      "id": "piliplus-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/bggRGjQaUbCoE/PiliPlus.git",
+      "revision": "24e17c5cdd669edc9e87530f368b14475677af6b",
+      "starsAtSelection": 15898,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "gsy-github-app-flutter-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/CarGuo/gsy_github_app_flutter.git",
+      "revision": "35f3a7bd110562b4032e17932490fd7890bc01d9",
+      "starsAtSelection": 15462,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "pilipala-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/guozhigq/pilipala.git",
+      "revision": "06f23f67ca61f22db42ebabd9b979b2c2f4fa808",
+      "starsAtSelection": 13851,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "supertonic-flutter",
+      "platform": "flutter",
+      "repository": "https://github.com/supertone-inc/supertonic.git",
+      "revision": "dff55dc00064c398736080c78195f577527832ae",
+      "starsAtSelection": 12977,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "steamtools-android",
+      "platform": "android",
+      "repository": "https://github.com/BeyondDimension/SteamTools.git",
+      "revision": "86122510b49c087cf55c4e923a45288aa819b95a",
+      "starsAtSelection": 26116,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist."
+    },
+    {
+      "id": "rtranslator-android",
+      "platform": "android",
+      "repository": "https://github.com/niedev/RTranslator.git",
+      "revision": "e1cd028ac73b072c84773b259e48d841ca8f87d1",
+      "starsAtSelection": 10232,
+      "license": "Apache-2.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist."
+    },
+    {
+      "id": "simpmusic-android",
+      "platform": "android",
+      "repository": "https://github.com/maxrave-dev/SimpMusic.git",
+      "revision": "2a2e8ecd5740b85642e4736664537395419a7a4e",
+      "starsAtSelection": 9846,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "pixiv-shaft-android",
+      "platform": "android",
+      "repository": "https://github.com/CeuiLiSA/Pixiv-Shaft.git",
+      "revision": "c3b9c11ec4817734f0d0e58c6dfffc961c2d2a0c",
+      "starsAtSelection": 7439,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion."
+    },
+    {
+      "id": "moonlight-android-android",
+      "platform": "android",
+      "repository": "https://github.com/moonlight-stream/moonlight-android.git",
+      "revision": "f10085f552b367cf7203007693d91c322a0a2936",
+      "starsAtSelection": 6822,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist."
+    },
+    {
+      "id": "devtoys-winui",
+      "platform": "winui",
+      "repository": "https://github.com/DevToys-app/DevToys.git",
+      "revision": "7e12df8448aa1f6aec4a8736b3e06a1c90530715",
+      "starsAtSelection": 31756,
+      "license": "MIT",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Large real Windows desktop product with diverse native controls and no account requirement. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing."
+    },
+    {
+      "id": "lively-winui",
+      "platform": "winui",
+      "repository": "https://github.com/rocksdanister/lively.git",
+      "revision": "c1036feb664960722e34bf4309042c247d6a909d",
+      "starsAtSelection": 19164,
+      "license": "GPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave."
+    },
+    {
+      "id": "rytunex-winui",
+      "platform": "winui",
+      "repository": "https://github.com/rayenghanmi/RyTuneX.git",
+      "revision": "c0384ffd0a4c5e7006959c82203f153cdb1b6d3d",
+      "starsAtSelection": 5178,
+      "license": "AGPL-3.0",
+      "metadataStatus": "defer",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Native Windows utility with many WinUI controls; valuable only in read-only navigation mode. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing."
+    },
+    {
+      "id": "maui-winui",
+      "platform": "winui",
+      "repository": "https://github.com/dotnet/maui.git",
+      "revision": "0395a53b66f85d7b6fd6732f9b2f8a50eb7d70cb",
+      "starsAtSelection": 23283,
+      "license": "MIT",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    },
+    {
+      "id": "uno-winui",
+      "platform": "winui",
+      "repository": "https://github.com/unoplatform/uno.git",
+      "revision": "77edbf0cca799bd953e44283cb6bfa2a2c97c26a",
+      "starsAtSelection": 9979,
+      "license": "Apache-2.0",
+      "metadataStatus": "reject",
+      "executionStatus": "not_eligible",
+      "reviewReason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app."
+    }
+  ]
+}

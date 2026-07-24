@@ -1,0 +1,4869 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "commandTimeoutSec": 900,
+    "mapBudget": 72,
+    "fuzzRuns": 3,
+    "fuzzBudget": 24,
+    "reproductionRuns": 3
+  },
+  "targets": [
+    {
+      "id": "33-js-concepts-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/leonardomso/33-js-concepts.git",
+      "revision": "16d0d95c02b19df6a8c841f1a0012d7b7367a340",
+      "starsAtSelection": 66485,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "leonardomso/33-js-concepts",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Educational link collection, not an executable end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "actual-budget-web",
+      "tier": "A",
+      "enabled": true,
+      "platform": "web",
+      "repository": "https://github.com/actualbudget/actual.git",
+      "revision": "b37bfe2cb726f1ef43d6270266a85042c0abf7d2",
+      "starsAtSelection": 27464,
+      "license": "MIT",
+      "setup": [
+        "corepack yarn install --immutable"
+      ],
+      "serve": "corepack yarn start:browser",
+      "readyUrl": "http://127.0.0.1:3001/",
+      "target": "http://127.0.0.1:3001/",
+      "tags": [
+        "web",
+        "react",
+        "production"
+      ]
+    },
+    {
+      "id": "alerter-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/Tapadoo/Alerter.git",
+      "revision": "0681eec6b86f164d44effe8ff145b737c83ba5f4",
+      "starsAtSelection": 5512,
+      "license": "MIT",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "kotlin",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "Tapadoo/Alerter",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Small native Android sample app with many dialogs and transient UI states. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "alt-sendme-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/tonyantony300/alt-sendme.git",
+      "revision": "3a797ca2e4bdc11ad0961eb051cde53be71d61f3",
+      "starsAtSelection": 8474,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "tonyantony300/alt-sendme",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "anarlog-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/fastrepl/anarlog.git",
+      "revision": "8d5c2377d3d9d88f0a8495a3fef1c52d5797a518",
+      "starsAtSelection": 8797,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "fastrepl/anarlog",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "ant-design-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/ant-design/ant-design.git",
+      "revision": "7b6b27185376b6ecb105b3fd7a173e995a88bd33",
+      "starsAtSelection": 98643,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "ant-design/ant-design",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Component library and documentation monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "appflowy-flutter",
+      "tier": "A",
+      "enabled": false,
+      "platform": "flutter",
+      "repository": "https://github.com/AppFlowy-IO/AppFlowy.git",
+      "revision": "5cf3a365dec0d59f64bad1ee4bb1050471a39b93",
+      "starsAtSelection": 73615,
+      "license": "AGPL-3.0",
+      "tags": [
+        "flutter",
+        "desktop",
+        "android",
+        "heavy"
+      ]
+    },
+    {
+      "id": "appwrite-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/appwrite/appwrite.git",
+      "revision": "f962b03a6ecab2e69e59dbb21676346cb5eccdea",
+      "starsAtSelection": 56549,
+      "license": "BSD-3-Clause",
+      "tags": [
+        "defer",
+        "discovered",
+        "react",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "appwrite/appwrite",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Service-heavy backend platform requiring Docker services and project setup before its console is meaningful.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "arnis-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/louis-e/arnis.git",
+      "revision": "d52229f7377c035f5ba705e21e55d4e6dc8a6cbf",
+      "starsAtSelection": 16755,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "louis-e/arnis",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "awesome-electron-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/sindresorhus/awesome-electron.git",
+      "revision": "8a8126103752fe4e47cc0aa36711286e58ba7864",
+      "starsAtSelection": 27212,
+      "license": "CC0-1.0",
+      "tags": [
+        "discovered",
+        "electron",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "sindresorhus/awesome-electron",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "awesome-tauri-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/tauri-apps/awesome-tauri.git",
+      "revision": "c625de266743519d82105ff42ea46528769ec3df",
+      "starsAtSelection": 7875,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "tauri-apps/awesome-tauri",
+        "defaultBranch": "dev"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "bangumi-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/czy0729/Bangumi.git",
+      "revision": "fe55b2600ab0293fd89725622ee73df8a332cfe1",
+      "starsAtSelection": 5722,
+      "license": "MIT",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "czy0729/Bangumi",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Real Compose Android client with rich navigation; useful for semantics reconciliation. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "bloc-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/felangel/bloc.git",
+      "revision": "035d1e542bdd3dbbf439dfafc25fe4b84805fb28",
+      "starsAtSelection": 12471,
+      "license": "MIT",
+      "tags": [
+        "dart",
+        "discovered",
+        "flutter",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "felangel/bloc",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "bongocat-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/ayangweb/BongoCat.git",
+      "revision": "44f44bcf2b17b8e16463ad479a477a949d01cc9a",
+      "starsAtSelection": 21770,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "ayangweb/BongoCat",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "bottom-tui",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "tui",
+      "repository": "https://github.com/ClementTsang/bottom.git",
+      "revision": "eb9b027c0368faa1bd22a1f9a17860711a42af53",
+      "starsAtSelection": 13721,
+      "license": "MIT",
+      "tags": [
+        "qualified",
+        "reviewed",
+        "rust",
+        "safe-local",
+        "system-monitor",
+        "tui",
+        "volatile"
+      ],
+      "discovery": {
+        "fullName": "ClementTsang/bottom",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Persistent standalone system-monitor TUI; volatile metrics make it a useful signature-normalization stress target.",
+        "source": "tui.json",
+        "appliedTags": [
+          "tui",
+          "rust",
+          "system-monitor",
+          "volatile",
+          "safe-local"
+        ]
+      },
+      "tier": "A",
+      "setup": [
+        "cargo build --release --locked"
+      ],
+      "target": "./target/release/btm"
+    },
+    {
+      "id": "bubbletea-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/charmbracelet/bubbletea.git",
+      "revision": "fc707bb7ea0161405bb6c653ec93f6a9c6a72fe1",
+      "starsAtSelection": 43665,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "charmbracelet/bubbletea",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "TUI framework repository, not one stable end-user application; examples are corpus fixtures rather than OSS app targets.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "cc-switch-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/farion1231/cc-switch.git",
+      "revision": "50270d5e42c7f7c0e816ad8f33103bd4e12b72dd",
+      "starsAtSelection": 115725,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "farion1231/cc-switch",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "chat-ui-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/huggingface/chat-ui.git",
+      "revision": "ffa7f16258691c555f895c7b4e8367047c038743",
+      "starsAtSelection": 10817,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "huggingface/chat-ui",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Chat application requires model endpoint configuration and MongoDB for representative workflows.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "clash-nyanpasu-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/libnyanpasu/clash-nyanpasu.git",
+      "revision": "d2039e55f475cba5e9e4e8c5abadd3ca406aff95",
+      "starsAtSelection": 13077,
+      "license": "GPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "libnyanpasu/clash-nyanpasu",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "clash-party-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/mihomo-party-org/clash-party.git",
+      "revision": "6d26c695115378bd827d18fc0e5cf305341d36ea",
+      "starsAtSelection": 25316,
+      "license": "GPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "mihomo-party-org/clash-party",
+        "defaultBranch": "smart_core"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "cobalt-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/imputnet/cobalt.git",
+      "revision": "a636575b09de1fc55d9b8cd98cac88f5f2f16b42",
+      "starsAtSelection": 41489,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "imputnet/cobalt",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Frontend depends on a separately configured media-download API and exercises third-party network services.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "codewhale-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/Hmbown/CodeWhale.git",
+      "revision": "3e97b278e25e764f1ff6556af98e401fad670ddb",
+      "starsAtSelection": 39678,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "Hmbown/CodeWhale",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "AI agent harness whose meaningful operation can execute tools and requires model/service configuration; unsafe for generic fuzzing.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "coolify-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/coollabsio/coolify.git",
+      "revision": "e7dff30b7c998c301fd91bd169727b90c59ec291",
+      "starsAtSelection": 58264,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "php",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "coollabsio/coolify",
+        "defaultBranch": "v4.x"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Infrastructure management product requires a multi-service Docker environment and privileged host integration.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "create-react-app-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/react/create-react-app.git",
+      "revision": "6254386531d263688ccfa542d0e628fbc0de0b28",
+      "starsAtSelection": 103306,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "react/create-react-app",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Deprecated application scaffolding tool, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "daisyui-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/saadeghi/daisyui.git",
+      "revision": "c64281536db0d30209988e97b7748916a79d7d90",
+      "starsAtSelection": 41605,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "saadeghi/daisyui",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "CSS component library and documentation site, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "dbx-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/t8y2/dbx.git",
+      "revision": "ce7739fcda97f45531fc23166acbfe7558b9b6de",
+      "starsAtSelection": 9681,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "t8y2/dbx",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "deepseek-reasonix-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/esengine/DeepSeek-Reasonix.git",
+      "revision": "0939c1de51ac1cf8cb2942928523ba514ac10f80",
+      "starsAtSelection": 26628,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "esengine/DeepSeek-Reasonix",
+        "defaultBranch": "main-v2"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "AI coding agent requiring external model credentials and capable of source/tool mutation.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "deskreen-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/pavlobu/deskreen.git",
+      "revision": "b5dc3d4d1a74ec38091d36578fd84174db3792bc",
+      "starsAtSelection": 21129,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "pavlobu/deskreen",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "desktop-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/desktop/desktop.git",
+      "revision": "d9080117b1fd01193d3eee51ae243714468c8176",
+      "starsAtSelection": 21671,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "desktop/desktop",
+        "defaultBranch": "development"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "dev-sidecar-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/docmirror/dev-sidecar.git",
+      "revision": "da1721e4e208ab1522dd1e926b253dd3de8af604",
+      "starsAtSelection": 23120,
+      "license": "MPL-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "javascript",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "docmirror/dev-sidecar",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "devtoys-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/DevToys-app/DevToys.git",
+      "revision": "7e12df8448aa1f6aec4a8736b3e06a1c90530715",
+      "starsAtSelection": 31756,
+      "license": "MIT",
+      "tags": [
+        "c#",
+        "defer",
+        "discovered",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "DevToys-app/DevToys",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Large real Windows desktop product with diverse native controls and no account requirement. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "dio-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/cfug/dio.git",
+      "revision": "08a1fee090ce072fcd077f8c2f980d8e92b9c7c6",
+      "starsAtSelection": 12827,
+      "license": "MIT",
+      "tags": [
+        "dart",
+        "discovered",
+        "flutter",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "cfug/dio",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "dive-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/wagoodman/dive.git",
+      "revision": "d6c691947f8fda635c952a17ee3b7555379d58f0",
+      "starsAtSelection": 54308,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "wagoodman/dive",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Real persistent TUI, but it needs a Docker/OCI image source and currently the lab has no bounded Docker fixture lifecycle or cleanup adapter.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "docsify-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/docsifyjs/docsify.git",
+      "revision": "e6ab47cff0f3d201bb7f2504a5fa46419f4824eb",
+      "starsAtSelection": 31369,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "reject",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "docsifyjs/docsify",
+        "defaultBranch": "develop"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Documentation-site generator; repository UI is its documentation rather than an application workflow.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "docusaurus-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/facebook/docusaurus.git",
+      "revision": "80319585a49a2bce46cd2e157b2d13a8b691b8e0",
+      "starsAtSelection": 65565,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "facebook/docusaurus",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Documentation framework monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "electron-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/electron/electron.git",
+      "revision": "8215b5aa536ec6ae121003bc618bdd825bdbbb0f",
+      "starsAtSelection": 121960,
+      "license": "MIT",
+      "tags": [
+        "c++",
+        "discovered",
+        "electron",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "electron/electron",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "electron-react-boilerplate-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate.git",
+      "revision": "484a66bda78ea3ead4b693ab9dca3e96baf4fdcc",
+      "starsAtSelection": 24245,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "electron",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "electron-react-boilerplate/electron-react-boilerplate",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "element-plus-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/element-plus/element-plus.git",
+      "revision": "b308b60e81f8e0d1302b24eb14cc1f52dd9fa199",
+      "starsAtSelection": 27588,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "element-plus/element-plus",
+        "defaultBranch": "dev"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Vue component library and showcase, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "element-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/ElemeFE/element.git",
+      "revision": "c345bb453bf11badb4831a6a3f600c9372b3a336",
+      "starsAtSelection": 54111,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "ElemeFE/element",
+        "defaultBranch": "dev"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Legacy Vue component library, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "embla-carousel-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/davidjerleke/embla-carousel.git",
+      "revision": "2d84c0b6ce9674ee7249ecf6120f7bcd711814fe",
+      "starsAtSelection": 8335,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "davidjerleke/embla-carousel",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Carousel library monorepo with playgrounds, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "ente-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/ente/ente.git",
+      "revision": "a847a5a12c4c2a55a9b46c7af79a37c1686f0352",
+      "starsAtSelection": 27612,
+      "license": "AGPL-3.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "ente/ente",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "expo-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/expo/expo.git",
+      "revision": "87aa450fd459ac5250389f68a6276dba15614e76",
+      "starsAtSelection": 50570,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "expo/expo",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Mobile application framework monorepo, not a web end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "filebrowser-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/filebrowser/filebrowser.git",
+      "revision": "fe7efb2e6afe66774cd86a5b0a03033bd514d0c0",
+      "starsAtSelection": 35475,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "filebrowser/filebrowser",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Real application, but representative testing needs a built Go server, a disposable filesystem fixture, and authentication bootstrap.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "files-winui",
+      "tier": "A",
+      "enabled": false,
+      "platform": "winui",
+      "repository": "https://github.com/files-community/Files.git",
+      "revision": "cdb263b1009cfd0ba33ad85fab63d40476f04642",
+      "starsAtSelection": 44232,
+      "license": "MIT",
+      "tags": [
+        "windows",
+        "winui",
+        "remote"
+      ]
+    },
+    {
+      "id": "flame-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/flame-engine/flame.git",
+      "revision": "2061a4ffb745a94d53b1625a4dcc4855eddfda50",
+      "starsAtSelection": 10662,
+      "license": "MIT",
+      "tags": [
+        "dart",
+        "discovered",
+        "flutter",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "flame-engine/flame",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "flclash-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/chen08209/FlClash.git",
+      "revision": "ac2f6b919ec1ad395b61b4bb1e714a39c750babe",
+      "starsAtSelection": 44929,
+      "license": "GPL-3.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "chen08209/FlClash",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "flet-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/flet-dev/flet.git",
+      "revision": "89d6b9f9796b7374ae9adfa83764a9f5e7e2bea7",
+      "starsAtSelection": 16320,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "flutter",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "flet-dev/flet",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "fluentui-system-icons-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/microsoft/fluentui-system-icons.git",
+      "revision": "ab8f4c159d594b464943ab304c944e081e5e041e",
+      "starsAtSelection": 10675,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "flutter",
+        "html",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "microsoft/fluentui-system-icons",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "flutter-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/flutter/flutter.git",
+      "revision": "f9cc6b0492e6f4c4c09d5067b2e3c8a6c9962875",
+      "starsAtSelection": 177796,
+      "license": "BSD-3-Clause",
+      "tags": [
+        "dart",
+        "discovered",
+        "flutter",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "flutter/flutter",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "free-programming-books-zh-cn-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/justjavac/free-programming-books-zh_CN.git",
+      "revision": "2ca0d17c40c04d530938280bfcc0d65174052b27",
+      "starsAtSelection": 117324,
+      "license": "GPL-3.0",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "justjavac/free-programming-books-zh_CN",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Curated book-link collection, not an executable application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "freecodecamp-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/freeCodeCamp/freeCodeCamp.git",
+      "revision": "1e192373bb7092a1732b01aceab38d98a3a99131",
+      "starsAtSelection": 451535,
+      "license": "BSD-3-Clause",
+      "tags": [
+        "defer",
+        "discovered",
+        "react",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "freeCodeCamp/freeCodeCamp",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Large learning platform requiring database, API, seeded data, and multiple processes for useful coverage.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "fx-tui",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "tui",
+      "repository": "https://github.com/antonmedv/fx.git",
+      "revision": "bb2c34476500c3393fdc62d50ca5a2080e60bf06",
+      "starsAtSelection": 20528,
+      "license": "MIT",
+      "tags": [
+        "fixture",
+        "go",
+        "json",
+        "qualified",
+        "reviewed",
+        "safe-local",
+        "tui"
+      ],
+      "discovery": {
+        "fullName": "antonmedv/fx",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Persistent JSON browser with a deterministic local document fixture.",
+        "source": "tui.json",
+        "appliedTags": [
+          "tui",
+          "go",
+          "json",
+          "fixture",
+          "safe-local"
+        ]
+      },
+      "tier": "A",
+      "setup": [
+        "mkdir -p .lab-bin .lab-fixture && go build -o .lab-bin/fx .",
+        "printf '%s\\n' '{\"users\":[{\"id\":1,\"name\":\"Ada\",\"active\":true},{\"id\":2,\"name\":\"Linus\",\"active\":false}],\"meta\":{\"count\":2,\"next\":null}}' > .lab-fixture/data.json"
+      ],
+      "target": "./.lab-bin/fx .lab-fixture/data.json"
+    },
+    {
+      "id": "gatsby-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/gatsbyjs/gatsby.git",
+      "revision": "1f38c85963fd6bcfa9ccee2f925e5e02b00eafbb",
+      "starsAtSelection": 55947,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "gatsbyjs/gatsby",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Static-site framework monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "getx-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/jonataslaw/getx.git",
+      "revision": "e3c8fa04ae65ebf7ff0128dbeb2dc91d4dafa429",
+      "starsAtSelection": 11191,
+      "license": "MIT",
+      "tags": [
+        "dart",
+        "discovered",
+        "flutter",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "jonataslaw/getx",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "gh-dash-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/dlvhdr/gh-dash.git",
+      "revision": "a613ef744c99ef8d8ead33467813c6ee6086af52",
+      "starsAtSelection": 12038,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "dlvhdr/gh-dash",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Requires authenticated GitHub API state; the lab intentionally strips GitHub credentials and must not fuzz a real account.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "gitbutler-tauri",
+      "tier": "A",
+      "enabled": false,
+      "platform": "tauri",
+      "repository": "https://github.com/gitbutlerapp/gitbutler.git",
+      "revision": "efc0ad3e93f7cc6891e0c44d57dc748c98e0491e",
+      "starsAtSelection": 21283,
+      "license": "FSL-1.1-MIT",
+      "setup": [
+        "corepack pnpm install --frozen-lockfile"
+      ],
+      "tags": [
+        "tauri",
+        "desktop",
+        "heavy"
+      ]
+    },
+    {
+      "id": "gitea-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/go-gitea/gitea.git",
+      "revision": "f803f8e26946aceb2e3e309ea85dd90a19205f88",
+      "starsAtSelection": 56772,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "go-gitea/gitea",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Real application, but useful testing requires a built server plus deterministic database, repository, and account fixtures.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "gitui-tui",
+      "tier": "A",
+      "enabled": false,
+      "platform": "tui",
+      "repository": "https://github.com/gitui-org/gitui.git",
+      "revision": "685cca91fd5f83d1c6c14a0aefc057f71872acea",
+      "starsAtSelection": 22228,
+      "license": "MIT",
+      "setup": [
+        "cargo build --release",
+        "git init .lab-fixture && git -C .lab-fixture config user.email lab@example.invalid && git -C .lab-fixture config user.name reproit-lab && printf 'seed\\n' > .lab-fixture/seed.txt && git -C .lab-fixture add seed.txt && git -C .lab-fixture commit -m seed && printf '\\n.reproit/\\n' >> .lab-fixture/.git/info/exclude"
+      ],
+      "workingDirectory": ".lab-fixture",
+      "target": "../target/release/gitui",
+      "tags": [
+        "tui",
+        "rust",
+        "git"
+      ]
+    },
+    {
+      "id": "goaccess-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/allinurl/goaccess.git",
+      "revision": "45780510636acf5623ae06e00fe04e54ad6f899b",
+      "starsAtSelection": 20694,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "allinurl/goaccess",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "gopeed-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/GopeedLab/gopeed.git",
+      "revision": "c01d11305ce718fabba3a8175e5fec24d78281a8",
+      "starsAtSelection": 25185,
+      "license": "GPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "GopeedLab/gopeed",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Cross-platform Flutter download manager with substantial native control coverage. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "gsy-github-app-flutter-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/CarGuo/gsy_github_app_flutter.git",
+      "revision": "35f3a7bd110562b4032e17932490fd7890bc01d9",
+      "starsAtSelection": 15462,
+      "license": "Apache-2.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "CarGuo/gsy_github_app_flutter",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "harper-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/Automattic/harper.git",
+      "revision": "738c73b21e30f28bcaab8a6da643bb5851215160",
+      "starsAtSelection": 11031,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "Automattic/harper",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Grammar-checking library and integrations; the repository is not a standalone web application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "headlessui-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/tailwindlabs/headlessui.git",
+      "revision": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+      "starsAtSelection": 28658,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "tailwindlabs/headlessui",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Headless component library and documentation, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "hoppscotch-web",
+      "tier": "A",
+      "enabled": false,
+      "platform": "web",
+      "repository": "https://github.com/hoppscotch/hoppscotch.git",
+      "revision": "afc2cf181c16e56647b099e5d18cfe55710c6cdd",
+      "starsAtSelection": 79775,
+      "license": "MIT",
+      "setup": [
+        "corepack pnpm install --frozen-lockfile"
+      ],
+      "serve": "corepack pnpm run dev --host 127.0.0.1",
+      "readyUrl": "http://127.0.0.1:3000/",
+      "target": "http://127.0.0.1:3000/",
+      "tags": [
+        "web",
+        "vue",
+        "production",
+        "heavy"
+      ]
+    },
+    {
+      "id": "htop-tui",
+      "tier": "A",
+      "enabled": false,
+      "platform": "tui",
+      "repository": "https://github.com/htop-dev/htop.git",
+      "revision": "1ef42260c441d6d5e41d2a3d4638ff5d14311a90",
+      "starsAtSelection": 8168,
+      "license": "GPL-2.0-or-later",
+      "setup": [
+        "./autogen.sh && ./configure && make -j2"
+      ],
+      "target": "./htop",
+      "tags": [
+        "tui",
+        "c",
+        "volatile"
+      ]
+    },
+    {
+      "id": "hula-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/HuLaSpark/HuLa.git",
+      "revision": "b28773ef32e57bc2103578812efcc10b3a77b566",
+      "starsAtSelection": 7435,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "HuLaSpark/HuLa",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "immich-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/immich-app/immich.git",
+      "revision": "557189d7a8c182b3f4271bb31db2228f3844b68b",
+      "starsAtSelection": 107248,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "immich-app/immich",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Photo-management product requires its server, database, cache, and media fixtures.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "intl-tel-input-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/jackocnr/intl-tel-input.git",
+      "revision": "a8ee885a28c940e1d7a2d6ca1f0f092aea0d8534",
+      "starsAtSelection": 8227,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "jackocnr/intl-tel-input",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Input-widget library and demo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "ionic-framework-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/ionic-team/ionic-framework.git",
+      "revision": "4f2ab734fa62389f0b757746a8ed4d05697ef81f",
+      "starsAtSelection": 52573,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "ionic-team/ionic-framework",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Cross-platform UI framework monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "kap-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/wulkano/Kap.git",
+      "revision": "c42692fa63ac71ed192e01684beb78a1b864aa88",
+      "starsAtSelection": 19274,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "wulkano/Kap",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "kazumi-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/Predidit/Kazumi.git",
+      "revision": "9d4fbee95762c42376507e329bb9ad197da927f4",
+      "starsAtSelection": 27522,
+      "license": "GPL-3.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "Predidit/Kazumi",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Self-contained Flutter product with desktop and Android entry points. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "kit-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/sveltejs/kit.git",
+      "revision": "5c38e515db7fbb92e5ae01db84b4f0040a02f187",
+      "starsAtSelection": 20654,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "reject",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "sveltejs/kit",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Svelte application framework source repository, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "lazygit-tui",
+      "tier": "A",
+      "enabled": true,
+      "platform": "tui",
+      "repository": "https://github.com/jesseduffield/lazygit.git",
+      "revision": "bea025f5b7abbefe306a252826f1ccb2482baa00",
+      "starsAtSelection": 80251,
+      "license": "MIT",
+      "setup": [
+        "mkdir -p .lab-bin && go build -o .lab-bin/lazygit .",
+        "git init .lab-fixture && git -C .lab-fixture config user.email lab@example.invalid && git -C .lab-fixture config user.name reproit-lab && printf 'seed\\n' > .lab-fixture/seed.txt && git -C .lab-fixture add seed.txt && git -C .lab-fixture commit -m seed && printf '\\n.reproit/\\n' >> .lab-fixture/.git/info/exclude"
+      ],
+      "workingDirectory": ".lab-fixture",
+      "target": "../.lab-bin/lazygit",
+      "tags": [
+        "tui",
+        "go",
+        "git"
+      ]
+    },
+    {
+      "id": "lipgloss-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/charmbracelet/lipgloss.git",
+      "revision": "10f9584edb197ddbbfc789081d33b6fadaea5742",
+      "starsAtSelection": 11535,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "charmbracelet/lipgloss",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Terminal styling library, not an end-user application.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "lively-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/rocksdanister/lively.git",
+      "revision": "c1036feb664960722e34bf4309042c247d6a909d",
+      "starsAtSelection": 19164,
+      "license": "GPL-3.0",
+      "tags": [
+        "c#",
+        "defer",
+        "discovered",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "rocksdanister/lively",
+        "defaultBranch": "core-separation"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "lnav-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/tstack/lnav.git",
+      "revision": "8c3672b33ccea92ec729a47895039c6668222eb0",
+      "starsAtSelection": 10430,
+      "license": "BSD-2-Clause",
+      "tags": [
+        "defer",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "tstack/lnav",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "localsend-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/localsend/localsend.git",
+      "revision": "645ad01d73474afe1c173cb958554532b16eb8c0",
+      "starsAtSelection": 84975,
+      "license": "Apache-2.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "localsend/localsend",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "logseq-electron",
+      "tier": "A",
+      "enabled": false,
+      "platform": "electron",
+      "repository": "https://github.com/logseq/logseq.git",
+      "revision": "12fc66e5b5244f6b9e3863710e6c1da29391c0bc",
+      "starsAtSelection": 43778,
+      "license": "AGPL-3.0",
+      "setup": [
+        "corepack yarn install --immutable"
+      ],
+      "tags": [
+        "electron",
+        "desktop",
+        "heavy"
+      ]
+    },
+    {
+      "id": "lowdb-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/typicode/lowdb.git",
+      "revision": "8a6fce9b72f769b22533f0979fbc2e73180f8112",
+      "starsAtSelection": 22560,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "electron",
+        "javascript",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "typicode/lowdb",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "lx-music-desktop-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/lyswhut/lx-music-desktop.git",
+      "revision": "9c364b482e5621a1d38b50e8610d2fb974457e6e",
+      "starsAtSelection": 52063,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "lyswhut/lx-music-desktop",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Electron desktop music client misclassified as web; workflows depend on third-party music services.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "mahapps-metro-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/MahApps/MahApps.Metro.git",
+      "revision": "72099e310bac2d12ac98fd7560b69679252519f5",
+      "starsAtSelection": 9813,
+      "license": "MIT",
+      "tags": [
+        "c#",
+        "discovered",
+        "reject",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "MahApps/MahApps.Metro",
+        "defaultBranch": "develop"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "marktext-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/marktext/marktext.git",
+      "revision": "43bd8b77795fb27b1a9512737c000f7362031ea0",
+      "starsAtSelection": 58483,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "marktext/marktext",
+        "defaultBranch": "develop"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Electron desktop editor misclassified as web and better exercised through the desktop backend.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "material-ui-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/mui/material-ui.git",
+      "revision": "ccd10f7e888dca0e15b6f9e69e285aad0590c502",
+      "starsAtSelection": 98565,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "mui/material-ui",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "React component library and documentation monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "maui-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/dotnet/maui.git",
+      "revision": "0395a53b66f85d7b6fd6732f9b2f8a50eb7d70cb",
+      "starsAtSelection": 23283,
+      "license": "MIT",
+      "tags": [
+        "c#",
+        "discovered",
+        "reject",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "dotnet/maui",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "memos-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/usememos/memos.git",
+      "revision": "a9ac008a689cf45b977ae47d904ac5392f055851",
+      "starsAtSelection": 61471,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "react",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "usememos/memos",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Real application, but useful workflows require the Go server, persistent database, and deterministic account bootstrap.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "microsoft-ui-xaml-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/microsoft/microsoft-ui-xaml.git",
+      "revision": "d505d1ddf17e1f0bd796fa7bf4aa2e3fdebbfd6e",
+      "starsAtSelection": 7739,
+      "license": "MIT",
+      "tags": [
+        "c++",
+        "discovered",
+        "reject",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "microsoft/microsoft-ui-xaml",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "mitosis-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/BuilderIO/mitosis.git",
+      "revision": "a2434f9632438133ce08e17b0b646de378dfb5ca",
+      "starsAtSelection": 13882,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "BuilderIO/mitosis",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Component compiler and examples monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "moonlight-android-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/moonlight-stream/moonlight-android.git",
+      "revision": "f10085f552b367cf7203007693d91c322a0a2936",
+      "starsAtSelection": 6822,
+      "license": "GPL-3.0",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "moonlight-stream/moonlight-android",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "motrix-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/agalwood/Motrix.git",
+      "revision": "7012040fec926e16fe8f6c403cf038527f5c18b9",
+      "starsAtSelection": 52229,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "javascript",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "agalwood/Motrix",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "nativescript-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/NativeScript/NativeScript.git",
+      "revision": "d41dcd7a93b0b06afeb4f4d225678cc1d0e83a14",
+      "starsAtSelection": 25555,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "NativeScript/NativeScript",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Native mobile framework source repository misclassified as web.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "neohtop-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/Abdenasser/neohtop.git",
+      "revision": "a034e4b931d6e8daf183205e9d122f0d6a8f0f41",
+      "starsAtSelection": 9071,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "Abdenasser/neohtop",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Tauri desktop system monitor; its browser dev surface lacks the native metrics bridge.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "next-js-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/vercel/next.js.git",
+      "revision": "1bd2fd585aac793ca2589e6f18f17a412fd11005",
+      "starsAtSelection": 140747,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "vercel/next.js",
+        "defaultBranch": "canary"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Web framework monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "nextchat-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/ChatGPTNextWeb/NextChat.git",
+      "revision": "706a18b95b714ab29b2a4842d3b9ff4f887935d5",
+      "starsAtSelection": 88439,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "react",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "ChatGPTNextWeb/NextChat",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Coverage exploration can submit the composer and contact a configured upstream API; defer until the lab enforces an action deny-list and outbound network isolation.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "nnn-tui",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "tui",
+      "repository": "https://github.com/jarun/nnn.git",
+      "revision": "458a1510a53b6a1faf3598576ef53e20a8c47153",
+      "starsAtSelection": 21695,
+      "license": "BSD-2-Clause",
+      "tags": [
+        "c",
+        "file-manager",
+        "fixture",
+        "qualified",
+        "reviewed",
+        "safe-local",
+        "tui"
+      ],
+      "discovery": {
+        "fullName": "jarun/nnn",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Persistent local file manager with a disposable directory tree.",
+        "source": "tui.json",
+        "appliedTags": [
+          "tui",
+          "c",
+          "file-manager",
+          "fixture",
+          "safe-local"
+        ]
+      },
+      "tier": "A",
+      "setup": [
+        "make -j2",
+        "mkdir -p .lab-fixture/docs .lab-fixture/src && printf 'alpha\\n' > .lab-fixture/docs/readme.txt && printf 'int main(void) { return 0; }\\n' > .lab-fixture/src/main.c && printf '\\n.reproit/\\n' > .lab-fixture/.gitignore"
+      ],
+      "workingDirectory": ".lab-fixture",
+      "target": "../nnn -d"
+    },
+    {
+      "id": "note-gen-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/codexu/note-gen.git",
+      "revision": "b3813b4cf5d3013b5b9be75b9b393daa7bcdabeb",
+      "starsAtSelection": 12281,
+      "license": "GPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "codexu/note-gen",
+        "defaultBranch": "dev"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "nuclear-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/nukeop/nuclear.git",
+      "revision": "d391fd7596a1436f949098303e61c5d0d67a9d7a",
+      "starsAtSelection": 18021,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "nukeop/nuclear",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "number-flow-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/barvian/number-flow.git",
+      "revision": "ebe7341f351813897a388f218bdd268b4cad1f0b",
+      "starsAtSelection": 7515,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "barvian/number-flow",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Animated-number component library monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "nuxt-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/nuxt/nuxt.git",
+      "revision": "33f0fdb9d208355c5f76e4d56211d90b6a77c3bd",
+      "starsAtSelection": 60662,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "nuxt/nuxt",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Vue application framework monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "oh-my-pi-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/can1357/oh-my-pi.git",
+      "revision": "7aa1d581c67ad9abb7f2a11b6621da2caf446d54",
+      "starsAtSelection": 17198,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "can1357/oh-my-pi",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "AI coding agent with browser, LSP, subagent, and mutation capabilities; not safe for an unguided fuzz campaign.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "oha-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/hatoo/oha.git",
+      "revision": "6af886c63fe1995825c30840c48c25be75c129bd",
+      "starsAtSelection": 10393,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "hatoo/oha",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Interactive load generator requires a controlled loopback HTTP service and request-rate guard; the TUI harness has no auxiliary-service lifecycle yet.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "omi-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/BasedHardware/omi.git",
+      "revision": "3d843c3b44a24dc0d86115b1ce5746894c1b3b17",
+      "starsAtSelection": 12965,
+      "license": "MIT",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "BasedHardware/omi",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "opcode-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/winfunc/opcode.git",
+      "revision": "70c16d8a4910db48cd9684aeacdd431caefd7d71",
+      "starsAtSelection": 22164,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "winfunc/opcode",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "open-source-ios-apps-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/dkhamsing/open-source-ios-apps.git",
+      "revision": "a4229843fd95ea9c5f5e1270fcb61e4f369c7c31",
+      "starsAtSelection": 51170,
+      "license": "CC0-1.0",
+      "tags": [
+        "discovered",
+        "flutter",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "dkhamsing/open-source-ios-apps",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "openinterpreter-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/openinterpreter/openinterpreter.git",
+      "revision": "764a96ee05853d5494d7e711eefecec57ab712ef",
+      "starsAtSelection": 64335,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "openinterpreter/openinterpreter",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Model-backed coding agent capable of executing code; requires external configuration and is unsafe for generic fuzzing.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "opentui-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/anomalyco/opentui.git",
+      "revision": "a0b90640761aa89a303c6b5b0d74ef3e6b945652",
+      "starsAtSelection": 12396,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "anomalyco/opentui",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "TUI framework/library repository rather than one stable end-user application.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "pake-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/tw93/Pake.git",
+      "revision": "22fdb925ad0527b15eb740fce0d16c14cda6846f",
+      "starsAtSelection": 59713,
+      "license": "GPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "tw93/Pake",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pakeplus-android-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/Sjj1024/PakePlus-Android.git",
+      "revision": "787b9e5ea2da1b2d959485417ffeee62f0d30960",
+      "starsAtSelection": 8910,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "lua",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "Sjj1024/PakePlus-Android",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pakeplus-ios-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/Sjj1024/PakePlus-iOS.git",
+      "revision": "c15079db3b8f0788bff3a2d8cf57af88bc54925f",
+      "starsAtSelection": 8204,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "swift",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "Sjj1024/PakePlus-iOS",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pakeplus-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/Sjj1024/PakePlus.git",
+      "revision": "50b98cd3e6e3de753ac8441a444ae6590316b3fc",
+      "starsAtSelection": 13549,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "html",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "Sjj1024/PakePlus",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pear-desktop-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/pear-devs/pear-desktop.git",
+      "revision": "7ac63006cf35a802a7ec5bc8c00cfb8b794e5e6f",
+      "starsAtSelection": 32673,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "pear-devs/pear-desktop",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "picgo-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/Molunerfinn/PicGo.git",
+      "revision": "622031f4fff5247303bda7192a2d7c5a196cd2a1",
+      "starsAtSelection": 26899,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "Molunerfinn/PicGo",
+        "defaultBranch": "dev"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Moderate Electron/Vue application with settings, lists, dialogs, and tray behavior. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pilipala-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/guozhigq/pilipala.git",
+      "revision": "06f23f67ca61f22db42ebabd9b979b2c2f4fa808",
+      "starsAtSelection": 13851,
+      "license": "GPL-3.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "guozhigq/pilipala",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "piliplus-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/bggRGjQaUbCoE/PiliPlus.git",
+      "revision": "24e17c5cdd669edc9e87530f368b14475677af6b",
+      "starsAtSelection": 15898,
+      "license": "GPL-3.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "bggRGjQaUbCoE/PiliPlus",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pixez-flutter-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter.git",
+      "revision": "ec0f323ac7abbd2e38a2520c8f6a9aab5c312ca9",
+      "starsAtSelection": 12295,
+      "license": "GPL-3.0",
+      "tags": [
+        "dart",
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "Notsfsssf/pixez-flutter",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pixiv-shaft-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/CeuiLiSA/Pixiv-Shaft.git",
+      "revision": "c3b9c11ec4817734f0d0e58c6dfffc961c2d2a0c",
+      "starsAtSelection": 7439,
+      "license": "MIT",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "kotlin",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "CeuiLiSA/Pixiv-Shaft",
+        "defaultBranch": "classic"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "plain-app-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/plainhub/plain-app.git",
+      "revision": "f4022958bb6137b97cbe9beda4e9d96d14cd92a5",
+      "starsAtSelection": 6011,
+      "license": "AGPL-3.0",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "kotlin",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "plainhub/plain-app",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Modern Compose Multiplatform app with broad Android semantics and offline screens. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "plane-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/makeplane/plane.git",
+      "revision": "dc9d80b2d2a499b967f0b541e083b283f463719f",
+      "starsAtSelection": 54264,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "react",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "makeplane/plane",
+        "defaultBranch": "preview"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Project-management product requires API, database, cache, object storage, and seeded workspace/account services.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "playwright-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/microsoft/playwright.git",
+      "revision": "d448aac01df83188a4a7ce0d23fee1fe9fccd82f",
+      "starsAtSelection": 92609,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "electron",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "microsoft/playwright",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "pokemon-cards-css-web",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "web",
+      "repository": "https://github.com/simeydotme/pokemon-cards-css.git",
+      "revision": "acb1197633e749a1fba4412231db2f6581586d00",
+      "starsAtSelection": 7759,
+      "license": "GPL-3.0",
+      "tags": [
+        "end-user-demo",
+        "qualified",
+        "reviewed",
+        "safe-fuzz",
+        "vite"
+      ],
+      "discovery": {
+        "fullName": "simeydotme/pokemon-cards-css",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Self-contained interactive card gallery with filters and visual effects; no account or external mutation surface.",
+        "source": "web.json",
+        "appliedTags": [
+          "end-user-demo",
+          "safe-fuzz",
+          "vite"
+        ]
+      },
+      "setup": [
+        "npm ci --ignore-scripts"
+      ],
+      "serve": "npm run dev -- --host 127.0.0.1 --port 4173",
+      "readyUrl": "http://127.0.0.1:4173/",
+      "target": "http://127.0.0.1:4173/"
+    },
+    {
+      "id": "posting-tui",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "tui",
+      "repository": "https://github.com/darrenburns/posting.git",
+      "revision": "56703a11513e8e74e681b4f859f31945b71e746f",
+      "starsAtSelection": 12133,
+      "license": "Apache-2.0",
+      "tags": [
+        "api-client",
+        "empty-profile",
+        "python",
+        "qualified",
+        "reviewed",
+        "safe-local",
+        "tui"
+      ],
+      "discovery": {
+        "fullName": "darrenburns/posting",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Persistent API-client TUI; an empty isolated configuration exercises the UI without issuing a valid external request.",
+        "source": "tui.json",
+        "appliedTags": [
+          "tui",
+          "python",
+          "api-client",
+          "empty-profile",
+          "safe-local"
+        ]
+      },
+      "tier": "B",
+      "setup": [
+        "uv sync --frozen --no-dev",
+        "mkdir -p .lab-fixture/home"
+      ],
+      "workingDirectory": ".lab-fixture",
+      "target": "../.venv/bin/posting"
+    },
+    {
+      "id": "pot-desktop-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/pot-app/pot-desktop.git",
+      "revision": "594d32ede96acd106b0256deaa8bb440ffcdff40",
+      "starsAtSelection": 18999,
+      "license": "GPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "javascript",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "pot-app/pot-desktop",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Compact Tauri application with hotkeys, settings, menus, and multiple windows. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "prettier-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/prettier/prettier.git",
+      "revision": "1ac365bff624dccc3fbdd1ab16f72e0f3d398afc",
+      "starsAtSelection": 52214,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "reject",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "prettier/prettier",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Code formatter library monorepo; the repository is not the Prettier playground application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "pretty-ts-errors-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/yoavbls/pretty-ts-errors.git",
+      "revision": "646efd1807801c1d3511fd293afad7bbe96ae00c",
+      "starsAtSelection": 14076,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "yoavbls/pretty-ts-errors",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Editor extension and supporting packages, not a standalone end-user web application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "pyqt-fluent-widgets-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets.git",
+      "revision": "701c0afd1b77db78c48f2c9ac8cfa2fd3892ece1",
+      "starsAtSelection": 8000,
+      "license": "GPL-3.0",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "zhiyiYo/PyQt-Fluent-Widgets",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "quasar-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/quasarframework/quasar.git",
+      "revision": "2165ce9f69d84e6169e7ca8a1c51fde105042cb9",
+      "starsAtSelection": 27189,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "electron",
+        "javascript",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "quasarframework/quasar",
+        "defaultBranch": "dev"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "query-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/TanStack/query.git",
+      "revision": "dea3698b521e9a1d2bb4f781bae7f21d7000674d",
+      "starsAtSelection": 49962,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "TanStack/query",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Data-fetching library monorepo and documentation, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "rapidraw-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/CyberTimon/RapidRAW.git",
+      "revision": "a141ac86340467c55626dea245a440d619363e27",
+      "starsAtSelection": 8785,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "CyberTimon/RapidRAW",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "ratatui-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/ratatui/ratatui.git",
+      "revision": "de5168de6ba2f4b310565c287764f213f249a61f",
+      "starsAtSelection": 21603,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "ratatui/ratatui",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "TUI framework repository; its examples belong in the deterministic fixture corpus, not the OSS application lab.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "react-native-nw-react-calculator-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/benoitvallon/react-native-nw-react-calculator.git",
+      "revision": "4f9628fa75d5ad2c2b8d29b611768990087abc15",
+      "starsAtSelection": 5214,
+      "license": "MIT",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "javascript",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "benoitvallon/react-native-nw-react-calculator",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "react-native-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/react/react-native.git",
+      "revision": "042833e6995f81abe8edb8f55aac52693e60332c",
+      "starsAtSelection": 126177,
+      "license": "MIT",
+      "tags": [
+        "c++",
+        "discovered",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "react/react-native",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Native mobile framework source repository misclassified as web.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "react-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/react/react.git",
+      "revision": "c0c39a6b3907eaab35f43074949e2957a2a734c1",
+      "starsAtSelection": 246386,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "react/react",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "UI library source repository and documentation, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "readest-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/readest/readest.git",
+      "revision": "fe1060845ed2ca93a7366154e3f91f2ec2d139f6",
+      "starsAtSelection": 22254,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "readest/readest",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "responsively-app-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/responsively-org/responsively-app.git",
+      "revision": "426e7e8ed44273c6c659d5acc2d517280f7967ea",
+      "starsAtSelection": 25016,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "responsively-org/responsively-app",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "rethink-app-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/celzero/rethink-app.git",
+      "revision": "553062454b8b29084e67942f0abfcd74c86caac7",
+      "starsAtSelection": 5122,
+      "license": "Apache-2.0",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "kotlin",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "celzero/rethink-app",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "rich-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/Textualize/rich.git",
+      "revision": "9d8f9a372cc5916fd4781fec207ced7ddac2f08f",
+      "starsAtSelection": 56837,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "Textualize/rich",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Rendering library whose demos terminate; not a persistent interactive application.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "rtranslator-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/niedev/RTranslator.git",
+      "revision": "e1cd028ac73b072c84773b259e48d841ca8f87d1",
+      "starsAtSelection": 10232,
+      "license": "Apache-2.0",
+      "tags": [
+        "android",
+        "c++",
+        "defer",
+        "discovered",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "niedev/RTranslator",
+        "defaultBranch": "v2.00"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "ruoyi-vue-pro-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/YunaiV/ruoyi-vue-pro.git",
+      "revision": "e4e460d563a3b6f0b5255f9b061b258128ffd822",
+      "starsAtSelection": 38153,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "java",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "YunaiV/ruoyi-vue-pro",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Enterprise admin product requires a Java backend, database, Redis, and seeded permissions/account data.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "rustdesk-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/rustdesk/rustdesk.git",
+      "revision": "137298e05a10ebac2b12c933b7efebc7c217adec",
+      "starsAtSelection": 118024,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "rustdesk/rustdesk",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "rustdesk-server-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/rustdesk/rustdesk-server.git",
+      "revision": "91fb928c6e9e7e61c9c8f569057e0a71b591c25b",
+      "starsAtSelection": 10046,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "rustdesk/rustdesk-server",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "ruview-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/ruvnet/RuView.git",
+      "revision": "e6f26e9ac982aadaa18c8271ec65d29a302e49ec",
+      "starsAtSelection": 79904,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "react",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "ruvnet/RuView",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Wireless-sensing product depends on native capture/hardware and backend services; browser UI alone is not representative.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "rytunex-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/rayenghanmi/RyTuneX.git",
+      "revision": "c0384ffd0a4c5e7006959c82203f153cdb1b6d3d",
+      "starsAtSelection": 5178,
+      "license": "AGPL-3.0",
+      "tags": [
+        "c#",
+        "defer",
+        "discovered",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "rayenghanmi/RyTuneX",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Native Windows utility with many WinUI controls; valuable only in read-only navigation mode. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "seelen-ui-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/eythaann/Seelen-UI.git",
+      "revision": "7072e32af46cde5938bdfcac0f126bfc16b5382b",
+      "starsAtSelection": 17303,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "eythaann/Seelen-UI",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "shadcn-svelte-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/huntabyte/shadcn-svelte.git",
+      "revision": "efcf8a4ef2c6a3a21ee2fd4db905519f8d4c8e63",
+      "starsAtSelection": 8933,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "huntabyte/shadcn-svelte",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Component registry, CLI, and documentation monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "sheetjs-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/SheetJS/sheetjs.git",
+      "revision": "3f44ddd99c704d7ca35ea76fef7b8af2d2d435cb",
+      "starsAtSelection": 36298,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "SheetJS/sheetjs",
+        "defaultBranch": "github"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Spreadsheet-processing library, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "simpmusic-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/maxrave-dev/SimpMusic.git",
+      "revision": "2a2e8ecd5740b85642e4736664537395419a7a4e",
+      "starsAtSelection": 9846,
+      "license": "GPL-3.0",
+      "tags": [
+        "android",
+        "defer",
+        "discovered",
+        "kotlin",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "maxrave-dev/SimpMusic",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "siyuan-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/siyuan-note/siyuan.git",
+      "revision": "41f2861c87575ff5ac4b50a0520b1a4fe55b4a70",
+      "starsAtSelection": 45036,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "siyuan-note/siyuan",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "slidev-web",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "web",
+      "repository": "https://github.com/slidevjs/slidev.git",
+      "revision": "905b44baee64507bd332162f6d49cf76cc8d6ee0",
+      "starsAtSelection": 47611,
+      "license": "MIT",
+      "tags": [
+        "demo-fixture",
+        "end-user-tool",
+        "qualified",
+        "reviewed",
+        "safe-fuzz"
+      ],
+      "discovery": {
+        "fullName": "slidevjs/slidev",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "The bundled starter is a self-contained interactive presentation with navigation and presenter controls.",
+        "source": "web.json",
+        "appliedTags": [
+          "end-user-tool",
+          "safe-fuzz",
+          "demo-fixture"
+        ]
+      },
+      "setup": [
+        "corepack pnpm install --frozen-lockfile",
+        "corepack pnpm build"
+      ],
+      "serve": "corepack pnpm -C demo/starter dev --remote --bind 127.0.0.1 --port 4180",
+      "readyUrl": "http://127.0.0.1:4180/",
+      "target": "http://127.0.0.1:4180/"
+    },
+    {
+      "id": "steamtools-android",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "android",
+      "repository": "https://github.com/BeyondDimension/SteamTools.git",
+      "revision": "86122510b49c087cf55c4e923a45288aa819b95a",
+      "starsAtSelection": 26116,
+      "license": "GPL-3.0",
+      "tags": [
+        "android",
+        "c#",
+        "defer",
+        "discovered",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "BeyondDimension/SteamTools",
+        "defaultBranch": "develop"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "storybook-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/storybookjs/storybook.git",
+      "revision": "5e07a71e4debfa06666dd2543ba7e5bdc01c5e9e",
+      "starsAtSelection": 90653,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "storybookjs/storybook",
+        "defaultBranch": "next"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Component-development framework monorepo; repository fixtures are framework tests rather than an end-user app.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "superfile-tui",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "tui",
+      "repository": "https://github.com/yorukot/superfile.git",
+      "revision": "b59636a9034bde4337a6d873f2a95c9cc509985f",
+      "starsAtSelection": 18646,
+      "license": "MIT",
+      "tags": [
+        "file-manager",
+        "fixture",
+        "go",
+        "qualified",
+        "reviewed",
+        "safe-local",
+        "tui"
+      ],
+      "discovery": {
+        "fullName": "yorukot/superfile",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Persistent local file manager suitable for an isolated synthetic tree.",
+        "source": "tui.json",
+        "appliedTags": [
+          "tui",
+          "go",
+          "file-manager",
+          "fixture",
+          "safe-local"
+        ]
+      },
+      "tier": "A",
+      "setup": [
+        "mkdir -p .lab-bin .lab-fixture/docs .lab-fixture/media && go build -o .lab-bin/spf .",
+        "printf 'lab document\\n' > .lab-fixture/docs/notes.txt && printf 'not-real-media\\n' > .lab-fixture/media/sample.dat"
+      ],
+      "workingDirectory": ".lab-fixture",
+      "target": "../.lab-bin/spf"
+    },
+    {
+      "id": "superset-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/apache/superset.git",
+      "revision": "3818152191286f3d6e35f7273a17fa3048611641",
+      "starsAtSelection": 73773,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "react",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "apache/superset",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Analytics product needs Python services, metadata database, authentication, and seeded datasets.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "supertonic-flutter",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "flutter",
+      "repository": "https://github.com/supertone-inc/supertonic.git",
+      "revision": "dff55dc00064c398736080c78195f577527832ae",
+      "starsAtSelection": 12977,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "flutter",
+        "reviewed",
+        "swift"
+      ],
+      "discovery": {
+        "fullName": "supertone-inc/supertonic",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "switchhosts-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/oldj/SwitchHosts.git",
+      "revision": "d4f44a59b44ee8f63561ff32dd9c5b9400cd6644",
+      "starsAtSelection": 26931,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "oldj/SwitchHosts",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Tauri desktop product with an existing Playwright suite and deterministic local UI. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "table-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/TanStack/table.git",
+      "revision": "446bcef0da3e9c07da950a2cec56ea43f79c210d",
+      "starsAtSelection": 28175,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "TanStack/table",
+        "defaultBranch": "beta"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Headless table library monorepo and examples, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "tabler-icons-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/tabler/tabler-icons.git",
+      "revision": "6d128ed935d4546607b1e4d5d08c8b27bdbe7758",
+      "starsAtSelection": 21110,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "reject",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "tabler/tabler-icons",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Icon library and catalog site, not an end-user application workflow.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "tasks-android",
+      "tier": "A",
+      "enabled": false,
+      "platform": "android",
+      "repository": "https://github.com/tasks/tasks.git",
+      "revision": "91729f0d9e85e805dea863803c90e05937c111df",
+      "starsAtSelection": 5390,
+      "license": "GPL-3.0",
+      "tags": [
+        "android",
+        "native",
+        "emulator-jank-excluded"
+      ]
+    },
+    {
+      "id": "terax-ai-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/crynta/terax-ai.git",
+      "revision": "a7506be1680f33d9ae7bcb5a750f9460195548ec",
+      "starsAtSelection": 8436,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "crynta/terax-ai",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "terminal-gui-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/tui-cs/Terminal.Gui.git",
+      "revision": "516074203552017a7bc77a4e0ed643cd0b45b8f8",
+      "starsAtSelection": 11108,
+      "license": "MIT",
+      "tags": [
+        "c#",
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "tui-cs/Terminal.Gui",
+        "defaultBranch": "develop"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": ".NET TUI toolkit and demo catalog, not one end-user application with a stable behavioral contract.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "textual-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/Textualize/textual.git",
+      "revision": "1d99508b928a771b51e1a527319c6b87dcff9e05",
+      "starsAtSelection": 36563,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "Textualize/textual",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Python TUI application framework; examples should be curated as corpus fixtures instead.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "theia-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/eclipse-theia/theia.git",
+      "revision": "3351cf1363eb15fad7088cfc9e6857377baf0acc",
+      "starsAtSelection": 21590,
+      "license": "EPL-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "eclipse-theia/theia",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "tig-tui",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "tui",
+      "repository": "https://github.com/jonas/tig.git",
+      "revision": "1d81bbbfac967b552ab86e6e8449273c89d299e6",
+      "starsAtSelection": 13272,
+      "license": "GPL-2.0",
+      "tags": [
+        "c",
+        "fixture",
+        "git",
+        "qualified",
+        "reviewed",
+        "safe-local",
+        "tui"
+      ],
+      "discovery": {
+        "fullName": "jonas/tig",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Persistent Git browser with a fully disposable repository fixture.",
+        "source": "tui.json",
+        "appliedTags": [
+          "tui",
+          "c",
+          "git",
+          "fixture",
+          "safe-local"
+        ]
+      },
+      "tier": "A",
+      "setup": [
+        "make configure && ./configure && make -j2",
+        "git init .lab-fixture && git -C .lab-fixture config user.email lab@example.invalid && git -C .lab-fixture config user.name reproit-lab && printf 'first\\n' > .lab-fixture/story.txt && git -C .lab-fixture add story.txt && git -C .lab-fixture commit -m first && printf 'second\\n' >> .lab-fixture/story.txt && git -C .lab-fixture commit -am second && printf '\\n.reproit/\\n' >> .lab-fixture/.git/info/exclude"
+      ],
+      "workingDirectory": ".lab-fixture",
+      "target": "../src/tig --all"
+    },
+    {
+      "id": "tiptap-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/ueberdosis/tiptap.git",
+      "revision": "ecc0d4035820e0d19a3ca758ed2f337821a09dbf",
+      "starsAtSelection": 37584,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "ueberdosis/tiptap",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Editor toolkit monorepo and documentation, not a standalone end-user editor.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "trilium-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/TriliumNext/Trilium.git",
+      "revision": "1b5703907eb902768a477d74b009532f3c10a43c",
+      "starsAtSelection": 36828,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "TriliumNext/Trilium",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "tsparticles-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/tsparticles/tsparticles.git",
+      "revision": "d7c1ef497836f99beeb3c44aeb880117014291d5",
+      "starsAtSelection": 8917,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "tsparticles/tsparticles",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Particle-rendering library and demos, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "ui-ux-pro-max-skill-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+      "revision": "3da52ff1cab1be91848072ec1be5f493d730fd5f",
+      "starsAtSelection": 104084,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "AI coding skill and design reference data, not an executable web application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "ui-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/shadcn-ui/ui.git",
+      "revision": "3cdaa6eb2f0da27aca8598cb752c32d840e06940",
+      "starsAtSelection": 118756,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "shadcn-ui/ui",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Component registry, CLI, and documentation monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "uni-app-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/dcloudio/uni-app.git",
+      "revision": "b6cc3df9c10fb058510cc13d7648d4abb50a4fbb",
+      "starsAtSelection": 41583,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "objective-c",
+        "reject",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "dcloudio/uni-app",
+        "defaultBranch": "uni-app-x"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Cross-platform application framework monorepo, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "union-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/unionlabs/union.git",
+      "revision": "a934195d1ff218ced97354836266180e1ff6b6a9",
+      "starsAtSelection": 73911,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "unionlabs/union",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Blockchain infrastructure monorepo requires network services, wallets, and a configured local stack.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "uno-winui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "winui",
+      "repository": "https://github.com/unoplatform/uno.git",
+      "revision": "77edbf0cca799bd953e44283cb6bfa2a2c97c26a",
+      "starsAtSelection": 9979,
+      "license": "Apache-2.0",
+      "tags": [
+        "c#",
+        "discovered",
+        "reject",
+        "reviewed",
+        "winui"
+      ],
+      "discovery": {
+        "fullName": "unoplatform/uno",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "upscayl-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/upscayl/upscayl.git",
+      "revision": "a00d55fee90e0f9435d5eaa86e76700df8199af8",
+      "starsAtSelection": 46820,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "upscayl/upscayl",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "vert-web",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "web",
+      "repository": "https://github.com/VERT-sh/VERT.git",
+      "revision": "e1c83ba4adf067c2ff60fa192e0cb029715d596a",
+      "starsAtSelection": 15238,
+      "license": "AGPL-3.0",
+      "tags": [
+        "end-user-app",
+        "local-first",
+        "qualified",
+        "reviewed",
+        "safe-fuzz"
+      ],
+      "discovery": {
+        "fullName": "VERT-sh/VERT",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Self-contained local-first file conversion application; core image/document flows run in browser WASM without credentials.",
+        "source": "web.json",
+        "appliedTags": [
+          "end-user-app",
+          "safe-fuzz",
+          "local-first"
+        ]
+      },
+      "setup": [
+        "bun install --frozen-lockfile"
+      ],
+      "serve": "PUB_HOSTNAME=127.0.0.1:4173 PUB_PLAUSIBLE_URL= PUB_ENV=development PUB_VERTD_URL= PUB_DISABLE_ALL_EXTERNAL_REQUESTS=true PUB_DISABLE_FAILURE_BLOCKS=true PUB_DONATION_URL= PUB_STRIPE_KEY= bun run dev -- --host 127.0.0.1 --port 4173",
+      "readyUrl": "http://127.0.0.1:4173/",
+      "target": "http://127.0.0.1:4173/"
+    },
+    {
+      "id": "virtual-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/TanStack/virtual.git",
+      "revision": "850947a42dc322ac1dd0328a15ed344763932b60",
+      "starsAtSelection": 7000,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "TanStack/virtual",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Headless virtualization library monorepo and examples, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "vscode-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/microsoft/vscode.git",
+      "revision": "fbf54ced95148274ff70193864778ded9986cef2",
+      "starsAtSelection": 187409,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "microsoft/vscode",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "vue-element-admin-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/PanJiaChen/vue-element-admin.git",
+      "revision": "6858a9ad67483025f6a9432a926beb9327037be3",
+      "starsAtSelection": 90253,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "PanJiaChen/vue-element-admin",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable admin template, but it has no lockfile and relies on a remote mock/login API, so the pinned source is neither deterministic nor isolated.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "vue-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/vuejs/vue.git",
+      "revision": "9e88707940088cb1f4cd7dd210c9168a50dc347c",
+      "starsAtSelection": 210119,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "typescript",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "vuejs/vue",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Vue 2 framework source repository, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "vue2-elm-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/bailicangdu/vue2-elm.git",
+      "revision": "b85ff0220366be863868269177a4abf74c7a85ca",
+      "starsAtSelection": 41052,
+      "license": "GPL-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "bailicangdu/vue2-elm",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Legacy food-ordering clone depends on a separate API service and external map/payment-like workflows.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "vuex-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/vuejs/vuex.git",
+      "revision": "bd907467b8392d6671bb115738285ff7f63d0cf6",
+      "starsAtSelection": 28335,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "javascript",
+        "reject",
+        "reviewed",
+        "vue"
+      ],
+      "discovery": {
+        "fullName": "vuejs/vuex",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "State-management library source repository, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "wails-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/wailsapp/wails.git",
+      "revision": "3440ae554b8ae3c0fffb7f7a778ba778b6bbf1e5",
+      "starsAtSelection": 35151,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte"
+      ],
+      "discovery": {
+        "fullName": "wailsapp/wails",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Desktop application framework source repository misclassified as web.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "witr-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/pranshuparmar/witr.git",
+      "revision": "20f0c5cfa0131e6d9ba951d52e2431c5fc0dc9dd",
+      "starsAtSelection": 18199,
+      "license": "Apache-2.0",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "pranshuparmar/witr",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Short-lived diagnostic CLI/prompt around a user-supplied port or PID, not a persistent application state space.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "wtf-tui",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tui",
+      "repository": "https://github.com/wtfutil/wtf.git",
+      "revision": "ee40814e64bd9c9deffc5b1eead4232819f24e8f",
+      "starsAtSelection": 17001,
+      "license": "MPL-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "wtfutil/wtf",
+        "defaultBranch": "trunk"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Real dashboard TUI, but most modules contact external services and a verified local-only module configuration is required before fuzzing.",
+        "source": "tui.json"
+      }
+    },
+    {
+      "id": "xyflow-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/xyflow/xyflow.git",
+      "revision": "dd308ab401d49518f73d1e91c43faf254ff5a4c9",
+      "starsAtSelection": 37573,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "reject",
+        "reviewed",
+        "svelte",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "xyflow/xyflow",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "Node-based UI library monorepo and examples, not an end-user application.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "yaak-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/mountain-loop/yaak.git",
+      "revision": "e20a184c70798505e6472986f74fd237e6b5f92d",
+      "starsAtSelection": 18843,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "mountain-loop/yaak",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "yazi-tui",
+      "enabled": false,
+      "needsConfiguration": false,
+      "platform": "tui",
+      "repository": "https://github.com/sxyazi/yazi.git",
+      "revision": "dbb0cc0d556d73935ebdc1e3d61a2a8aa27059d2",
+      "starsAtSelection": 40203,
+      "license": "MIT",
+      "tags": [
+        "file-manager",
+        "fixture",
+        "qualified",
+        "reviewed",
+        "rust",
+        "safe-local",
+        "tui"
+      ],
+      "discovery": {
+        "fullName": "sxyazi/yazi",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "qualify",
+        "reason": "Persistent production file manager with a disposable directory tree and no required service credentials.",
+        "source": "tui.json",
+        "appliedTags": [
+          "tui",
+          "rust",
+          "file-manager",
+          "fixture",
+          "safe-local"
+        ]
+      },
+      "tier": "A",
+      "setup": [
+        "cargo build --release --locked",
+        "mkdir -p .lab-fixture/docs .lab-fixture/src && printf 'hello\\n' > .lab-fixture/docs/readme.txt && printf 'fn main() {}\\n' > .lab-fixture/src/main.rs"
+      ],
+      "workingDirectory": ".lab-fixture",
+      "target": "../target/release/yazi"
+    },
+    {
+      "id": "yesplaymusic-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/qier222/YesPlayMusic.git",
+      "revision": "df075cca247eab7bf8686155cb8cc9a1f4c7e271",
+      "starsAtSelection": 33033,
+      "license": "MIT",
+      "tags": [
+        "defer",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "qier222/YesPlayMusic",
+        "defaultBranch": "master"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Coverage exploration can trigger playback, search, login, or unofficial third-party API traffic; defer until action deny-lists and outbound network isolation are enforced.",
+        "source": "web.json"
+      }
+    },
+    {
+      "id": "youtube-dl-gui-tauri",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "tauri",
+      "repository": "https://github.com/jely2002/youtube-dl-gui.git",
+      "revision": "e6fa36474fe6e01c03e62606049ec37016662dec",
+      "starsAtSelection": 8832,
+      "license": "AGPL-3.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "reviewed",
+        "tauri"
+      ],
+      "discovery": {
+        "fullName": "jely2002/youtube-dl-gui",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "zulip-electron",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "electron",
+      "repository": "https://github.com/zulip/zulip.git",
+      "revision": "5784ebe8ca8aeab0358831295144ed94b1e1481a",
+      "starsAtSelection": 25473,
+      "license": "Apache-2.0",
+      "tags": [
+        "defer",
+        "discovered",
+        "electron",
+        "reviewed"
+      ],
+      "discovery": {
+        "fullName": "zulip/zulip",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "defer",
+        "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+        "source": "desktop-mobile.json"
+      }
+    },
+    {
+      "id": "zustand-web",
+      "enabled": false,
+      "needsConfiguration": true,
+      "platform": "web",
+      "repository": "https://github.com/pmndrs/zustand.git",
+      "revision": "beca84e600e4e250f6b244d22878e72948f331c7",
+      "starsAtSelection": 58547,
+      "license": "MIT",
+      "tags": [
+        "discovered",
+        "react",
+        "reject",
+        "reviewed",
+        "typescript"
+      ],
+      "discovery": {
+        "fullName": "pmndrs/zustand",
+        "defaultBranch": "main"
+      },
+      "review": {
+        "decision": "reject",
+        "reason": "State-management library and documentation, not an end-user application.",
+        "source": "web.json"
+      }
+    }
+  ]
+}

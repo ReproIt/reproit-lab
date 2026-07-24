@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "manifestDigest": "sha256:02bcb721000ffa4195525942d80fc7879fbc83550fc80285fd52f830532b01df",
+  "targets": [
+    {
+      "id": "actual-budget-web",
+      "revision": "b37bfe2cb726f1ef43d6270266a85042c0abf7d2",
+      "revisions": {
+        "pinned": {
+          "revision": "b37bfe2cb726f1ef43d6270266a85042c0abf7d2",
+          "status": "not_run"
+        },
+        "currentMain": {
+          "revision": null,
+          "status": "not_run"
+        }
+      },
+      "platform": "web",
+      "status": "prepared",
+      "setup": [
+        {
+          "command": "corepack yarn install --immutable",
+          "exitCode": 0
+        }
+      ],
+      "phases": []
+    }
+  ]
+}

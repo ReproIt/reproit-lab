@@ -1,0 +1,1073 @@
+{
+  "schemaVersion": 1,
+  "counts": {
+    "defer": 87,
+    "qualify": 10,
+    "reject": 80
+  },
+  "pending": 0,
+  "reviews": [
+    {
+      "id": "33-js-concepts-web",
+      "decision": "reject",
+      "reason": "Educational link collection, not an executable end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "alerter-android",
+      "decision": "defer",
+      "reason": "Small native Android sample app with many dialogs and transient UI states. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "alt-sendme-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "anarlog-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "ant-design-web",
+      "decision": "reject",
+      "reason": "Component library and documentation monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "appwrite-web",
+      "decision": "defer",
+      "reason": "Service-heavy backend platform requiring Docker services and project setup before its console is meaningful.",
+      "source": "web.json"
+    },
+    {
+      "id": "arnis-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "awesome-electron-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "awesome-tauri-tauri",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "bangumi-android",
+      "decision": "defer",
+      "reason": "Real Compose Android client with rich navigation; useful for semantics reconciliation. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "bloc-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "bongocat-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "bottom-tui",
+      "decision": "qualify",
+      "reason": "Persistent standalone system-monitor TUI; volatile metrics make it a useful signature-normalization stress target.",
+      "source": "tui.json"
+    },
+    {
+      "id": "bubbletea-tui",
+      "decision": "reject",
+      "reason": "TUI framework repository, not one stable end-user application; examples are corpus fixtures rather than OSS app targets.",
+      "source": "tui.json"
+    },
+    {
+      "id": "cc-switch-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "chat-ui-web",
+      "decision": "defer",
+      "reason": "Chat application requires model endpoint configuration and MongoDB for representative workflows.",
+      "source": "web.json"
+    },
+    {
+      "id": "clash-nyanpasu-tauri",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "clash-party-electron",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "cobalt-web",
+      "decision": "defer",
+      "reason": "Frontend depends on a separately configured media-download API and exercises third-party network services.",
+      "source": "web.json"
+    },
+    {
+      "id": "codewhale-tui",
+      "decision": "reject",
+      "reason": "AI agent harness whose meaningful operation can execute tools and requires model/service configuration; unsafe for generic fuzzing.",
+      "source": "tui.json"
+    },
+    {
+      "id": "coolify-web",
+      "decision": "defer",
+      "reason": "Infrastructure management product requires a multi-service Docker environment and privileged host integration.",
+      "source": "web.json"
+    },
+    {
+      "id": "create-react-app-web",
+      "decision": "reject",
+      "reason": "Deprecated application scaffolding tool, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "daisyui-web",
+      "decision": "reject",
+      "reason": "CSS component library and documentation site, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "dbx-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "deepseek-reasonix-tui",
+      "decision": "reject",
+      "reason": "AI coding agent requiring external model credentials and capable of source/tool mutation.",
+      "source": "tui.json"
+    },
+    {
+      "id": "deskreen-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "desktop-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "dev-sidecar-electron",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "devtoys-winui",
+      "decision": "defer",
+      "reason": "Large real Windows desktop product with diverse native controls and no account requirement. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "dio-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "dive-tui",
+      "decision": "defer",
+      "reason": "Real persistent TUI, but it needs a Docker/OCI image source and currently the lab has no bounded Docker fixture lifecycle or cleanup adapter.",
+      "source": "tui.json"
+    },
+    {
+      "id": "docsify-web",
+      "decision": "reject",
+      "reason": "Documentation-site generator; repository UI is its documentation rather than an application workflow.",
+      "source": "web.json"
+    },
+    {
+      "id": "docusaurus-web",
+      "decision": "reject",
+      "reason": "Documentation framework monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "electron-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "electron-react-boilerplate-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "element-plus-web",
+      "decision": "reject",
+      "reason": "Vue component library and showcase, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "element-web",
+      "decision": "reject",
+      "reason": "Legacy Vue component library, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "embla-carousel-web",
+      "decision": "reject",
+      "reason": "Carousel library monorepo with playgrounds, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "ente-flutter",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "expo-web",
+      "decision": "reject",
+      "reason": "Mobile application framework monorepo, not a web end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "filebrowser-web",
+      "decision": "defer",
+      "reason": "Real application, but representative testing needs a built Go server, a disposable filesystem fixture, and authentication bootstrap.",
+      "source": "web.json"
+    },
+    {
+      "id": "flame-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "flclash-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "flet-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "fluentui-system-icons-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "flutter-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "free-programming-books-zh-cn-web",
+      "decision": "reject",
+      "reason": "Curated book-link collection, not an executable application.",
+      "source": "web.json"
+    },
+    {
+      "id": "freecodecamp-web",
+      "decision": "defer",
+      "reason": "Large learning platform requiring database, API, seeded data, and multiple processes for useful coverage.",
+      "source": "web.json"
+    },
+    {
+      "id": "fx-tui",
+      "decision": "qualify",
+      "reason": "Persistent JSON browser with a deterministic local document fixture.",
+      "source": "tui.json"
+    },
+    {
+      "id": "gatsby-web",
+      "decision": "reject",
+      "reason": "Static-site framework monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "getx-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "gh-dash-tui",
+      "decision": "reject",
+      "reason": "Requires authenticated GitHub API state; the lab intentionally strips GitHub credentials and must not fuzz a real account.",
+      "source": "tui.json"
+    },
+    {
+      "id": "gitea-web",
+      "decision": "defer",
+      "reason": "Real application, but useful testing requires a built server plus deterministic database, repository, and account fixtures.",
+      "source": "web.json"
+    },
+    {
+      "id": "goaccess-tui",
+      "decision": "defer",
+      "reason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter.",
+      "source": "tui.json"
+    },
+    {
+      "id": "gopeed-flutter",
+      "decision": "defer",
+      "reason": "Cross-platform Flutter download manager with substantial native control coverage. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "gsy-github-app-flutter-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "harper-web",
+      "decision": "reject",
+      "reason": "Grammar-checking library and integrations; the repository is not a standalone web application.",
+      "source": "web.json"
+    },
+    {
+      "id": "headlessui-web",
+      "decision": "reject",
+      "reason": "Headless component library and documentation, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "hula-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "immich-web",
+      "decision": "defer",
+      "reason": "Photo-management product requires its server, database, cache, and media fixtures.",
+      "source": "web.json"
+    },
+    {
+      "id": "intl-tel-input-web",
+      "decision": "reject",
+      "reason": "Input-widget library and demo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "ionic-framework-web",
+      "decision": "reject",
+      "reason": "Cross-platform UI framework monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "kap-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "kazumi-flutter",
+      "decision": "defer",
+      "reason": "Self-contained Flutter product with desktop and Android entry points. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "kit-web",
+      "decision": "reject",
+      "reason": "Svelte application framework source repository, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "lipgloss-tui",
+      "decision": "reject",
+      "reason": "Terminal styling library, not an end-user application.",
+      "source": "tui.json"
+    },
+    {
+      "id": "lively-winui",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "lnav-tui",
+      "decision": "defer",
+      "reason": "Requires Autoconf/Automake not present in the zero-config host; qualify after adding a pinned container build adapter.",
+      "source": "tui.json"
+    },
+    {
+      "id": "localsend-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "lowdb-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "lx-music-desktop-web",
+      "decision": "reject",
+      "reason": "Electron desktop music client misclassified as web; workflows depend on third-party music services.",
+      "source": "web.json"
+    },
+    {
+      "id": "mahapps-metro-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "marktext-web",
+      "decision": "reject",
+      "reason": "Electron desktop editor misclassified as web and better exercised through the desktop backend.",
+      "source": "web.json"
+    },
+    {
+      "id": "material-ui-web",
+      "decision": "reject",
+      "reason": "React component library and documentation monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "maui-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "memos-web",
+      "decision": "defer",
+      "reason": "Real application, but useful workflows require the Go server, persistent database, and deterministic account bootstrap.",
+      "source": "web.json"
+    },
+    {
+      "id": "microsoft-ui-xaml-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "mitosis-web",
+      "decision": "reject",
+      "reason": "Component compiler and examples monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "moonlight-android-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "motrix-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "nativescript-web",
+      "decision": "reject",
+      "reason": "Native mobile framework source repository misclassified as web.",
+      "source": "web.json"
+    },
+    {
+      "id": "neohtop-web",
+      "decision": "reject",
+      "reason": "Tauri desktop system monitor; its browser dev surface lacks the native metrics bridge.",
+      "source": "web.json"
+    },
+    {
+      "id": "next-js-web",
+      "decision": "reject",
+      "reason": "Web framework monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "nextchat-web",
+      "decision": "defer",
+      "reason": "Coverage exploration can submit the composer and contact a configured upstream API; defer until the lab enforces an action deny-list and outbound network isolation.",
+      "source": "web.json"
+    },
+    {
+      "id": "nnn-tui",
+      "decision": "qualify",
+      "reason": "Persistent local file manager with a disposable directory tree.",
+      "source": "tui.json"
+    },
+    {
+      "id": "note-gen-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "nuclear-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "number-flow-web",
+      "decision": "reject",
+      "reason": "Animated-number component library monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "nuxt-web",
+      "decision": "reject",
+      "reason": "Vue application framework monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "oh-my-pi-tui",
+      "decision": "reject",
+      "reason": "AI coding agent with browser, LSP, subagent, and mutation capabilities; not safe for an unguided fuzz campaign.",
+      "source": "tui.json"
+    },
+    {
+      "id": "oha-tui",
+      "decision": "defer",
+      "reason": "Interactive load generator requires a controlled loopback HTTP service and request-rate guard; the TUI harness has no auxiliary-service lifecycle yet.",
+      "source": "tui.json"
+    },
+    {
+      "id": "omi-flutter",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "opcode-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "open-source-ios-apps-flutter",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "openinterpreter-tui",
+      "decision": "reject",
+      "reason": "Model-backed coding agent capable of executing code; requires external configuration and is unsafe for generic fuzzing.",
+      "source": "tui.json"
+    },
+    {
+      "id": "opentui-tui",
+      "decision": "reject",
+      "reason": "TUI framework/library repository rather than one stable end-user application.",
+      "source": "tui.json"
+    },
+    {
+      "id": "pake-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pakeplus-android-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pakeplus-ios-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pakeplus-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pear-desktop-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "picgo-electron",
+      "decision": "defer",
+      "reason": "Moderate Electron/Vue application with settings, lists, dialogs, and tray behavior. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pilipala-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "piliplus-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pixez-flutter-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pixiv-shaft-android",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "plain-app-android",
+      "decision": "defer",
+      "reason": "Modern Compose Multiplatform app with broad Android semantics and offline screens. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "plane-web",
+      "decision": "defer",
+      "reason": "Project-management product requires API, database, cache, object storage, and seeded workspace/account services.",
+      "source": "web.json"
+    },
+    {
+      "id": "playwright-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "pokemon-cards-css-web",
+      "decision": "qualify",
+      "reason": "Self-contained interactive card gallery with filters and visual effects; no account or external mutation surface.",
+      "source": "web.json"
+    },
+    {
+      "id": "posting-tui",
+      "decision": "qualify",
+      "reason": "Persistent API-client TUI; an empty isolated configuration exercises the UI without issuing a valid external request.",
+      "source": "tui.json"
+    },
+    {
+      "id": "pot-desktop-tauri",
+      "decision": "defer",
+      "reason": "Compact Tauri application with hotkeys, settings, menus, and multiple windows. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "prettier-web",
+      "decision": "reject",
+      "reason": "Code formatter library monorepo; the repository is not the Prettier playground application.",
+      "source": "web.json"
+    },
+    {
+      "id": "pretty-ts-errors-web",
+      "decision": "reject",
+      "reason": "Editor extension and supporting packages, not a standalone end-user web application.",
+      "source": "web.json"
+    },
+    {
+      "id": "pyqt-fluent-widgets-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "quasar-electron",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "query-web",
+      "decision": "reject",
+      "reason": "Data-fetching library monorepo and documentation, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "rapidraw-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "ratatui-tui",
+      "decision": "reject",
+      "reason": "TUI framework repository; its examples belong in the deterministic fixture corpus, not the OSS application lab.",
+      "source": "tui.json"
+    },
+    {
+      "id": "react-native-nw-react-calculator-android",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "react-native-web",
+      "decision": "reject",
+      "reason": "Native mobile framework source repository misclassified as web.",
+      "source": "web.json"
+    },
+    {
+      "id": "react-web",
+      "decision": "reject",
+      "reason": "UI library source repository and documentation, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "readest-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "responsively-app-electron",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "rethink-app-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "rich-tui",
+      "decision": "reject",
+      "reason": "Rendering library whose demos terminate; not a persistent interactive application.",
+      "source": "tui.json"
+    },
+    {
+      "id": "rtranslator-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "ruoyi-vue-pro-web",
+      "decision": "defer",
+      "reason": "Enterprise admin product requires a Java backend, database, Redis, and seeded permissions/account data.",
+      "source": "web.json"
+    },
+    {
+      "id": "rustdesk-flutter",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "rustdesk-server-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "ruview-web",
+      "decision": "defer",
+      "reason": "Wireless-sensing product depends on native capture/hardware and backend services; browser UI alone is not representative.",
+      "source": "web.json"
+    },
+    {
+      "id": "rytunex-winui",
+      "decision": "defer",
+      "reason": "Native Windows utility with many WinUI controls; valuable only in read-only navigation mode. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "seelen-ui-tauri",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "shadcn-svelte-web",
+      "decision": "reject",
+      "reason": "Component registry, CLI, and documentation monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "sheetjs-web",
+      "decision": "reject",
+      "reason": "Spreadsheet-processing library, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "simpmusic-android",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "siyuan-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "slidev-web",
+      "decision": "qualify",
+      "reason": "The bundled starter is a self-contained interactive presentation with navigation and presenter controls.",
+      "source": "web.json"
+    },
+    {
+      "id": "steamtools-android",
+      "decision": "defer",
+      "reason": "Product can alter networking, remote hosts, VPN/proxy state, or other external/system state; requires a disposable isolated host and action denylist.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "storybook-web",
+      "decision": "reject",
+      "reason": "Component-development framework monorepo; repository fixtures are framework tests rather than an end-user app.",
+      "source": "web.json"
+    },
+    {
+      "id": "superfile-tui",
+      "decision": "qualify",
+      "reason": "Persistent local file manager suitable for an isolated synthetic tree.",
+      "source": "tui.json"
+    },
+    {
+      "id": "superset-web",
+      "decision": "defer",
+      "reason": "Analytics product needs Python services, metadata database, authentication, and seeded datasets.",
+      "source": "web.json"
+    },
+    {
+      "id": "supertonic-flutter",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "switchhosts-electron",
+      "decision": "defer",
+      "reason": "Tauri desktop product with an existing Playwright suite and deterministic local UI. Deferred until lab.mjs can express native app configuration, launch lifecycle, and host-worker routing.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "table-web",
+      "decision": "reject",
+      "reason": "Headless table library monorepo and examples, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "tabler-icons-web",
+      "decision": "reject",
+      "reason": "Icon library and catalog site, not an end-user application workflow.",
+      "source": "web.json"
+    },
+    {
+      "id": "terax-ai-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "terminal-gui-tui",
+      "decision": "reject",
+      "reason": ".NET TUI toolkit and demo catalog, not one end-user application with a stable behavioral contract.",
+      "source": "tui.json"
+    },
+    {
+      "id": "textual-tui",
+      "decision": "reject",
+      "reason": "Python TUI application framework; examples should be curated as corpus fixtures instead.",
+      "source": "tui.json"
+    },
+    {
+      "id": "theia-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "tig-tui",
+      "decision": "qualify",
+      "reason": "Persistent Git browser with a fully disposable repository fixture.",
+      "source": "tui.json"
+    },
+    {
+      "id": "tiptap-web",
+      "decision": "reject",
+      "reason": "Editor toolkit monorepo and documentation, not a standalone end-user editor.",
+      "source": "web.json"
+    },
+    {
+      "id": "trilium-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "tsparticles-web",
+      "decision": "reject",
+      "reason": "Particle-rendering library and demos, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "ui-ux-pro-max-skill-web",
+      "decision": "reject",
+      "reason": "AI coding skill and design reference data, not an executable web application.",
+      "source": "web.json"
+    },
+    {
+      "id": "ui-web",
+      "decision": "reject",
+      "reason": "Component registry, CLI, and documentation monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "uni-app-web",
+      "decision": "reject",
+      "reason": "Cross-platform application framework monorepo, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "union-web",
+      "decision": "defer",
+      "reason": "Blockchain infrastructure monorepo requires network services, wallets, and a configured local stack.",
+      "source": "web.json"
+    },
+    {
+      "id": "uno-winui",
+      "decision": "reject",
+      "reason": "Framework, library, boilerplate, curated list, or test infrastructure rather than a runnable end-user app.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "upscayl-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "vert-web",
+      "decision": "qualify",
+      "reason": "Self-contained local-first file conversion application; core image/document flows run in browser WASM without credentials.",
+      "source": "web.json"
+    },
+    {
+      "id": "virtual-web",
+      "decision": "reject",
+      "reason": "Headless virtualization library monorepo and examples, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "vscode-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "vue-element-admin-web",
+      "decision": "defer",
+      "reason": "Runnable admin template, but it has no lockfile and relies on a remote mock/login API, so the pinned source is neither deterministic nor isolated.",
+      "source": "web.json"
+    },
+    {
+      "id": "vue-web",
+      "decision": "reject",
+      "reason": "Vue 2 framework source repository, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "vue2-elm-web",
+      "decision": "defer",
+      "reason": "Legacy food-ordering clone depends on a separate API service and external map/payment-like workflows.",
+      "source": "web.json"
+    },
+    {
+      "id": "vuex-web",
+      "decision": "reject",
+      "reason": "State-management library source repository, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "wails-web",
+      "decision": "reject",
+      "reason": "Desktop application framework source repository misclassified as web.",
+      "source": "web.json"
+    },
+    {
+      "id": "witr-tui",
+      "decision": "reject",
+      "reason": "Short-lived diagnostic CLI/prompt around a user-supplied port or PID, not a persistent application state space.",
+      "source": "tui.json"
+    },
+    {
+      "id": "wtf-tui",
+      "decision": "defer",
+      "reason": "Real dashboard TUI, but most modules contact external services and a verified local-only module configuration is required before fuzzing.",
+      "source": "tui.json"
+    },
+    {
+      "id": "xyflow-web",
+      "decision": "reject",
+      "reason": "Node-based UI library monorepo and examples, not an end-user application.",
+      "source": "web.json"
+    },
+    {
+      "id": "yaak-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "yazi-tui",
+      "decision": "qualify",
+      "reason": "Persistent production file manager with a disposable directory tree and no required service credentials.",
+      "source": "tui.json"
+    },
+    {
+      "id": "yesplaymusic-web",
+      "decision": "defer",
+      "reason": "Coverage exploration can trigger playback, search, login, or unofficial third-party API traffic; defer until action deny-lists and outbound network isolation are enforced.",
+      "source": "web.json"
+    },
+    {
+      "id": "youtube-dl-gui-tauri",
+      "decision": "defer",
+      "reason": "Likely runnable end-user app, but needs a repository-specific smoke build and non-destructive action policy before promotion.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "zulip-electron",
+      "decision": "defer",
+      "reason": "Runnable end-user product, but its build, services, packaging, or system integration is too expensive for the first qualification wave.",
+      "source": "desktop-mobile.json"
+    },
+    {
+      "id": "zustand-web",
+      "decision": "reject",
+      "reason": "State-management library and documentation, not an end-user application.",
+      "source": "web.json"
+    }
+  ]
+}

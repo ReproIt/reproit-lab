@@ -1,0 +1,7 @@
+.cache/
+.work/
+candidates.json
+artifacts/
+reports/run-meta.json
+.env*
+.DS_Store
