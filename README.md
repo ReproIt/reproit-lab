@@ -157,21 +157,24 @@ Evidence and reproduction have independent vocabularies:
 - missing structured replay output: internal `could_not_replay`.
 
 `reports/latest.json` is schema version 2. Candidate promotion records include
-the pinned revision, an explicit current-main slot, shrink status, replay counts,
-and a fail-closed gate map. A candidate remains `needs_evidence` until all of the
-following are independently recorded:
+the pinned, fixed, and current-main revisions, shrink status, replay counts,
+exact observation counters, and a fail-closed gate map. A candidate remains
+`needs_evidence` until all of the following are independently recorded:
 
 - an authoritative `VIOLATION`;
-- at least three completed replays, all `reproduced`;
+- at least three affected-revision replays, all with the exact identity;
+- at least three fixed-revision replays, all cleanly `not_reproduced`;
+- clean launch and observation-point reachability for every affected and fixed run;
 - a verified minimized trace;
-- evaluation on both the immutable pinned revision and current `main`;
+- verified neighboring behavior, to reject over-broad oracles;
+- evaluation on the immutable pinned, fixed, and current `main` revisions;
 - manual evidence review.
 
-The harness intentionally leaves current-main and manual-review gates unset; a
-campaign reviewer must run that comparison and record the decision rather than
-having a pinned-revision process silently claim PR readiness. A replay is
-necessary but not enough: manually review evidence before labeling a result as
-a target application bug.
+The harness intentionally leaves fixed, current-main, neighboring-behavior, and
+manual-review gates unset. A campaign reviewer must run those comparisons and
+record the decision. A pinned-revision process cannot silently claim readiness.
+A replay is necessary but not enough: manually review evidence before labeling
+a result as a target application bug.
 Use these final review categories:
 
 - confirmed target bug;

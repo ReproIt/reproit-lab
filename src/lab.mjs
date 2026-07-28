@@ -396,7 +396,9 @@ function reproductionSummary(output, requestedRuns) {
   if (parsed?.command !== 'check' || !Object.hasOwn(REPRODUCTION_BY_OUTCOME, parsed.outcome)) {
     return {
       status: 'could_not_replay', requestedRuns, completedRuns: 0,
-      reproducedRuns: 0, notReproducedRuns: 0, source: 'missing_check_verdict',
+      reproducedRuns: 0, notReproducedRuns: 0, cleanLaunchRuns: 0,
+      observationReachedRuns: 0, exactIdentityRuns: 0,
+      verificationContract: null, source: 'missing_check_verdict',
     };
   }
   const result = Array.isArray(parsed.repros) && parsed.repros.length === 1 ? parsed.repros[0] : parsed;
@@ -404,7 +406,9 @@ function reproductionSummary(output, requestedRuns) {
   if (!status) {
     return {
       status: 'could_not_replay', requestedRuns, completedRuns: 0,
-      reproducedRuns: 0, notReproducedRuns: 0, source: 'invalid_check_verdict',
+      reproducedRuns: 0, notReproducedRuns: 0, cleanLaunchRuns: 0,
+      observationReachedRuns: 0, exactIdentityRuns: 0,
+      verificationContract: null, source: 'invalid_check_verdict',
     };
   }
   const completedRuns = Number.isInteger(result.total) ? result.total : 0;
@@ -412,8 +416,16 @@ function reproductionSummary(output, requestedRuns) {
   const reproducedRuns = status === 'reproduced' && completedRuns >= notReproducedRuns
     ? completedRuns - notReproducedRuns
     : 0;
+  const verification = result.verification ?? parsed.verification ?? {};
+  const count = (name) => Number.isInteger(verification[name]) ? verification[name] : 0;
   return {
     status, requestedRuns, completedRuns, reproducedRuns, notReproducedRuns,
+    cleanLaunchRuns: count('cleanLaunchRuns'),
+    observationReachedRuns: count('observationReachedRuns'),
+    exactIdentityRuns: count('exactIdentityRuns'),
+    verificationContract: typeof verification.contract === 'string'
+      ? verification.contract
+      : null,
     source: 'check_json',
   };
 }
@@ -441,14 +453,45 @@ export function classifyPhaseResult(result, parsed, replayCouldNotRun, hasFindin
   return result.code === 0 ? 'pass' : 'tool_failure';
 }
 
-function promotionGate({ evidence, reproduction, shrink, revisions, review }, minimumRuns) {
+function completeAffectedProof(reproduction, minimumRuns) {
+  return reproduction?.status === 'reproduced'
+    && reproduction.completedRuns >= minimumRuns
+    && reproduction.reproducedRuns === reproduction.completedRuns;
+}
+
+function completeFixedProof(negativeControl, minimumRuns) {
+  return negativeControl?.status === 'not_reproduced'
+    && negativeControl.completedRuns >= minimumRuns
+    && negativeControl.notReproducedRuns === negativeControl.completedRuns
+    && negativeControl.exactIdentityRuns === 0;
+}
+
+function completeExecutionProof(proof) {
+  return proof?.verificationContract === 'exact-observation-v1'
+    && proof.cleanLaunchRuns === proof.completedRuns
+    && proof.observationReachedRuns === proof.completedRuns;
+}
+
+function promotionGate({
+  evidence,
+  reproduction,
+  negativeControl,
+  shrink,
+  neighboringBehavior,
+  revisions,
+  review,
+}, minimumRuns) {
   const gates = {
     violation: evidence?.status === 'VIOLATION',
-    deterministicReplay: reproduction?.status === 'reproduced'
-      && reproduction.completedRuns >= minimumRuns
-      && reproduction.reproducedRuns === reproduction.completedRuns,
+    deterministicAffectedReplay: completeAffectedProof(reproduction, minimumRuns),
+    exactAffectedIdentity: reproduction?.exactIdentityRuns === reproduction?.completedRuns,
+    affectedExecutionReached: completeExecutionProof(reproduction),
+    deterministicFixedNegativeControl: completeFixedProof(negativeControl, minimumRuns),
+    fixedExecutionReached: completeExecutionProof(negativeControl),
     minimized: shrink?.status === 'verified_by_fuzz',
+    neighboringBehavior: neighboringBehavior?.status === 'verified',
     pinnedRevision: revisions?.pinned?.status === 'evaluated',
+    fixedRevision: revisions?.fixed?.status === 'evaluated',
     currentMain: revisions?.currentMain?.status === 'evaluated',
     manualReview: review?.status === 'verified',
   };
@@ -462,6 +505,7 @@ function promotionGate({ evidence, reproduction, shrink, revisions, review }, mi
 function revisionSummary(t, pinnedStatus = 'not_run') {
   return {
     pinned: { revision: t.revision, status: pinnedStatus },
+    fixed: { revision: null, status: 'not_run' },
     currentMain: { revision: null, status: 'not_run' },
   };
 }

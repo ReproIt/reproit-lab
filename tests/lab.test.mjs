@@ -156,26 +156,88 @@ test('evidence parsing keeps proof and reproduction vocabularies separate', () =
 test('reproduction requires structured check JSON and never infers from exit zero', () => {
   assert.deepEqual(reproductionSummary('', 3), {
     status: 'could_not_replay', requestedRuns: 3, completedRuns: 0,
-    reproducedRuns: 0, notReproducedRuns: 0, source: 'missing_check_verdict',
+    reproducedRuns: 0, notReproducedRuns: 0, cleanLaunchRuns: 0,
+    observationReachedRuns: 0, exactIdentityRuns: 0,
+    verificationContract: null, source: 'missing_check_verdict',
   });
-  assert.equal(reproductionSummary('{"command":"check","outcome":"pass","repros":[{"outcome":"pass","green":3,"total":3}]}', 3).status, 'not_reproduced');
+  assert.equal(reproductionSummary(JSON.stringify({
+    command: 'check',
+    outcome: 'pass',
+    repros: [{
+      outcome: 'pass',
+      green: 3,
+      total: 3,
+      verification: {
+        contract: 'exact-observation-v1',
+        cleanLaunchRuns: 3,
+        observationReachedRuns: 3,
+        exactIdentityRuns: 0,
+      },
+    }],
+  }), 3).status, 'not_reproduced');
   assert.deepEqual(
-    reproductionSummary('{"command":"check","outcome":"fail","repros":[{"outcome":"fail","green":0,"total":3}]}', 3),
-    { status: 'reproduced', requestedRuns: 3, completedRuns: 3, reproducedRuns: 3, notReproducedRuns: 0, source: 'check_json' },
+    reproductionSummary(JSON.stringify({
+      command: 'check',
+      outcome: 'fail',
+      repros: [{
+        outcome: 'fail',
+        green: 0,
+        total: 3,
+        verification: {
+          contract: 'exact-observation-v1',
+          cleanLaunchRuns: 3,
+          observationReachedRuns: 3,
+          exactIdentityRuns: 3,
+        },
+      }],
+    }), 3),
+    {
+      status: 'reproduced', requestedRuns: 3, completedRuns: 3,
+      reproducedRuns: 3, notReproducedRuns: 0, cleanLaunchRuns: 3,
+      observationReachedRuns: 3, exactIdentityRuns: 3,
+      verificationContract: 'exact-observation-v1', source: 'check_json',
+    },
   );
 });
 
 test('promotion fails closed until every PR evidence gate is explicit', () => {
   const candidate = {
     evidence: { status: 'VIOLATION' },
-    reproduction: { status: 'reproduced', completedRuns: 3, reproducedRuns: 3 },
+    reproduction: {
+      status: 'reproduced',
+      completedRuns: 3,
+      reproducedRuns: 3,
+      cleanLaunchRuns: 3,
+      observationReachedRuns: 3,
+      exactIdentityRuns: 3,
+      verificationContract: 'exact-observation-v1',
+    },
+    negativeControl: {
+      status: 'not_reproduced',
+      completedRuns: 3,
+      notReproducedRuns: 3,
+      cleanLaunchRuns: 3,
+      observationReachedRuns: 3,
+      exactIdentityRuns: 0,
+      verificationContract: 'exact-observation-v1',
+    },
     shrink: { status: 'verified_by_fuzz' },
-    revisions: { pinned: { status: 'evaluated' }, currentMain: { status: 'not_run' } },
+    neighboringBehavior: { status: 'verified' },
+    revisions: {
+      pinned: { status: 'evaluated' },
+      fixed: { status: 'evaluated' },
+      currentMain: { status: 'not_run' },
+    },
   };
   const blocked = promotionGate(candidate, 3);
   assert.equal(blocked.status, 'needs_evidence');
   assert.equal(blocked.gates.currentMain, false);
   assert.equal(blocked.gates.manualReview, false);
+  const withoutFixedControl = structuredClone(candidate);
+  delete withoutFixedControl.negativeControl;
+  const fixedBlocked = promotionGate(withoutFixedControl, 3);
+  assert.equal(fixedBlocked.gates.deterministicFixedNegativeControl, false);
+  assert.equal(fixedBlocked.gates.fixedExecutionReached, false);
   candidate.revisions.currentMain.status = 'evaluated';
   candidate.review = { status: 'verified' };
   assert.equal(promotionGate(candidate, 3).status, 'pr_ready');
