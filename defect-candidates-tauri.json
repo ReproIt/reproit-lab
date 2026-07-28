@@ -1,0 +1,3069 @@
+{
+  "schemaVersion": 1,
+  "platform": "tauri",
+  "repositoriesScanned": 24,
+  "candidateCount": 174,
+  "candidates": [
+    {
+      "id": "cc-switch-5508",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5508,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5508",
+      "title": "fix(codex-chat): attach reasoning forward for responses bridge",
+      "mergedAt": "2026-07-19T03:39:30Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/5506",
+      "issueTitle": "[Bug] Codex Responses-to-Chat bridge attaches reasoning to the previous assistant message and may contribute to Kimi K3 tasks stopping mid-run",
+      "issueLabels": [],
+      "affectedRevision": "997be22bfa5d14161a6f5b1f805631054368cdb0",
+      "fixedRevision": "613fef70bc7d5e35299b4131935f738c85765b35",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4712",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4712,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4712",
+      "title": "fix: OpenCode live provider import updates",
+      "mergedAt": "2026-07-08T02:34:49Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4711",
+      "issueTitle": "[Bug] 当手动修改 opencode 全局配置时，ccswitch 并无同步配置",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d271d60cf960e3366ddacae0285aa705603b3598",
+      "fixedRevision": "e191af4aa14175741b6aaa251cf91787815f8bc3",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-5310",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5310,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5310",
+      "title": "fix(codex): preserve streamed tool call identity and order",
+      "mergedAt": "2026-07-14T12:01:11Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4671",
+      "issueTitle": "[Bug] Codex(wire_api=responses)工具调用假死:function_call 的 call_id 在 output_item.done/response.completed 中被清空",
+      "issueLabels": [],
+      "affectedRevision": "9ca1a41f58526a81661ca2706c84b1627e1f6697",
+      "fixedRevision": "6d316c0bdae11d46b30f8b5b95f7d1aaa8dbbe32",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4706",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4706,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4706",
+      "title": "fix: normalize function parameters type to \"object\" for strict OpenAI-compatible providers",
+      "mergedAt": "2026-07-14T11:23:42Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4705",
+      "issueTitle": "Codex Desktop使用DeepSeek provider，自动调用codex_app__automation_update 时出现 parameters schema type:null 导致 HTTP 400",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c8b0d60c2d796c214ed76a2461494d3bac06094c",
+      "fixedRevision": "9ca1a41f58526a81661ca2706c84b1627e1f6697",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-3431",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 3431,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/3431",
+      "title": "fix: align Claude MCP path for custom config dirs",
+      "mergedAt": "2026-06-23T01:00:57Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3023",
+      "issueTitle": "设置 claudeConfigDir 后 MCP 写入到目录\"同级\"位置，Claude Code 实际读取的是目录\"内部\"，导致启用的 MCP 不生效",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "895d7af3eb9f14e88ef6b5744f405b0685f7c014",
+      "fixedRevision": "2d478876fa35463d6a6413a537eebd1e46347f9e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-5095",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5095,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5095",
+      "title": "fix(proxy): inject a single auth placeholder on managed Claude takeover",
+      "mergedAt": "2026-07-12T13:47:46Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4919",
+      "issueTitle": "由其他Claude供应商切换到Codex时,必定触发双Auth环境变量",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f39d463c442e705727531b85f2db98e00ccaf11e",
+      "fixedRevision": "c6197ae32450cd70e2bf03b35e3f5f53ac12044c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-3172",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 3172,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/3172",
+      "title": "Fix Claude Desktop Cowork egress profile",
+      "mergedAt": "2026-05-27T02:49:09Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3171",
+      "issueTitle": "Claude Desktop 下 Cowork WebFetch 无法访问外部网络",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5fd3ec0d6a0f33d41d99866a70a8bd954e46659a",
+      "fixedRevision": "864593bb09022786c02a4fbfa2d9ce47ccfd0abf",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-5187",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5187,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5187",
+      "title": "fix(usage): 修复 Codex 子代理使用量未计入统计",
+      "mergedAt": "2026-07-11T12:11:15Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/5184",
+      "issueTitle": "[Bug] Codex 使用统计因请求 ID 冲突而遗漏子代理 Token",
+      "issueLabels": [],
+      "affectedRevision": "ded0b63a8ec45fbdc20f8add4cbdb0532ceda9d2",
+      "fixedRevision": "f39d463c442e705727531b85f2db98e00ccaf11e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-5069",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5069,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5069",
+      "title": "fix: handle missing provider keys and tool schema types",
+      "mergedAt": "2026-07-11T08:57:46Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/5041",
+      "issueTitle": "Bug: Claude provider edit mode — API Key input missing when category is undefined",
+      "issueLabels": [],
+      "affectedRevision": "6245caa6c5edd88f867f2b465cd4974b9db21b63",
+      "fixedRevision": "ded0b63a8ec45fbdc20f8add4cbdb0532ceda9d2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-2907",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 2907,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/2907",
+      "title": "Fix/opencode known field editors",
+      "mergedAt": "2026-07-11T08:38:00Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/2049",
+      "issueTitle": "OpenCode编辑供应商时模型无法手动设置上下文和输出限制，属性key为limit时输入框会被自动清空",
+      "issueLabels": [
+        "bug",
+        "stale"
+      ],
+      "affectedRevision": "50270d5e42c7f7c0e816ad8f33103bd4e12b72dd",
+      "fixedRevision": "6245caa6c5edd88f867f2b465cd4974b9db21b63",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-5206",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5206,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5206",
+      "title": "fix: exclude Fable model env from Claude common config (#4272)",
+      "mergedAt": "2026-07-11T02:11:58Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4272",
+      "issueTitle": "Fable模型配置会被写入通用配置",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "99e11e0851972e0ef7307be9c328a85b8371531e",
+      "fixedRevision": "50270d5e42c7f7c0e816ad8f33103bd4e12b72dd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-5057",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5057,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5057",
+      "title": "fix(usage): 持久化统计页自动刷新间隔",
+      "mergedAt": "2026-07-09T02:02:24Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4939",
+      "issueTitle": "设置中的使用统计切换统计时间设置不保存",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "95c917b3371ead0724cd89bee6031f201c93b0c7",
+      "fixedRevision": "98ccde0050f33a1bc8b16b96287a0b6f582c5d12",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-5124",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 5124,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/5124",
+      "title": "feat(claude): add 1M checkbox to fallback model field",
+      "mergedAt": "2026-07-09T00:36:55Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3679",
+      "issueTitle": "[Bug] Claude 1M context marker fails: uppercase [1M] written + fallback model lacks toggle",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ba531ca22275cd28efe74777348ab18d3de71993",
+      "fixedRevision": "3538b392462ed22890a44dc8c55df0f1066ee119",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4583",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4583,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4583",
+      "title": "fix(proxy): 修复 Copilot/Codex OAuth 模块绕过全局代理导致 Claude 模型 400 错误",
+      "mergedAt": "2026-06-25T08:05:24Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/2016",
+      "issueTitle": "GitHub Copilot provider returns model_not_supported for all Claude models in Claude Code on macOS",
+      "issueLabels": [],
+      "affectedRevision": "6fd4e6f4623a03769ffa4c6c1069e122dc94649e",
+      "fixedRevision": "524b9d98254ce43e63cabbb79e077bae7adedb43",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4927",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4927,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4927",
+      "title": "fix(codex): display renamed session titles",
+      "mergedAt": "2026-07-06T01:11:56Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4893",
+      "issueTitle": "Codex 会话列表显示自定义名称",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "7a7d41c873c1efe32d9caf4733f44c57d3a07fee",
+      "fixedRevision": "e606adfae7328acf836292701ad25cb1afe523f6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4886",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4886,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4886",
+      "title": "fix(subscription): display Codex free-plan 30-day quota window (#3651)",
+      "mergedAt": "2026-07-05T14:54:20Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3651",
+      "issueTitle": "Codex free accounts do not show remaining quota or refresh time in CC Switch",
+      "issueLabels": [],
+      "affectedRevision": "ffc22ea7144b4fcb80afeec3baad11fc138d1ff5",
+      "fixedRevision": "7a7d41c873c1efe32d9caf4733f44c57d3a07fee",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-2359",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 2359,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/2359",
+      "title": "fix: 修复 OpenCode 会话恢复命令",
+      "mergedAt": "2026-07-02T14:14:44Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/2308",
+      "issueTitle": "Opencode对话列表恢复对话指令需要更新",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "8d1b3306d09a27b9d8fc29694791d8421aba5f93",
+      "fixedRevision": "0cda8d46c7f74718c46c2ef47335bf1a8e50f7af",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4860",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4860,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4860",
+      "title": "fix(usage): keep date-range picker calendar on-screen in narrow popovers",
+      "mergedAt": "2026-07-01T08:33:07Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4669",
+      "issueTitle": "设置-使用统计-时间筛选显示问题",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "251b13e5d25f01e4a19d3ac550437ba6b07fb80c",
+      "fixedRevision": "586fb46b10a28a98ab03989a35b516ab4239aa64",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4782",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4782,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4782",
+      "title": "fix(detect): dedupe Windows Codex npm shims",
+      "mergedAt": "2026-07-01T03:33:41Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4777",
+      "issueTitle": "Windows 环境下通过 npm 安装的 Codex 被错误识别为多处安装",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5546815441f4525930cbb39cdfcec9339a2f0e15",
+      "fixedRevision": "8f484c54cef435f535fcbe654e351661d3fed177",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4351",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4351,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4351",
+      "title": "fix(linux): 允许通过 CC_SWITCH_GDK_BACKEND 覆盖 AppImage 强制的 GDK_BACKEND=x11",
+      "mergedAt": "2026-06-30T15:26:51Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4350",
+      "issueTitle": "Linux/Wayland: AppImage 钩子强制 GDK_BACKEND=x11 导致 Wayland+NVIDIA 下 webview 点击失效（原生 Wayland 已不再崩溃）",
+      "issueLabels": [],
+      "affectedRevision": "01bf003783aacf38642da709ad8a8707ea32f828",
+      "fixedRevision": "5546815441f4525930cbb39cdfcec9339a2f0e15",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4680",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4680,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4680",
+      "title": "fix(hermes): Windows 上 Hermes 供应商配置不生效",
+      "mergedAt": "2026-06-28T09:49:52Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3178",
+      "issueTitle": "ccswitch+hermes模型使用问题",
+      "issueLabels": [
+        "question"
+      ],
+      "affectedRevision": "d1f6c74be8f2ecb147b73e8e843e38601bec6d2e",
+      "fixedRevision": "61d7ac01fb9d0a3541f426c41dde7331049230a5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-3817",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 3817,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/3817",
+      "title": "fix: decompress body before forward and support zstd",
+      "mergedAt": "2026-06-26T00:50:59Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3696",
+      "issueTitle": "打开路由切换第三方api出现We're currently experiencing high demand, which may cause temporary errors.",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "524b9d98254ce43e63cabbb79e077bae7adedb43",
+      "fixedRevision": "1a0e8c7a44fc88408af19a86fb183bf91655816f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-3789",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 3789,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/3789",
+      "title": "fix(proxy): preserve Codex OAuth auth token on takeover",
+      "mergedAt": "2026-06-11T14:21:43Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3784",
+      "issueTitle": "bug: Claude takeover removes ANTHROPIC_AUTH_TOKEN for Codex OAuth and triggers Claude Code login prompt",
+      "issueLabels": [],
+      "affectedRevision": "d70e3828fe60da0d84fe5704880e2c5a26737958",
+      "fixedRevision": "2d64d8c61965fec6e55d232371e404f92f1b396e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4315",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4315,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4315",
+      "title": "修复 添加供应商页面 搜索预设后无法点击选中搜索结果",
+      "mergedAt": "2026-06-16T09:51:24Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4302",
+      "issueTitle": "添加供应商页面 搜索预设后无法点击选中搜索结果",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "caa912e3a39c60330fad641b295ae8b13cdea586",
+      "fixedRevision": "81d6002ace328cf74c9b63e32b15279a7c445812",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4140",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4140,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4140",
+      "title": "fix(terminal): respect user shell for provider terminals",
+      "mergedAt": "2026-06-16T08:54:25Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/1546",
+      "issueTitle": "通过界面上的“打开终端”默认的shell是bash，但macos用的shell是zsh",
+      "issueLabels": [
+        "bug",
+        "backend",
+        "stale"
+      ],
+      "affectedRevision": "de0a149df5eb024c3295d231173437488aadc744",
+      "fixedRevision": "1042fb2a321166690be1bb043db25611537b1722",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4160",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4160,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4160",
+      "title": "fix(codex): restore cached tool call fields",
+      "mergedAt": "2026-06-16T02:59:16Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/4152",
+      "issueTitle": "Local proxy 转发 /responses 时丢失 tool_calls 中的 function.name 导致上游 400",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3e38889ccc97dc17ae0dbaeea283f1297138e46e",
+      "fixedRevision": "36b557b2e61ab163408b3b13406c7f4769a31a33",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-4069",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 4069,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/4069",
+      "title": "fix: prevent deadlock when relaunching after in-app update",
+      "mergedAt": "2026-06-11T09:24:07Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3998",
+      "issueTitle": "在软件内点击更新之后直接卡死",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c1aa6c391743a49e6c76d91d3ed36491c7318ec8",
+      "fixedRevision": "a3598fd97694d3ad4a1c5ea2507dc4880ca315e0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-2774",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 2774,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/2774",
+      "title": "修复 Completions转Anthropic时不记录实际返回模型、Input token记录错误问题",
+      "mergedAt": "2026-06-09T12:30:05Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/2773",
+      "issueTitle": "Completions转Anthropic时不记录实际返回模型",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "955ea26da9ad35471f8018850b555bf068c73039",
+      "fixedRevision": "edc597ab23149ed698f6a641600513d9cc2ce71f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-3841",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 3841,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/3841",
+      "title": "fix(proxy): strip cache_control from OpenAI format conversion",
+      "mergedAt": "2026-06-08T04:38:40Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3805",
+      "issueTitle": "[Feature Request] 代理层自动注入模型能力声明 (Model Capability Injection)",
+      "issueLabels": [],
+      "affectedRevision": "5c36ae066bf70b0cd366ef6a7ad43d78c1a03aae",
+      "fixedRevision": "4f5250fc4dac72f2f34b516db5527be3e3ef243b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-3016",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 3016,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/3016",
+      "title": "fix: normalize localhost listen address",
+      "mergedAt": "2026-06-07T12:40:14Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3005",
+      "issueTitle": "路由监听地址提示支持 localhost，但设置为 localhost 后启动提示不支持",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "27c41f74162a133abf55773236f7669ccfd2d1e9",
+      "fixedRevision": "aa09c9cb62bfabe5e6bea920f5b66f14095fc70d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-3702",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 3702,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/3702",
+      "title": "fix(coding-plan): add Zhipu endpoint fallback (api.z.ai → open.bigmodel.cn)",
+      "mergedAt": "2026-06-04T15:10:46Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/3701",
+      "issueTitle": "Zhipu usage query fails when api.z.ai is unreachable — hard-coded single endpoint",
+      "issueLabels": [],
+      "affectedRevision": "8047f95416f52ea92b0740f8be850dec781b5e85",
+      "fixedRevision": "ad030da3b1f8b437af52e81f221b3f1b21074858",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "cc-switch-1194",
+      "repository": "https://github.com/farion1231/cc-switch",
+      "license": "MIT",
+      "pullRequest": 1194,
+      "pullRequestUrl": "https://github.com/farion1231/cc-switch/pull/1194",
+      "title": "fix: 支持 codex /responses/compact 路由",
+      "mergedAt": "2026-03-04T15:47:39Z",
+      "issueUrl": "https://github.com/farion1231/cc-switch/issues/1144",
+      "issueTitle": "[Bug] 本地代理不支持 /v1/responses/compact 路由，导致 Codex 远程压缩任务 404",
+      "issueLabels": [],
+      "affectedRevision": "3d33f299a8aa90bc92fc2a4bfad8ba2e42754530",
+      "fixedRevision": "0135abde1c3332bf406c8bcb5ba86bcd1ff3ec8b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1328",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1328,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1328",
+      "title": "fix: make Go Home work on error pages and local-file apps",
+      "mergedAt": "2026-07-24T15:34:15Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1327",
+      "issueTitle": "Go Home (Cmd+Shift+H) does nothing on a blank error page, and targets the wrong URL for local-file apps",
+      "issueLabels": [],
+      "affectedRevision": "bf0c4332586ddae1a8d51d168841ba33245b2a93",
+      "fixedRevision": "dfed339094bbe94a315aa6f2e88d5a1068298a50",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1326",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1326,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1326",
+      "title": "fix: make --ignore-certificate-errors work on macOS (WKWebView)",
+      "mergedAt": "2026-07-25T01:31:05Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1325",
+      "issueTitle": "--ignore-certificate-errors is a no-op on macOS (WKWebView)",
+      "issueLabels": [],
+      "affectedRevision": "dfed339094bbe94a315aa6f2e88d5a1068298a50",
+      "fixedRevision": "bbc9fa0db592cef23cb53d71069ec19efe901a31",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1287",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1287,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1287",
+      "title": "fix: stop warning about invalid Linux target on every default build",
+      "mergedAt": "2026-07-04T11:56:59Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1286",
+      "issueTitle": "[Bug] Every default Linux build prints a misleading 'target must be one of ...' warning",
+      "issueLabels": [],
+      "affectedRevision": "5d22d6981a7fd2f154a81796850232857980210c",
+      "fixedRevision": "dff46345d58d27ecc4d22a3ddf0643e8064799d0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1277",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1277,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1277",
+      "title": "fix: keep injected JS wrapper valid when the file ends in a line comment",
+      "mergedAt": "2026-07-04T11:55:22Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1276",
+      "issueTitle": "[Bug] Injected JS breaks when the file ends in a line comment without a trailing newline",
+      "issueLabels": [],
+      "affectedRevision": "7edf2af428b0d8534a3c0e6a27dca73849c5fd6d",
+      "fixedRevision": "91e2f0ef9f8906a53e1e68178a7db64d1c111654",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1275",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1275,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1275",
+      "title": "fix: reject fractional --zoom values that break Rust u32 deserialization",
+      "mergedAt": "2026-07-04T11:54:42Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1274",
+      "issueTitle": "[Bug] Fractional --zoom values (e.g. 99.5) generate a pake.json the app cannot load",
+      "issueLabels": [],
+      "affectedRevision": "7ee17a12f4ac97d04719084fa7328b3200cf9976",
+      "fixedRevision": "7edf2af428b0d8534a3c0e6a27dca73849c5fd6d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1285",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1285,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1285",
+      "title": "fix: add missing comma in injected ad-hiding CSS selector list",
+      "mergedAt": "2026-07-04T11:47:43Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1284",
+      "issueTitle": "[Bug] Missing comma in injected ad-hiding CSS leaves a V2EX ad separator visible",
+      "issueLabels": [],
+      "affectedRevision": "b2a0c841826d04e4123c51aa155b4204784adc13",
+      "fixedRevision": "a02c308547c942ce796f28a7338e606654c2a13f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1297",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1297,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1297",
+      "title": "fix: drop removed 'npm bin' call from the GitHub Action setup",
+      "mergedAt": "2026-07-03T13:01:53Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1296",
+      "issueTitle": "[Bug] GitHub Action setup runs removed 'npm bin' (errors on npm 9+, appends empty $GITHUB_PATH entry)",
+      "issueLabels": [],
+      "affectedRevision": "12017b2f111697b68149b7c629995a0b448143e6",
+      "fixedRevision": "3a8a55fccb6de5b3cc49f3658a5c0f4da1311c82",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1301",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1301,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1301",
+      "title": "fix: derive a valid file extension from data:image download URIs",
+      "mergedAt": "2026-07-03T12:59:53Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1300",
+      "issueTitle": "[Bug] data:image downloads get an invalid file extension (.svg+xml, or .data:image/)",
+      "issueLabels": [],
+      "affectedRevision": "a5463a84d6e36705ee0dd1886cf0e4b5a75b0ab4",
+      "fixedRevision": "0f4de94da81381e11032d06cabddb1beedaae529",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1303",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1303,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1303",
+      "title": "fix: keep default system tray icon when the custom icon copy fails",
+      "mergedAt": "2026-07-03T12:42:19Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1302",
+      "issueTitle": "[Bug] --system-tray-icon ships a missing icon path when the copy fails (and a dead pathExists check)",
+      "issueLabels": [],
+      "affectedRevision": "5c7052166934ab70cc362f4fdd7dd5f1eacc2649",
+      "fixedRevision": "cb1e51d5fb943f8ec2f1d5823147237a0414030e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1261",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1261,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1261",
+      "title": "fix: exclude FULLSCREEN from window state tracking when not using --fullscreen",
+      "mergedAt": "2026-06-26T23:48:22Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1259",
+      "issueTitle": "[Bug]: App forced into fullscreen on Windows after using --fullscreen flag, cannot revert to windowed mode",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ba7ff5893f331a680d8f0cbe6e5b5123dcfc83bd",
+      "fixedRevision": "aad510fd723b896fb014f2b532383d74b445c695",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1184",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1184,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1184",
+      "title": "fix: handle files without extension in check_file_or_append",
+      "mergedAt": "2026-04-20T06:57:36Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1183",
+      "issueTitle": "Panic in check_file_or_append when filename has no extension",
+      "issueLabels": [],
+      "affectedRevision": "8bad9b057ddc536ed760ba5689e6c61cf9443a47",
+      "fixedRevision": "0ad827aeb79453a1313aac708f4410eb75b3623e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1073",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1073,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1073",
+      "title": "Fix Windows installation timeout with smart retry mechanism (#1071)",
+      "mergedAt": "2025-11-13T06:34:37Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1071",
+      "issueTitle": "[Bug]",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6e2c1c22bf6d7d4a4354d051e0cc44b160b026c5",
+      "fixedRevision": "7a1bbd24fac661ae5a2c9102c7c60a10389d6dcc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-1015",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 1015,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/1015",
+      "title": "fix(cli): replace is-url validation to support network hostnames like 'gateway'",
+      "mergedAt": "2025-08-13T07:34:51Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/1014",
+      "issueTitle": "[Bug] URL validation rejects valid network hostnames",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d4ba1bb6aaab0d3338572fe54d305175c6afd7d0",
+      "fixedRevision": "26d459245fc28f70871297bccf91309a0a9b3b52",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-927",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 927,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/927",
+      "title": "Fix: TypeError when using --inject with comma-separated file paths",
+      "mergedAt": "2025-08-05T07:40:16Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/914",
+      "issueTitle": "[Bug] --inject not work on macos",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5b322f70c5698cb643997204b95213fae09891b7",
+      "fixedRevision": "83a32ad0760ff6fed48298ee39a51ba110cc9248",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pake-891",
+      "repository": "https://github.com/tw93/Pake",
+      "license": "GPL-3.0",
+      "pullRequest": 891,
+      "pullRequestUrl": "https://github.com/tw93/Pake/pull/891",
+      "title": "🐛 Update `inject` definition in command line options.",
+      "mergedAt": "2025-01-15T09:05:11Z",
+      "issueUrl": "https://github.com/tw93/Pake/issues/889",
+      "issueTitle": "[Bug] inject error ",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "22cacfa6ff2898e0092445f356148281b30b6723",
+      "fixedRevision": "28b78a0351174eae7c0093ce3ec417d9609a984d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5383",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5383,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5383",
+      "title": "fix(css): keep image invert effective in dark mode with color override",
+      "mergedAt": "2026-07-28T16:39:55Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5250",
+      "issueTitle": "Revert image in dark mode don't work [epub]",
+      "issueLabels": [],
+      "affectedRevision": "b18a2cee47daea8909f26020b87bbd66196b8919",
+      "fixedRevision": "0d15758a56df402dc75a515350bf213fc3a6c9c7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5382",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5382,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5382",
+      "title": "fix(discord): keep the rich presence cover URL stable (#5352)",
+      "mergedAt": "2026-07-28T16:31:14Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5352",
+      "issueTitle": "In Discord, book covers won't display",
+      "issueLabels": [],
+      "affectedRevision": "dc764e62af533f1fceebe684190d228ca2be9bf0",
+      "fixedRevision": "4edc39014e822f7c5bf5d39dc6dedb9fa4fab577",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5380",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5380,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5380",
+      "title": "fix(window): cover the taskbar when entering fullscreen while maximized on Windows",
+      "mergedAt": "2026-07-28T16:03:55Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5295",
+      "issueTitle": "Fullscreen does not cover taskbar when window is maximized on Windows",
+      "issueLabels": [],
+      "affectedRevision": "96f6d97c1c16cef29e62a210d14d56ee650846d0",
+      "fixedRevision": "dc764e62af533f1fceebe684190d228ca2be9bf0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5378",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5378,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5378",
+      "title": "fix(android): keep All Files Access on the Play build (#5372) (#2862)",
+      "mergedAt": "2026-07-28T14:59:49Z",
+      "issueUrl": "https://github.com/readest/readest/issues/2862",
+      "issueTitle": "FR: Set any custom folder as New Data Location on Android",
+      "issueLabels": [
+        "enhancement",
+        "Android"
+      ],
+      "affectedRevision": "c922e7be2f070584c3fd0585ee60b2abaa8879f2",
+      "fixedRevision": "872e9b54dd816c242ad17f90eae208c834d36058",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5376",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5376,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5376",
+      "title": "fix(sync): stop a local-only delete from wiping the Drive copy (#5265)",
+      "mergedAt": "2026-07-28T14:08:49Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5265",
+      "issueTitle": "\"Delete locally\" still permanently deletes books from Google Drive (issue not fixed in v0.11.20)",
+      "issueLabels": [],
+      "affectedRevision": "b99bea307cae578d38a673039aa82a33cafb15dc",
+      "fixedRevision": "c922e7be2f070584c3fd0585ee60b2abaa8879f2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5361",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5361,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5361",
+      "title": "fix: preserve U+200F/U+200E BiDi marks in Persian/Arabic ebooks (#5216)",
+      "mergedAt": "2026-07-27T15:55:55Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5216",
+      "issueTitle": "Readest fails to correctly render Persian text containing U+200F (RIGHT-TO-LEFT MARK / RLM)",
+      "issueLabels": [],
+      "affectedRevision": "78bb5df6f195a7fdea302f2f0a5939cc50b8096d",
+      "fixedRevision": "44953f56873144ecc65bbb90b038e548b39f4b0f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5365",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5365,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5365",
+      "title": "fix(reader): report image zoom against the image resolution, closes #5362",
+      "mergedAt": "2026-07-27T14:09:30Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5362",
+      "issueTitle": "The image viewer’s clarity at 100% zoom varies by platform (depending on the resolution) and differs significantly from that of the images themselves in EPUB files when extracted and viewed with a third-party image viewer.",
+      "issueLabels": [],
+      "affectedRevision": "46e75586f0cb3193a74699387147bdee8d3bccdb",
+      "fixedRevision": "3a0b9cac80092b2d98dc6c215960f6705aa2576c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5348",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5348,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5348",
+      "title": "fix(pdf): keep desktop PDF text sharp (#5251)",
+      "mergedAt": "2026-07-26T15:30:58Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5251",
+      "issueTitle": "Blurry Text in PDF in 0.11.20",
+      "issueLabels": [],
+      "affectedRevision": "7786400b3620248b627cd113f2379c404c72156d",
+      "fixedRevision": "3ca5d58798ed47465c32eaa048aed184f0b3bdb0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5347",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5347,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5347",
+      "title": "fix(reader): keep the PDF footer readable in scrolled mode (#5342)",
+      "mergedAt": "2026-07-26T14:30:46Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5342",
+      "issueTitle": "BUG DESCRIPTION PDF文件亮色主题模式下，页脚数据无法正常显示",
+      "issueLabels": [],
+      "affectedRevision": "dc59adecbb804f2c607a4dc00b08d53e471b5b41",
+      "fixedRevision": "7786400b3620248b627cd113f2379c404c72156d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5339",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5339,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5339",
+      "title": "fix(epub): fall back to cover-named zip entries",
+      "mergedAt": "2026-07-26T14:19:23Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5273",
+      "issueTitle": "FR: If no proper cover meta is found fallback",
+      "issueLabels": [],
+      "affectedRevision": "27d7a45d97d830d1928a390a01a89757359492ba",
+      "fixedRevision": "0e4272e4cc4d869bcf1aaec4afdfb2746ec3c9b8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5345",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5345,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5345",
+      "title": "fix(reader): keep book fonts when proofread rules change (#5277)",
+      "mergedAt": "2026-07-26T13:57:48Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5277",
+      "issueTitle": "增加/删除文字校对规则时，字体会改变",
+      "issueLabels": [],
+      "affectedRevision": "d40bf5ba7252e1f720fe04eb84e1fad6fd235117",
+      "fixedRevision": "27d7a45d97d830d1928a390a01a89757359492ba",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5338",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5338,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5338",
+      "title": "fix(reader): align paragraph mode chrome with the TTS player (#5275)",
+      "mergedAt": "2026-07-26T08:20:28Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5275",
+      "issueTitle": "Paragraph Mode styling is out of place",
+      "issueLabels": [],
+      "affectedRevision": "3c154a609e4f00811c189afb43428e445d403a4b",
+      "fixedRevision": "d1ab15c0f163dec3f973120fb18e855142f7357e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5333",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5333,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5333",
+      "title": "fix(macos): restore close-to-hide behavior on Tahoe",
+      "mergedAt": "2026-07-26T05:15:50Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5240",
+      "issueTitle": "[macOS] Window close button minimizes the app instead of closing the window",
+      "issueLabels": [],
+      "affectedRevision": "20a073391d80cd9635d59a0166c32a39dc05a80c",
+      "fixedRevision": "394ecd39866a1c2e5d8d2c5a36fb9ce8df7abd0f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-4779",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 4779,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/4779",
+      "title": "fix(reader): stop a quick-deleted highlight from being re-drawn (#4773)",
+      "mergedAt": "2026-06-25T07:33:56Z",
+      "issueUrl": "https://github.com/readest/readest/issues/4773",
+      "issueTitle": "instantly highlighted text bug",
+      "issueLabels": [],
+      "affectedRevision": "cecb1c53126280009a95d3ce04b24062eaec7b5b",
+      "fixedRevision": "0589cb4f4aa8c0578fb41b870ed7f06f36ae0bb4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5324",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5324,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5324",
+      "title": "fix(opds): keep same-host links on https when the feed is https (#5300)",
+      "mergedAt": "2026-07-25T16:23:14Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5300",
+      "issueTitle": "Bug: OPDS loading bug (again)",
+      "issueLabels": [],
+      "affectedRevision": "ecd9fce65de4c2f0026bcab042499ba2e7b190a2",
+      "fixedRevision": "e1ed88bead76a766648edc7f6e654611c13eb99b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5314",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5314,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5314",
+      "title": "fix(rss): sync feed subscriptions across devices (#5307)",
+      "mergedAt": "2026-07-25T02:51:44Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5307",
+      "issueTitle": "Rss feeds are only showing in the original web browser where they were added. Not syncing",
+      "issueLabels": [],
+      "affectedRevision": "79b75e17dd155360be0cd4d6b105d673b8a997c7",
+      "fixedRevision": "a3ceb6bad4765579fdc72e2e2297dcdac7e11363",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5311",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5311,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5311",
+      "title": "fix(reader): invalidate stale nav cache for encoded TOC hrefs (#5308)",
+      "mergedAt": "2026-07-25T02:38:24Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5308",
+      "issueTitle": "BUG: Can't jump to chapters with special characters (like &) from table of contents.",
+      "issueLabels": [],
+      "affectedRevision": "5e2836b0839e60aab841c6a38a7e70e2accb7b4d",
+      "fixedRevision": "79b75e17dd155360be0cd4d6b105d673b8a997c7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5248",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5248,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5248",
+      "title": "fix: set `GDK_BACKEND` to `x11` to fix rendering issues",
+      "mergedAt": "2026-07-22T03:26:42Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5005",
+      "issueTitle": "Bug: Running tauri app from nix devshell results in unstyled content",
+      "issueLabels": [],
+      "affectedRevision": "fd0d41edd607edaf2d29e99ef0aa817fe83b28e5",
+      "fixedRevision": "4c2d802239e81055947d9628bd7759028f79ef4b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5072",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5072,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5072",
+      "title": "fix: only open last book if book is not marked as finished",
+      "mergedAt": "2026-07-12T03:20:42Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5005",
+      "issueTitle": "Bug: Running tauri app from nix devshell results in unstyled content",
+      "issueLabels": [],
+      "affectedRevision": "eacb517de4f21953a1f45b1a9e1d50ad15021e82",
+      "fixedRevision": "cc7a3938afbe6337253b3ef361c8e5b7587d0da9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5217",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5217,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5217",
+      "title": "fix(reader): keep captured turns aligned with the finger",
+      "mergedAt": "2026-07-19T19:45:25Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5215",
+      "issueTitle": "Slide/Curl page turns drift relative to the finger and may settle from stale input",
+      "issueLabels": [],
+      "affectedRevision": "f3930b8142e34f824d58ec4123d2862afc409e8b",
+      "fixedRevision": "2aa044d273d82efa37f6849fde7574e28e611a1c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5218",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5218,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5218",
+      "title": "fix(reader): keep TTS media session and volume control with volume-key paging",
+      "mergedAt": "2026-07-19T19:43:46Z",
+      "issueUrl": "https://github.com/readest/readest/issues/1",
+      "issueTitle": "In Windows, cannot drag the window",
+      "issueLabels": [],
+      "affectedRevision": "633ac5ac8fffb2dc12d7d57a15e7fe013f0f9de3",
+      "fixedRevision": "f3930b8142e34f824d58ec4123d2862afc409e8b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5179",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5179,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5179",
+      "title": "fix(reader): synchronize toolbar with layered page turns",
+      "mergedAt": "2026-07-19T03:57:34Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5169",
+      "issueTitle": "Slide/Curl page turns can duplicate, flash, or incorrectly toggle the toolbar on touch devices",
+      "issueLabels": [],
+      "affectedRevision": "0719d58ec677aadc2b17d70c4222d97136c612e7",
+      "fixedRevision": "1680e53b1f70d3a3031b872097ae8329f690d4b5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5200",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5200,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5200",
+      "title": "fix(library): keep the select-mode action bar from hiding the last book",
+      "mergedAt": "2026-07-19T02:24:29Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5175",
+      "issueTitle": "In list mode, can't select the last book if one is already selected.",
+      "issueLabels": [],
+      "affectedRevision": "54ad2e9166c54fa3a4956961bb4991fc2bbc22d2",
+      "fixedRevision": "09548d998f16be10315d988176a2e7acddce3473",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5198",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5198,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5198",
+      "title": "fix(reader): keep the side panel resize handle from sticking over PDF pages",
+      "mergedAt": "2026-07-19T01:46:31Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5043",
+      "issueTitle": "Resizing menu panel sticks to cursor / stops to react to cursor / resizes only to the left side",
+      "issueLabels": [],
+      "affectedRevision": "bd63d72e01e7fc83c9395888fd7e9b3bf156f311",
+      "fixedRevision": "54ad2e9166c54fa3a4956961bb4991fc2bbc22d2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5191",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5191,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5191",
+      "title": "fix(opds): keep re-added catalogs from vanishing after app restart",
+      "mergedAt": "2026-07-19T01:01:27Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5180",
+      "issueTitle": "OPDS Server keeps getting deleted",
+      "issueLabels": [],
+      "affectedRevision": "278055b87b66468efc82a4a1e6a2abf50fa587fe",
+      "fixedRevision": "2c6729962ada6b6ecb28acaf4de00e78c0f779cc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5189",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5189,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5189",
+      "title": "fix(opds): restore Calibre pipe-escaped commas in author names and join authors with &",
+      "mergedAt": "2026-07-18T18:12:39Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5183",
+      "issueTitle": "FR: different names separators",
+      "issueLabels": [],
+      "affectedRevision": "2f26b04079f078a8a2c7fd039f19ad042c977e78",
+      "fixedRevision": "e9618076d2d9d89fbae6cd547ea43df0c4d0b800",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5186",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5186,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5186",
+      "title": "fix(koplugin): fix auto-sync push crash and UI-thread block on book open/close (#5006)",
+      "mergedAt": "2026-07-18T17:54:55Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5006",
+      "issueTitle": "Koreader Plugin: Recent v0.11.18 Update - Increased slowness when opening book when auto-sync enabled",
+      "issueLabels": [],
+      "affectedRevision": "19a89c43485d2fe17a013b60d44cd7d3f978ef93",
+      "fixedRevision": "de8c60992120ecf76eea5e9b2d8f0be17627eec1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5182",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5182,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5182",
+      "title": "fix(library): anchor the native context menu popup at the pointer position",
+      "mergedAt": "2026-07-18T16:28:14Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5041",
+      "issueTitle": "When calling context menu it appears and then dissapears immediately",
+      "issueLabels": [],
+      "affectedRevision": "bca21afeb9e98c749c36577e3b9127f0e176b442",
+      "fixedRevision": "5f010525932d5193a4825c237cf26146d07a0763",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5172",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5172,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5172",
+      "title": "fix(transfer): stop bulk cloud uploads from freezing the library (#5047)",
+      "mergedAt": "2026-07-17T19:54:51Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5047",
+      "issueTitle": "Entire app freezes when uploading large files to Readest Cloud",
+      "issueLabels": [],
+      "affectedRevision": "9ec7b3df963dccff0e6199ac566d0f99fc99bebf",
+      "fixedRevision": "bca21afeb9e98c749c36577e3b9127f0e176b442",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "readest-5160",
+      "repository": "https://github.com/readest/readest",
+      "license": "AGPL-3.0",
+      "pullRequest": 5160,
+      "pullRequestUrl": "https://github.com/readest/readest/pull/5160",
+      "title": "fix(reader): do not toggle bars on vertical pan swipes over fixed-layout pages",
+      "mergedAt": "2026-07-17T06:57:56Z",
+      "issueUrl": "https://github.com/readest/readest/issues/5142",
+      "issueTitle": "PDF Control Enhancement",
+      "issueLabels": [],
+      "affectedRevision": "2e90d37198773824e92d278bfb210038207c6f91",
+      "fixedRevision": "6807664e989d3a86506e1f3fb6d626bfd5963be5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-930",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 930,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/930",
+      "title": "fix: 修复 Windows 平台窗口被任务栏遮挡的问题",
+      "mergedAt": "2026-04-18T04:36:25Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/430",
+      "issueTitle": "当前版本窗口置顶功能无法正常使用",
+      "issueLabels": [
+        "bug",
+        "windows"
+      ],
+      "affectedRevision": "1e241f5f6211ddef3ecfc03786bd0a0c0f1e0ea8",
+      "fixedRevision": "6b46e100315e323674151335c6f77541aab4d5e9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-926",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 926,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/926",
+      "title": "fix: 修复高鼠标回报率导致模型抖动的问题",
+      "mergedAt": "2026-04-17T06:23:26Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/291",
+      "issueTitle": "鼠标不在猫猫视图范围内,猫猫鼠标出现抽搐",
+      "issueLabels": [
+        "bug",
+        "windows"
+      ],
+      "affectedRevision": "f5e9fb15b1b85ef03f1eb716d208b1e282e890af",
+      "fixedRevision": "1e241f5f6211ddef3ecfc03786bd0a0c0f1e0ea8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-908",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 908,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/908",
+      "title": "feat: 新增「猫咪设置 > 模型设置 > 动作与表情」配置项",
+      "mergedAt": "2026-04-14T11:53:43Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/887",
+      "issueTitle": "[bug] 我在XMIND中通过快捷键Ctrl+1-5进行快速插入图标，但是更新了新版V1.0.0后，在XMind中进行Ctrl+1-5操作不生效，但是小猫会有动效出现",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "48e002146d49e76ed78dcbc1d4de5627737629e0",
+      "fixedRevision": "a703d0af221d327b7b389a4127ba5545f05b0b9b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-892",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 892,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/892",
+      "title": "fix: 修复模型动作播放不完整的问题",
+      "mergedAt": "2026-04-11T03:28:27Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/889",
+      "issueTitle": "[bug] 动作播放不全，消失动画没有完全消失，最后是半透明的",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ae34bd457c9daf43dd0d11f35e410e6ccb918942",
+      "fixedRevision": "8592b9b8ec2842eaab4550c238e71999f2698899",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-790",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 790,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/790",
+      "title": "fix: 修复 JSON 格式错误导致模型不可用的问题",
+      "mergedAt": "2026-01-10T09:51:44Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/789",
+      "issueTitle": "[bug] 部分模型因为 json 格式不标准导致报错",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d69669bd3a6141d5bdd1c8b0f0c3356df3698c44",
+      "fixedRevision": "ef17ba9ebc5d5810b1b1ff065eb845b419dc704f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-778",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 778,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/778",
+      "title": "feat: 设置窗口尺寸最大值为 `500`",
+      "mergedAt": "2026-01-08T09:00:09Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/777",
+      "issueTitle": "[bug] 猫猫的窗口大小没有上限，可以导致崩溃",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "2fc6ec9d2f44dc0d8a12705dfbc04d83a609afee",
+      "fixedRevision": "d69669bd3a6141d5bdd1c8b0f0c3356df3698c44",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-775",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 775,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/775",
+      "title": "fix: 修复切换模型时报 `undefined` 的问题",
+      "mergedAt": "2026-01-06T14:45:11Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/774",
+      "issueTitle": "[bug] 切换模型时报错`TypeError: undefined is not an object (evaluating 'this.motionManager.destroy')`",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "50803eb2cea506a188b9273b8a333f98016faf4f",
+      "fixedRevision": "2fc6ec9d2f44dc0d8a12705dfbc04d83a609afee",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-764",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 764,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/764",
+      "title": "feat: 新增「猫咪设置 > 窗口设置 > 窗口位置」配置项",
+      "mergedAt": "2026-01-01T07:44:07Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/612",
+      "issueTitle": "[bug] 外接显示器切换后，每次开机位置都不对",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "b59ec0935425c57ac614b92137347250a0a9e211",
+      "fixedRevision": "57892f3ab3248de34efdd5ee521ea6b3be1e023f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-655",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 655,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/655",
+      "title": "feat: 补全遗漏的国际化内容",
+      "mergedAt": "2025-09-22T13:08:51Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/654",
+      "issueTitle": "[bug] 更改语言后窗口语言没变化",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5c0de3afb625cad672c846483a5dd5573ba3aefa",
+      "fixedRevision": "3aa24f5b754db874b2ce05ce470b4558c32270c6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-668",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 668,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/668",
+      "title": "feat: 将应用归类为「娱乐」类别",
+      "mergedAt": "2025-10-09T01:46:41Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/666",
+      "issueTitle": "[bug] 被macos26识别为游戏",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c486a323722be3be4c2b9ee6814b7f0807f02795",
+      "fixedRevision": "4b717363c1566ac854d3ddd1caba70ab4b0966c8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-624",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 624,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/624",
+      "title": "fix: fixed a typo",
+      "mergedAt": "2025-08-18T03:25:33Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/622",
+      "issueTitle": "[bug] 偏好设置有错别字",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9aeee8d1050b3b03dbc729c7933f132fc7431eb6",
+      "fixedRevision": "7a997a4bfdc8b21c84350715b102a68e3ed4e971",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-595",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 595,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/595",
+      "title": "fix: 修复版本号显示不正确的问题",
+      "mergedAt": "2025-07-28T08:55:10Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/594",
+      "issueTitle": "[bug] 版本号显示异常",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "36aaf1067eefbfa4af4e0aa36deaa031b053e7ce",
+      "fixedRevision": "c33703e368eaafaa6010c00b69a9c341b365e98d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-593",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 593,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/593",
+      "title": "fix: 修复了部分模型图片显示异常的问题",
+      "mergedAt": "2025-07-28T08:49:10Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/592",
+      "issueTitle": "[bug]  Windows上0.6.2升级0.7.0后，模型显示异常（图一是正常的，在选择模型页面捕获，图二是升级后，在桌面捕获）",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ce3b9bc54462caff847ceca6f0fbbcd92c349eeb",
+      "fixedRevision": "36aaf1067eefbfa4af4e0aa36deaa031b053e7ce",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-575",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 575,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/575",
+      "title": "fix: 修复 Windows 按键未正确记录的问题",
+      "mergedAt": "2025-07-22T07:19:36Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/419",
+      "issueTitle": "按住按键时会先断一下才按",
+      "issueLabels": [
+        "bug",
+        "windows"
+      ],
+      "affectedRevision": "61d0bd28adfad39e7145d6545b39d9c2494638f3",
+      "fixedRevision": "39e4052b1ba3a3e0df0f6fd24559696ad986d7bb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-551",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 551,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/551",
+      "title": "fix: 修复了部分场景下模型重叠的问题",
+      "mergedAt": "2025-07-11T09:19:57Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/540",
+      "issueTitle": "[bug]模型出现重叠的2个",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "e666ae539977d0d11e13f0ad46c581aa63db8746",
+      "fixedRevision": "54b9b9f34f00c932532af8ac306b5387fff323fe",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-548",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 548,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/548",
+      "title": "fix: 修复 macOS 26 上无法使用的问题",
+      "mergedAt": "2025-07-11T03:36:49Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/467",
+      "issueTitle": "[bug] macOS 26 bongo cat 进程卡死",
+      "issueLabels": [
+        "bug",
+        "macos"
+      ],
+      "affectedRevision": "b75562a6fc976cbccdc4b3417cdf887eca15bea5",
+      "fixedRevision": "d56f79676ea6345462477c90e1762a039c2b9ccf",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-511",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 511,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/511",
+      "title": "fix: 修复找不到内置模型路径的问题",
+      "mergedAt": "2025-06-17T11:35:54Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/431",
+      "issueTitle": "[bug] 0.5.0 linux 版出現 找不到 /tmp 資料夾下資源的錯誤",
+      "issueLabels": [
+        "bug",
+        "linux"
+      ],
+      "affectedRevision": "7df7aad81a2cd060955f9daba9c9c92f9d123f6f",
+      "fixedRevision": "beeecb617f4b2e3c12097744f1a9e4da1ea69e51",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-504",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 504,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/504",
+      "title": "fix: 修复模型删除按钮缺失的问题",
+      "mergedAt": "2025-06-17T02:13:31Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/503",
+      "issueTitle": "[bug] 更新后模型的删除按钮不见了",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1dda390450b84e8227d099153e3fba985fc0fe00",
+      "fixedRevision": "7f3c103ef65ec9196864760b64cc78a781d230b9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bongocat-502",
+      "repository": "https://github.com/ayangweb/BongoCat",
+      "license": "MIT",
+      "pullRequest": 502,
+      "pullRequestUrl": "https://github.com/ayangweb/BongoCat/pull/502",
+      "title": "feat: 使用瀑布流布局展示模型列表",
+      "mergedAt": "2025-06-16T12:37:28Z",
+      "issueUrl": "https://github.com/ayangweb/BongoCat/issues/499",
+      "issueTitle": "[bug] 模型列表布局错乱",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d15376e9cb6748a10401e6d29ed766c0769c9adc",
+      "fixedRevision": "0a412dc827d5024d3ddf973b68d23c117cca8a92",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-1280",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 1280,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/1280",
+      "title": "fix: remove cmd.exe wrapper in run_binary to fix paths with spaces",
+      "mergedAt": "2026-05-25T15:15:27Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/1279",
+      "issueTitle": "[BUG]: Windows 用户名含空格时，外部插件调用 run_binary 执行失败",
+      "issueLabels": [
+        "type: bug"
+      ],
+      "affectedRevision": "5b68d0f3b429e2a11b6368c075f9adeb1bd59620",
+      "fixedRevision": "afebdfe18526524618b327f01a43e2637773a988",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-531",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 531,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/531",
+      "title": "fix bug: when add object to anki, the back turns out to [Object Object]",
+      "mergedAt": "2023-10-08T14:53:16Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/530",
+      "issueTitle": "[BUG]: anki添加生词时，无法处理比较复杂的格式",
+      "issueLabels": [
+        "type: bug"
+      ],
+      "affectedRevision": "79a0a5a21508dc3c7efb6be78181ffd0263eaf84",
+      "fixedRevision": "54a3fde3f816a9f0c55796d96b956f9598f6f904",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-361",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 361,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/361",
+      "title": "fix: delete newline failed",
+      "mergedAt": "2023-08-11T01:36:40Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/360",
+      "issueTitle": "[BUG]: Windows系统翻译界面“删除换行”按钮无效",
+      "issueLabels": [
+        "type: bug",
+        "status: in progress",
+        "status: confirm existence"
+      ],
+      "affectedRevision": "e2ed97d24466f09d001c87eec93f1ef897b508dd",
+      "fixedRevision": "09d5783fafbda27612a776c8ea6034d8f1251ec8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-318",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 318,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/318",
+      "title": "fix: Hide language selector error",
+      "mergedAt": "2023-07-26T04:37:22Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/317",
+      "issueTitle": "[BUG]: 勾选隐藏输入栏，会把语言栏也隐藏",
+      "issueLabels": [
+        "type: bug",
+        "status: in progress",
+        "status: confirm existence"
+      ],
+      "affectedRevision": "e63086c9afbf275de0b1691c97201208b7eee305",
+      "fixedRevision": "0144ee76fa1044827b148a7d7ffbed2b7735da39",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-307",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 307,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/307",
+      "title": "fix: DeepL Error when translate to portuguese",
+      "mergedAt": "2023-07-18T07:59:37Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/306",
+      "issueTitle": "DEEPL error",
+      "issueLabels": [
+        "type: bug"
+      ],
+      "affectedRevision": "aca0c04e38527abeebd56778017b01e4f6712a53",
+      "fixedRevision": "4c2c2c50dfc4f1d8996be9eb62f63676fc072cf7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-271",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 271,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/271",
+      "title": "fix: mult-screen window position",
+      "mergedAt": "2023-06-22T16:55:04Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/262",
+      "issueTitle": "每次激活窗口 都不在主屏幕",
+      "issueLabels": [
+        "type: bug",
+        "status: completed",
+        "status: confirm existence"
+      ],
+      "affectedRevision": "e3f3ff19c391278b2865f9db1fe0c5abd690e3d6",
+      "fixedRevision": "c334022467a7c1eff335c368de3d6402321ab267",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-249",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 249,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/249",
+      "title": "fix: read clipboard",
+      "mergedAt": "2023-06-17T13:08:09Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/246",
+      "issueTitle": "[Feature]: 剪切板监听可以永久性开启或者建议直接加入一个新的热键功能“剪切板翻译”",
+      "issueLabels": [
+        "type: enhancement"
+      ],
+      "affectedRevision": "52a5b2984b5e272dd4857d064d61389d28ee86d0",
+      "fixedRevision": "ad199d86774554ff2d9edbe6702d28f80c581d63",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pot-desktop-202",
+      "repository": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "pullRequest": 202,
+      "pullRequestUrl": "https://github.com/pot-app/pot-desktop/pull/202",
+      "title": "fix: Format text when screenshot translate",
+      "mergedAt": "2023-06-09T14:38:09Z",
+      "issueUrl": "https://github.com/pot-app/pot-desktop/issues/201",
+      "issueTitle": "[Feature]: 截图翻译也需要text format",
+      "issueLabels": [
+        "type: enhancement"
+      ],
+      "affectedRevision": "24ed1802cdd271ad52310c0a6cc9ec4f51dffba9",
+      "fixedRevision": "9924a00490a38cca22c72b5c31e03594205eb693",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "arnis-1170",
+      "repository": "https://github.com/louis-e/arnis",
+      "license": "Apache-2.0",
+      "pullRequest": 1170,
+      "pullRequestUrl": "https://github.com/louis-e/arnis/pull/1170",
+      "title": "Fix S3DB relation multi part buildings",
+      "mergedAt": "2026-07-11T10:22:11Z",
+      "issueUrl": "https://github.com/louis-e/arnis/issues/1139",
+      "issueTitle": "[BUG] Buildings in cleveland hidden in other buildings",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d52229f7377c035f5ba705e21e55d4e6dc8a6cbf",
+      "fixedRevision": "3e28328fed5d09638166aa351954e8498c0972af",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "arnis-1113",
+      "repository": "https://github.com/louis-e/arnis",
+      "license": "Apache-2.0",
+      "pullRequest": 1113,
+      "pullRequestUrl": "https://github.com/louis-e/arnis/pull/1113",
+      "title": "fix(gui): stop false 'Not enough disk space' on a bogus 0-byte reading (#824)",
+      "mergedAt": "2026-06-16T15:20:53Z",
+      "issueUrl": "https://github.com/louis-e/arnis/issues/824",
+      "issueTitle": "[BUG] Error! Not enough disk space available.",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "27eb7b838c74407ed22df75e1c370aa0b1c4b235",
+      "fixedRevision": "f0a7b58f36b7b5458aa9dd4feef594aedfb021ba",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "arnis-1109",
+      "repository": "https://github.com/louis-e/arnis",
+      "license": "Apache-2.0",
+      "pullRequest": 1109,
+      "pullRequestUrl": "https://github.com/louis-e/arnis/pull/1109",
+      "title": "fix(datapack): support Minecraft 1.21.4 through 26.1.x",
+      "mergedAt": "2026-06-16T14:21:46Z",
+      "issueUrl": "https://github.com/louis-e/arnis/issues/1061",
+      "issueTitle": "[BUG] Datapack load fails",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "b5eb99ad6c8fd6817f43a2fd847892fc6d76e5a5",
+      "fixedRevision": "5efcc8aa20d9ed989f3c7318d60f5f6a4e847260",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "arnis-1045",
+      "repository": "https://github.com/louis-e/arnis",
+      "license": "Apache-2.0",
+      "pullRequest": 1045,
+      "pullRequestUrl": "https://github.com/louis-e/arnis/pull/1045",
+      "title": "Fetch type=building relations from Overpass (fixes #1011)",
+      "mergedAt": "2026-05-18T22:21:10Z",
+      "issueUrl": "https://github.com/louis-e/arnis/issues/1011",
+      "issueTitle": "[BUG] Generic building structure encasing entirety of landmark structures or existing structural design",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "28613b207bd8ac0661a507aa647fb1766647bdb1",
+      "fixedRevision": "e9b663c4aeb3286c0afeb09d57cee725dbbe7ee9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-nyanpasu-4954",
+      "repository": "https://github.com/libnyanpasu/clash-nyanpasu",
+      "license": "GPL-3.0",
+      "pullRequest": 4954,
+      "pullRequestUrl": "https://github.com/libnyanpasu/clash-nyanpasu/pull/4954",
+      "title": "fix(proxy): resolve provider-owned proxies and delay tests",
+      "mergedAt": "2026-07-15T08:53:27Z",
+      "issueUrl": "https://github.com/libnyanpasu/clash-nyanpasu/issues/4950",
+      "issueTitle": "配置文件中通过 proxy-provider/use 引入的节点显示 UNKNOWN 且无法测速",
+      "issueLabels": [
+        "T: Bug",
+        "S: Untriaged"
+      ],
+      "affectedRevision": "4f77081902c75c896091a783eb4d88c483579ea1",
+      "fixedRevision": "9886aacc750b691d6abc893808ddaaf9dfb6a538",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-nyanpasu-4943",
+      "repository": "https://github.com/libnyanpasu/clash-nyanpasu",
+      "license": "GPL-3.0",
+      "pullRequest": 4943,
+      "pullRequestUrl": "https://github.com/libnyanpasu/clash-nyanpasu/pull/4943",
+      "title": "fix(window): preserve state when exiting from tray while minimized",
+      "mergedAt": "2026-07-14T11:44:09Z",
+      "issueUrl": "https://github.com/libnyanpasu/clash-nyanpasu/issues/4336",
+      "issueTitle": "打开应用窗口位置及大小有误",
+      "issueLabels": [
+        "T: Bug",
+        "pr welcome"
+      ],
+      "affectedRevision": "eb2d10e7986167e587d3cffb422f864853ecf2e1",
+      "fixedRevision": "11e9769a9157ac76713b008c62b70f4d4b97f5b5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-nyanpasu-4920",
+      "repository": "https://github.com/libnyanpasu/clash-nyanpasu",
+      "license": "GPL-3.0",
+      "pullRequest": 4920,
+      "pullRequestUrl": "https://github.com/libnyanpasu/clash-nyanpasu/pull/4920",
+      "title": "fix(profile)!: align specta bindings with serde wire format and PR3 regressions (#4915, #4916, #4917)",
+      "mergedAt": "2026-07-11T11:37:10Z",
+      "issueUrl": "https://github.com/libnyanpasu/clash-nyanpasu/issues/4915",
+      "issueTitle": "2.0代理的一些显示问题",
+      "issueLabels": [
+        "T: Bug",
+        "C: UI"
+      ],
+      "affectedRevision": "d2039e55f475cba5e9e4e8c5abadd3ca406aff95",
+      "fixedRevision": "7232ef0e659b776c37903bb5a5290eff99822b92",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "note-gen-1086",
+      "repository": "https://github.com/codexu/note-gen",
+      "license": "GPL-3.0",
+      "pullRequest": 1086,
+      "pullRequestUrl": "https://github.com/codexu/note-gen/pull/1086",
+      "title": "fix(#1073): 修复GitHub文件夹同步会覆盖仓库其他目录的问题",
+      "mergedAt": "2026-05-11T04:59:29Z",
+      "issueUrl": "https://github.com/codexu/note-gen/issues/1073",
+      "issueTitle": "[bug] 在左侧边栏中右键点击同步文件夹时，在git仓库中删除了其他文件",
+      "issueLabels": [],
+      "affectedRevision": "363507c058bfc5b073f69116ad026084c047f4ae",
+      "fixedRevision": "861aeedab74a4ce7e5f43745556ec4cf21f2fa87",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "note-gen-1084",
+      "repository": "https://github.com/codexu/note-gen",
+      "license": "GPL-3.0",
+      "pullRequest": 1084,
+      "pullRequestUrl": "https://github.com/codexu/note-gen/pull/1084",
+      "title": "fix(#1072): 改进 skill 导入功能，支持嵌套目录结构",
+      "mergedAt": "2026-05-11T04:51:15Z",
+      "issueUrl": "https://github.com/codexu/note-gen/issues/1072",
+      "issueTitle": "[bug] skills导入失败",
+      "issueLabels": [],
+      "affectedRevision": "37a8122e1e81f9a8ae6b08e15c06fb4323cebc5f",
+      "fixedRevision": "363507c058bfc5b073f69116ad026084c047f4ae",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "note-gen-534",
+      "repository": "https://github.com/codexu/note-gen",
+      "license": "GPL-3.0",
+      "pullRequest": 534,
+      "pullRequestUrl": "https://github.com/codexu/note-gen/pull/534",
+      "title": "fix: track recorded state of chat marks dynamically",
+      "mergedAt": "2025-08-11T01:31:53Z",
+      "issueUrl": "https://github.com/codexu/note-gen/issues/533",
+      "issueTitle": "[bug] 记录按钮状态未正确更新",
+      "issueLabels": [],
+      "affectedRevision": "b90c4b80e90ce5e1034bd0e276787bda00eea394",
+      "fixedRevision": "c8643cc7216e44361c9b73e81bd85da475ee5450",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "note-gen-516",
+      "repository": "https://github.com/codexu/note-gen",
+      "license": "GPL-3.0",
+      "pullRequest": 516,
+      "pullRequestUrl": "https://github.com/codexu/note-gen/pull/516",
+      "title": "fix: generate export file name from content",
+      "mergedAt": "2025-08-04T02:29:51Z",
+      "issueUrl": "https://github.com/codexu/note-gen/issues/509",
+      "issueTitle": "[bug] 导出为html时命名为123",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "844b0195472c933de9dcedbf01633cbc250f5913",
+      "fixedRevision": "52b6e1b5a6a998e77025796fb14633d470ed36c7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "note-gen-500",
+      "repository": "https://github.com/codexu/note-gen",
+      "license": "GPL-3.0",
+      "pullRequest": 500,
+      "pullRequestUrl": "https://github.com/codexu/note-gen/pull/500",
+      "title": "fix(codexu#207, codexu#310): 修复 WebDAV 坚果云及自建 优化双栈ipv6加防抖深度自检",
+      "mergedAt": "2025-07-31T05:29:08Z",
+      "issueUrl": "https://github.com/codexu/note-gen/issues/207",
+      "issueTitle": "[bug] Webdav使用InfiniCLOUD存在的问题",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "36335af0660d120c66c5a4e0a5b7ae92482653d1",
+      "fixedRevision": "25306425c8b47ac44fec8e9ce01e67bf48d464ed",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-server-676",
+      "repository": "https://github.com/rustdesk/rustdesk-server",
+      "license": "AGPL-3.0",
+      "pullRequest": 676,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk-server/pull/676",
+      "title": "Fix i32 overflow: peers offline 24.9–49.7 days wrongly reported online",
+      "mergedAt": "2026-07-07T02:14:03Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk-server/issues/675",
+      "issueTitle": "Peers offline for ~24.9–49.7 days are incorrectly reported ONLINE (i32 overflow of `last_reg_time.elapsed().as_millis() as i32`)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "80d3a50566d19459e7af3a1ab09b0024c942715a",
+      "fixedRevision": "91fb928c6e9e7e61c9c8f569057e0a71b591c25b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-server-180",
+      "repository": "https://github.com/rustdesk/rustdesk-server",
+      "license": "AGPL-3.0",
+      "pullRequest": 180,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk-server/pull/180",
+      "title": "fix logdir creation",
+      "mergedAt": "2023-01-19T01:24:47Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk-server/issues/179",
+      "issueTitle": "Debian 11 packages not working",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f8936eff9377df95a7000142b1010fa8f63b301d",
+      "fixedRevision": "088a009078abf1cae873b600ac4a50a9a2bfbace",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-server-53",
+      "repository": "https://github.com/rustdesk/rustdesk-server",
+      "license": "AGPL-3.0",
+      "pullRequest": 53,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk-server/pull/53",
+      "title": "Fix service start",
+      "mergedAt": "2022-07-01T14:13:41Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk-server/issues/51",
+      "issueTitle": "service startup dependency",
+      "issueLabels": [],
+      "affectedRevision": "2d5429640c73e9c22164202600a2a3566e872fa3",
+      "fixedRevision": "57cbac7079a6132388d81d3d76a39e6cd700baab",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4585",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4585,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4585",
+      "title": "✨ feat(tdengine): 优化元数据查询，使用SHOW语句替代信息模式查询",
+      "mergedAt": "2026-07-28T17:44:28Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4338",
+      "issueTitle": "[Bug] TDengine打开数据库时Agent RPC调用超时60秒",
+      "issueLabels": [
+        "bug",
+        "qq-feedback",
+        "db/tdengine"
+      ],
+      "affectedRevision": "2cbbaaef4ca72558736f4402de98fdc018daee5d",
+      "fixedRevision": "4a5eb3f04a2cab259d50d6d1376737e0cc09aa86",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4717",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4717,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4717",
+      "title": "Fix：避免完整结果重复触发无限滚动分页",
+      "mergedAt": "2026-07-28T16:59:38Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4706",
+      "issueTitle": "[Bug] 在数据集最后一行继续往前或往后滚动鼠标还会一直加载数据 体验较差",
+      "issueLabels": [
+        "bug",
+        "db/sqlserver",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "a8592af97a64736655fbbf6a4fc8915bd3db0e48",
+      "fixedRevision": "234f26ada8d8dc6e789c7b74b6e6b6c27d333bf2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4715",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4715,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4715",
+      "title": "fix(editor): 优先展示 SQL 补全字段名",
+      "mergedAt": "2026-07-28T16:42:08Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4696",
+      "issueTitle": "[Feature] 表别名带出字段名时优先显示全字段名而非过长注释",
+      "issueLabels": [
+        "enhancement",
+        "qq-feedback"
+      ],
+      "affectedRevision": "cb72045c85bfed72fa46cf41136c713ab743a3a9",
+      "fixedRevision": "e381aa4ee1e41537e9b863654d12b7ffcc76b265",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4712",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4712,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4712",
+      "title": "✨feat(mysql): 添加对字符集和排序规则的支持",
+      "mergedAt": "2026-07-28T16:39:52Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4710",
+      "issueTitle": "[Bug] 新建表的时候没有设置表CHARSET和COLLATE的地方，希望支持",
+      "issueLabels": [
+        "bug",
+        "db/mysql",
+        "user-priority/P1"
+      ],
+      "affectedRevision": "ed9dd1072e44c77bbbcbcf583bce0a81204367d5",
+      "fixedRevision": "cb72045c85bfed72fa46cf41136c713ab743a3a9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4657",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4657,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4657",
+      "title": "fix(ssh): verify forwarded hosts by logical identity",
+      "mergedAt": "2026-07-28T15:27:43Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4640",
+      "issueTitle": "[Bug] 多级 SSH 隧道使用随机本地端口校验主机密钥，导致重复确认弹窗",
+      "issueLabels": [],
+      "affectedRevision": "3e26b7769b7bae98ebfb13c40b38bfb2407aee0e",
+      "fixedRevision": "473862ee83929fb886eeec0191a524978e4e5c40",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4575",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4575,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4575",
+      "title": "Feature：后台任务支持查看数据传输逐表失败详情",
+      "mergedAt": "2026-07-28T03:47:58Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4568",
+      "issueTitle": "[Bug] 数据传输失败",
+      "issueLabels": [
+        "bug",
+        "db/mysql",
+        "user-priority/P1"
+      ],
+      "affectedRevision": "44cb4acbb75cd3f7d3c240a213f74398c2916f8c",
+      "fixedRevision": "1e72d28ed378b9422c0e67cd2432dea243748fa7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4598",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4598,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4598",
+      "title": "fix(mq): preserve message browsing state",
+      "mergedAt": "2026-07-28T03:22:44Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4565",
+      "issueTitle": "[Bug] kafka 添加消息之后查询出错",
+      "issueLabels": [
+        "bug",
+        "db/mq",
+        "user-priority/P2"
+      ],
+      "affectedRevision": "04b32624741a521114b208de3bb9c30c21d5bef5",
+      "fixedRevision": "af479c777012f81f7b73323cb3b0cc090b4ef284",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4380",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4380,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4380",
+      "title": "fix(redis): show confirm dialog for dangerous Redis commands in SQL editor",
+      "mergedAt": "2026-07-24T15:51:21Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4296",
+      "issueTitle": "[Bug] Redis SQL编辑器拦截危险命令未拦截DEL",
+      "issueLabels": [
+        "bug",
+        "qq-feedback",
+        "db/redis"
+      ],
+      "affectedRevision": "bf2443c0b3346469fb6cd0879cd5119b04382483",
+      "fixedRevision": "355ca7d3ad2022ae81318c7b180e3ad0a535ad5c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4587",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4587,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4587",
+      "title": "Fix：修复 GaussDB 存储过程吞并后续 SQL",
+      "mergedAt": "2026-07-27T17:17:38Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4573",
+      "issueTitle": "[Bug] GaussDB创建存储过程，会将后续所有的sql读取为一条sql去运行",
+      "issueLabels": [
+        "bug",
+        "db/gaussdb",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "1672d646193c2e783cade35e29657eaa54ada121",
+      "fixedRevision": "d163136b6f3c9a99ffe992c511fd9187a93faa10",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4583",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4583,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4583",
+      "title": "Fix：修复 MongoDB 查询结果无法翻页",
+      "mergedAt": "2026-07-27T17:02:25Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4566",
+      "issueTitle": "[Bug] mongo 8.2.3 查询数据，提示《结果已截断，已加载前100行",
+      "issueLabels": [
+        "bug",
+        "db/mongodb",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "09f794fd97ee03ed1205db80849109f0d5044789",
+      "fixedRevision": "1672d646193c2e783cade35e29657eaa54ada121",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4586",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4586,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4586",
+      "title": "Fix：修复 GaussDB 多条函数语句执行报错",
+      "mergedAt": "2026-07-27T16:51:35Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4572",
+      "issueTitle": "[Bug] GaussDB运行多个创建删除函数语句报错",
+      "issueLabels": [
+        "bug",
+        "db/gaussdb",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "59f9d5b2a1ffd09d4afde07c6557b83c75a4d81f",
+      "fixedRevision": "09f794fd97ee03ed1205db80849109f0d5044789",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4577",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4577,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4577",
+      "title": "fix(dameng): 修复库内表搜索转义错误",
+      "mergedAt": "2026-07-27T14:46:17Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/3971",
+      "issueTitle": "[Bug] 库内表搜索，输入表名后搜索报错",
+      "issueLabels": [
+        "bug",
+        "db/dameng",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "a96cf11942bca1e8b8239b2eba059f446186bc41",
+      "fixedRevision": "a77e089848d312b063294a28203a4a7024960df1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4403",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4403,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4403",
+      "title": "fix(starrocks): expose materialized views in sidebar #1775",
+      "mergedAt": "2026-07-27T08:57:25Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/1775",
+      "issueTitle": "[🐞 Bug] starrocks 物化视图展示到了视图里，删除时生成的是普通视图的删除语句会报错",
+      "issueLabels": [
+        "bug",
+        "db/starrocks",
+        "user-priority/P1"
+      ],
+      "affectedRevision": "bd693d7b98e1eb2b20932e5ed01998bfb1a1ef9a",
+      "fixedRevision": "38c2bced9254659c3825bac2a1e7d3246147c970",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4549",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4549,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4549",
+      "title": "Fix: 修复大小写不同的数据库对象被合并",
+      "mergedAt": "2026-07-27T08:52:35Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4529",
+      "issueTitle": "[Bug] StarRocks严重bug 视图不区分大小写",
+      "issueLabels": [
+        "bug",
+        "db/starrocks",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "0aced0012c50b1ec596d9896f7c7dada80fe845b",
+      "fixedRevision": "bd693d7b98e1eb2b20932e5ed01998bfb1a1ef9a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4533",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4533,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4533",
+      "title": "fix(opengauss): 修复序列查询兼容性",
+      "mergedAt": "2026-07-27T07:19:43Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4526",
+      "issueTitle": "[Compatibility] openGauss 展开序列时报 pg_catalog.pg_sequence 不存在",
+      "issueLabels": [
+        "bug",
+        "db/opengauss"
+      ],
+      "affectedRevision": "7f20b031778dba5b05ebea77949b7b7e1cecaacc",
+      "fixedRevision": "ed47877723f21882bf674436eb48b3091b65234d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4438",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4438,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4438",
+      "title": "fix(mongodb): avoid exact count for unfiltered legacy queries",
+      "mergedAt": "2026-07-25T11:40:10Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4361",
+      "issueTitle": "[Bug] 低版本MongoDB打开千万数据量级集合时超时",
+      "issueLabels": [
+        "bug",
+        "db/mongodb",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "7e0f77eded7fbded1cbc63650132c2c5af92caaa",
+      "fixedRevision": "3da4dd5ff960a84dc2bc4119950c165aac7336f2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4420",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4420,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4420",
+      "title": "fix(jdbc): use query cursors for table exports",
+      "mergedAt": "2026-07-25T01:24:09Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4379",
+      "issueTitle": "[Bug] 自定义jdbc数据导出报错",
+      "issueLabels": [
+        "bug",
+        "db/hive",
+        "user-priority/P0"
+      ],
+      "affectedRevision": "7eda73fbd82de5e4b64aaa86eefc1284f1cd011e",
+      "fixedRevision": "e2ecb0ccff4a1f3fb0590300fe1a248b2b74b864",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4399",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4399,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4399",
+      "title": "fix(mongodb): accept trailing commas in shell arguments",
+      "mergedAt": "2026-07-25T00:47:06Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4354",
+      "issueTitle": "[Bug] MongoDB aggregate pipeline 报错，MongoDB aggregate pipeline must be a JSON array (f",
+      "issueLabels": [
+        "bug",
+        "qq-feedback",
+        "db/mongodb"
+      ],
+      "affectedRevision": "98d1ab3ab3aa15aa6a3b45c54b49869b6882049f",
+      "fixedRevision": "d341581ff01b6eb41ab20d4ea6cac907cb1f3e07",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dbx-4471",
+      "repository": "https://github.com/t8y2/dbx",
+      "license": "Apache-2.0",
+      "pullRequest": 4471,
+      "pullRequestUrl": "https://github.com/t8y2/dbx/pull/4471",
+      "title": "fix(desktop): preserve Linux system theme",
+      "mergedAt": "2026-07-25T10:40:44Z",
+      "issueUrl": "https://github.com/t8y2/dbx/issues/4094",
+      "issueTitle": "[Bug] Linux下无法识别深色模式",
+      "issueLabels": [
+        "bug",
+        "qq-feedback"
+      ],
+      "affectedRevision": "9889ce5a44f6404496c4c0b2a45086b40857fe85",
+      "fixedRevision": "96c56d9e4d0f0b00aecf2cf845c237d36dfdd129",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-788",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 788,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/788",
+      "title": "Improve Spanish localization strings and fix an error: use empty string as placeholder for missing metadata in filenames",
+      "mergedAt": "2026-06-20T19:44:23Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/780",
+      "issueTitle": "Filename template inserts \"None\" when metadata is missing",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c440aa553b1e045c482ecb6406ae2a1636fc27f7",
+      "fixedRevision": "73417530052950f94657fa7eb9d0889769a5082d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-766",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 766,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/766",
+      "title": "feat: rework subtitle selection",
+      "mergedAt": "2026-05-24T14:54:17Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/754",
+      "issueTitle": "Download fails when \"Download All Available Subtitles\" is enabled",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "342c9331423e4237a139cf7cec905d8bea96b332",
+      "fixedRevision": "b065309a72c66729fb0cc3ad4d019c68cbaf8cc6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-763",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 763,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/763",
+      "title": "feat: add --force-keyframe-at-cuts when removing sponsorblock sections",
+      "mergedAt": "2026-05-23T15:15:58Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/743",
+      "issueTitle": "Bug when partially downloading to YouTube with SponsorBlock option",
+      "issueLabels": [
+        "bug",
+        "awaiting upstream"
+      ],
+      "affectedRevision": "64125b07524ef8345aa4b18295c7e019946788f8",
+      "fixedRevision": "191dd21965604a77ebd53f74e05e0d976af296ce",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-673",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 673,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/673",
+      "title": "fix: decrement counters properly when a livestream is handled",
+      "mergedAt": "2026-02-08T11:10:45Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/670",
+      "issueTitle": "Unable to download YouTube playlists containing an active live stream Description",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1993547497da7168aa6d6da8f94f24899a96d0d8",
+      "fixedRevision": "0b48a03cac95624a712eb6e5f5b884341c7a2ec2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-664",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 664,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/664",
+      "title": "Bugfix/658 dispatcher deadlock",
+      "mergedAt": "2026-02-03T20:10:15Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/658",
+      "issueTitle": "Bug: v3.1.1 silently hangs on “Fetching metadata” for new URLs until reinstall",
+      "issueLabels": [
+        "bug",
+        "priority"
+      ],
+      "affectedRevision": "eca52ef5f04f107cdf01f135ca13f5262de2bc46",
+      "fixedRevision": "735b588765711734765267962a724f25dd9f4c11",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-632",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 632,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/632",
+      "title": "fix: add missing documentation links in CookiesConfig",
+      "mergedAt": "2026-01-02T19:24:19Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/627",
+      "issueTitle": "'see the guide' button not working at all.",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9903a49712b71f906db9f54705e8cce30c3a8399",
+      "fixedRevision": "e1e19437819908a29a7f38c76ac3ca7f0d1ef756",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-631",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 631,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/631",
+      "title": "feat: add best audio option that produces v0 output",
+      "mergedAt": "2026-01-02T18:58:26Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/623",
+      "issueTitle": "Audio quality limited, no MP3 V0 possible",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "aa7a7d3aa2183346a3dc1a77e233164c907f6c77",
+      "fixedRevision": "9903a49712b71f906db9f54705e8cce30c3a8399",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-625",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 625,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/625",
+      "title": "fix: detect VideoRemux and VideoConverter destination paths",
+      "mergedAt": "2025-12-28T22:21:17Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/624",
+      "issueTitle": "\"Show in folder\" and  \"Open file\"  buttons are unavailable in version 3.1.0",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6f93df0610300c293085b7d270c4a7d086fd6853",
+      "fixedRevision": "09d8f75d864f1fb492cff516b01036ff90c00b17",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-597",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 597,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/597",
+      "title": "Bugfix/preserve playlist order",
+      "mergedAt": "2025-12-08T22:43:18Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/285",
+      "issueTitle": "unordered video playlist when downloading",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "21656df58feb64489295980e108a6b328e07e526",
+      "fixedRevision": "33206647c14d7d16e225cdaa91f90ece1c7124ca",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "youtube-dl-gui-593",
+      "repository": "https://github.com/jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "pullRequest": 593,
+      "pullRequestUrl": "https://github.com/jely2002/youtube-dl-gui/pull/593",
+      "title": "Resolve binary path when binaries are included",
+      "mergedAt": "2025-12-07T15:36:57Z",
+      "issueUrl": "https://github.com/jely2002/youtube-dl-gui/issues/585",
+      "issueTitle": "I get an Error trying to add links",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "4e54ef9e75fe8b8f3a6e00d9f5cd6707f1531e07",
+      "fixedRevision": "474a5d566db063425d3a627ab4a85dda995f0080",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1420",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1420,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1420",
+      "title": "Unload Spinner When Loading Is Done",
+      "mergedAt": "2026-07-25T09:12:21Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/1301",
+      "issueTitle": "BUG: Constant high GPU usage on Fedora 44",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "4ebfc459213924f6c61f5ab04ac1acb3bb2c91a3",
+      "fixedRevision": "1bb2cb347037ba14ac8571a98f95c40bf5c26be0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1411",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1411,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1411",
+      "title": "Improve Library Browsing Performance",
+      "mergedAt": "2026-07-24T16:16:23Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/1391",
+      "issueTitle": "BUG: abysmal startup performance on \"spinning rust\" HDD storage",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "8354d46a4cf4344115982c07aab455b2250efa5f",
+      "fixedRevision": "294fd6a85ec9ece09a364519cc9cc37fe3a64c47",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1410",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1410,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1410",
+      "title": "Fix Thumbnails on Windows",
+      "mergedAt": "2026-07-23T16:45:31Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/1403",
+      "issueTitle": "BUG: Thumbnails don't load - 1.5.9",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c5b3dca5da8df3455ad68200c38a026fcfdb1a6d",
+      "fixedRevision": "a44dba9ee3979750f2021050010cff87563da59e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1408",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1408,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1408",
+      "title": "Jxl fix",
+      "mergedAt": "2026-07-22T20:15:55Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/947",
+      "issueTitle": "BUG: JXL exports files much larger than JPG",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "2063a6adc4d39fa5d6af0beaee797f1a53bf0b06",
+      "fixedRevision": "c5b3dca5da8df3455ad68200c38a026fcfdb1a6d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1341",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1341,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1341",
+      "title": "Fix Windows model download, folder-structure export, and window-position bugs (#1223, #1314, #1283)",
+      "mergedAt": "2026-07-09T16:36:49Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/1223",
+      "issueTitle": "BUG: AI model downloads silently fail: infinite spinner, 0-byte files, no error message",
+      "issueLabels": [],
+      "affectedRevision": "99bfbdecd61f5c802889510e579aeba05d9f7b34",
+      "fixedRevision": "f8d94edfc5ac0ae7487f6ad52a961a5d767cfa31",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1262",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1262,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1262",
+      "title": "Fix infinite indexing loop",
+      "mergedAt": "2026-06-08T18:47:51Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/1230",
+      "issueTitle": "BUG: v1.5.7 performance regression",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f34c52dbc264ed4a6ed3acd8386222ab6fb73fd1",
+      "fixedRevision": "66c8dcd2309c63d9e16c20abefb329c51991636b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1247",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1247,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1247",
+      "title": "fix: empty lens select",
+      "mergedAt": "2026-06-06T20:03:38Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/1245",
+      "issueTitle": "BUG: Lens database is empty",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "dad8d50bb47eea516bfb0eb45ef378c49d2401d2",
+      "fixedRevision": "51081b46ba3d6f7ce9fa6ab3e3174c3f8bfbe55b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-1048",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 1048,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/1048",
+      "title": "fix(macos): init GPU context on main thread (#1047)",
+      "mergedAt": "2026-04-18T19:27:44Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/1047",
+      "issueTitle": "BUG: macOS panic when GPU initializes off main thread (get_metal_layer); crash recovery forces OpenGL",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "766aa2aafb915f8cda4e8414d8c39b7802e45242",
+      "fixedRevision": "583954ff1157f18823b25f9ce46a6b38bd9da4db",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-919",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 919,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/919",
+      "title": "Broken Sliders in Transform And Lens Correction",
+      "mergedAt": "2026-03-22T16:12:43Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/916",
+      "issueTitle": "BUG: Transform Modal is completely broken in v1.5.2",
+      "issueLabels": [
+        "bug",
+        "high priority"
+      ],
+      "affectedRevision": "741481f5544df696b770bef3572a7e20fccc3d12",
+      "fixedRevision": "8c68d58601098d96544812fd7d39b0670b94fe54",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rapidraw-856",
+      "repository": "https://github.com/CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "pullRequest": 856,
+      "pullRequestUrl": "https://github.com/CyberTimon/RapidRAW/pull/856",
+      "title": "Fix: await settings save before relaunch on macOS (#835)",
+      "mergedAt": "2026-03-13T16:25:23Z",
+      "issueUrl": "https://github.com/CyberTimon/RapidRAW/issues/835",
+      "issueTitle": "BUG: Relaunch on MACOS not working",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "741e9a62564983148b0ab9282e615923a2ca6462",
+      "fixedRevision": "ac400316803a07603de4287485bd98f0f4c7d493",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "alt-sendme-193",
+      "repository": "https://github.com/tonyantony300/alt-sendme",
+      "license": "AGPL-3.0",
+      "pullRequest": 193,
+      "pullRequestUrl": "https://github.com/tonyantony300/dashbeam/pull/193",
+      "title": "fix: use larger 128x128 icon for system tray instead of default small…",
+      "mergedAt": "2026-06-19T05:44:09Z",
+      "issueUrl": "https://github.com/tonyantony300/dashbeam/issues/136",
+      "issueTitle": "Make system tray icon larger",
+      "issueLabels": [],
+      "affectedRevision": "46921c5c81b29fe48a4e38dce6b572d995294703",
+      "fixedRevision": "b519afaf9f3073862e8c6eaf4efa4ce77a2a1a00",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "alt-sendme-127",
+      "repository": "https://github.com/tonyantony300/alt-sendme",
+      "license": "AGPL-3.0",
+      "pullRequest": 127,
+      "pullRequestUrl": "https://github.com/tonyantony300/dashbeam/pull/127",
+      "title": "Fix external links/buttons by using opener plugin",
+      "mergedAt": "2026-02-24T18:12:31Z",
+      "issueUrl": "https://github.com/tonyantony300/dashbeam/issues/125",
+      "issueTitle": "Bug: External links/buttons are not working",
+      "issueLabels": [],
+      "affectedRevision": "9e17d451625dc1c94f77c5041acb2ad8ee3e3fd8",
+      "fixedRevision": "33c8970a5a60cfd7d3abf9cddb0540205d94e6e8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "alt-sendme-117",
+      "repository": "https://github.com/tonyantony300/alt-sendme",
+      "license": "AGPL-3.0",
+      "pullRequest": 117,
+      "pullRequestUrl": "https://github.com/tonyantony300/dashbeam/pull/117",
+      "title": "fix(theme): resolve light mode color inconsistencies",
+      "mergedAt": "2026-02-10T15:29:42Z",
+      "issueUrl": "https://github.com/tonyantony300/dashbeam/issues/107",
+      "issueTitle": "Theme fixes",
+      "issueLabels": [
+        "good first issue"
+      ],
+      "affectedRevision": "8d61afc314559bd5b1fdf1d833c33c876df78714",
+      "fixedRevision": "ec50c7cd1b443dbf7a694db4aa447ed17124308d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "alt-sendme-116",
+      "repository": "https://github.com/tonyantony300/alt-sendme",
+      "license": "AGPL-3.0",
+      "pullRequest": 116,
+      "pullRequestUrl": "https://github.com/tonyantony300/dashbeam/pull/116",
+      "title": "fix(progress): clamp transferred bytes to prevent >100% display",
+      "mergedAt": "2026-02-10T14:38:21Z",
+      "issueUrl": "https://github.com/tonyantony300/dashbeam/issues/103",
+      "issueTitle": "Bug: percentage too high",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "61ea4497fd0ba4e99ea06174300d3f5de672c820",
+      "fixedRevision": "8d61afc314559bd5b1fdf1d833c33c876df78714",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-1025",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 1025,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/1025",
+      "title": "fix(terminal): preserve native keys in alternate screen",
+      "mergedAt": "2026-07-21T22:49:15Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/517",
+      "issueTitle": "Terminal: gate readline key remaps on alternate screen",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "fd99bf6e70e30a43b720d6e2e5f1fbb154208719",
+      "fixedRevision": "4634739554f77d912d733efa137d5d29060b7ded",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-1004",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 1004,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/1004",
+      "title": "fix(pty): preserve terminal response order",
+      "mergedAt": "2026-07-15T17:04:19Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/485",
+      "issueTitle": "Terminal OSC color response leaks into command output",
+      "issueLabels": [],
+      "affectedRevision": "0dc259d846923c22a56e7915cdbf5f218c8f3d75",
+      "fixedRevision": "ac88362fd87f779f5a1fc6e49ff813dba4c80fc0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-888",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 888,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/888",
+      "title": "fix(pty): rewrap fish prompt after config",
+      "mergedAt": "2026-06-29T23:27:45Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/819",
+      "issueTitle": "fish: file explorer stops following terminal cwd when starship (or any prompt framework) is active",
+      "issueLabels": [],
+      "affectedRevision": "2930d8e0cbb6fcc079a062d446f00b5b5a3d46d2",
+      "fixedRevision": "52b90c1423224eedcee1161c2cf461f41bf3dc63",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-887",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 887,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/887",
+      "title": "fix(markdown): preserve HTML-wrapped code block text",
+      "mergedAt": "2026-06-29T23:27:00Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/862",
+      "issueTitle": "Flavored Markdown preview renders React children as ,[object Object], in HTML-wrapped code blocks",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3d1ba192c06bafcfff5a285e3896c9101bd3185f",
+      "fixedRevision": "c0a51d54ce2924fe6e51a3b44c396f413d75964f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-895",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 895,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/895",
+      "title": "fix(terminal): use native clipboard for copy/paste on Linux (#713)",
+      "mergedAt": "2026-06-27T23:54:57Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/713",
+      "issueTitle": "Ctrl+Shift+V fails for text copied outside Terax on Linux",
+      "issueLabels": [],
+      "affectedRevision": "ef55e36a38aec2f7ba3c791c8e5ed2b5d06927a2",
+      "fixedRevision": "a3ebccd2ca6e405b41cb864569e37920380e92a3",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-799",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 799,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/799",
+      "title": "fix(wsl): restore per-space workspace env on reopen",
+      "mergedAt": "2026-06-16T23:50:17Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/795",
+      "issueTitle": "WSL2 space does not open",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6019e04daacf0ebf4bcf244c3aeea7894270badc",
+      "fixedRevision": "4a6d803f4d901c3f03e33f57a744b0d3c638ee7e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-414",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 414,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/414",
+      "title": "fix(ci): strip bundled wayland libs from appimage to fix egl crash on newer mesa",
+      "mergedAt": "2026-06-12T17:44:35Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/295",
+      "issueTitle": "AppImage doesn't works correctly on Bazzite (KDE Plasma)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "82f66972845d0bc62fec436e2c43f2a0035c0f1b",
+      "fixedRevision": "ca9f08eb76a83ad3f1da610680827dad9d7fb633",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-764",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 764,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/764",
+      "title": "fix(editor): correct cursor positioning on macOS when zoom is not 100%",
+      "mergedAt": "2026-06-10T00:32:35Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/763",
+      "issueTitle": "Editor cursor offset on macOS when clicking when zoom is not 100%",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "21e5ab732ace2624285bc2300cbd456dfdce0267",
+      "fixedRevision": "7b82ffda46d34f8b768081016aeaaff9e1ac7288",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-753",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 753,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/753",
+      "title": "fix(editor): reconfigure language compartment when document becomes ready",
+      "mergedAt": "2026-06-08T01:16:46Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/752",
+      "issueTitle": "fix(editor): syntax highlighting lost when switching between preview tabs",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "8afeaf99d8d25946c7ce4d221476c8fd57ae8f1a",
+      "fixedRevision": "7aa26fb4a7c75845fa6588aff5708af5118f9c30",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "terax-ai-622",
+      "repository": "https://github.com/crynta/terax-ai",
+      "license": "Apache-2.0",
+      "pullRequest": 622,
+      "pullRequestUrl": "https://github.com/crynta/terax-ai/pull/622",
+      "title": "fix(explorer): highlight active file",
+      "mergedAt": "2026-06-01T18:22:47Z",
+      "issueUrl": "https://github.com/crynta/terax-ai/issues/562",
+      "issueTitle": "When editing file in editor highlight the file in file tree",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "e694580235b8730a4faa5a3f9bc7455236559304",
+      "fixedRevision": "aa5e0e439edd2eab314713a44cafa357dccab999",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "hula-526",
+      "repository": "https://github.com/HuLaSpark/HuLa",
+      "license": "Apache-2.0",
+      "pullRequest": 526,
+      "pullRequestUrl": "https://github.com/HuLaSpark/HuLa/pull/526",
+      "title": "fix: improve rtc permission prompt flow",
+      "mergedAt": "2026-06-29T00:19:39Z",
+      "issueUrl": "https://github.com/HuLaSpark/HuLa/issues/398",
+      "issueTitle": "[feat] 语音功能，权限友好提示",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "f746d225df420e2071edb117f9aeb075fe014b2c",
+      "fixedRevision": "b28773ef32e57bc2103578812efcc10b3a77b566",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "hula-504",
+      "repository": "https://github.com/HuLaSpark/HuLa",
+      "license": "Apache-2.0",
+      "pullRequest": 504,
+      "pullRequestUrl": "https://github.com/HuLaSpark/HuLa/pull/504",
+      "title": "fix(chat): prevent group settings form from appearing in private chat",
+      "mergedAt": "2026-03-11T16:46:09Z",
+      "issueUrl": "https://github.com/HuLaSpark/HuLa/issues/483",
+      "issueTitle": "[bug] 两个用户私聊，点击对方的聊天设置，需要填写群组信息",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "e43750dbd1489a9216aa6ca7a52fadb737502044",
+      "fixedRevision": "7103712c40cf1ea658e995bc35a901adf9017f7d",
+      "qualification": "unqualified"
+    }
+  ],
+  "perRepository": [
+    {
+      "repository": "farion1231/cc-switch",
+      "license": "MIT",
+      "error": null,
+      "candidates": 32,
+      "rejected": 68
+    },
+    {
+      "repository": "tw93/Pake",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 15,
+      "rejected": 85
+    },
+    {
+      "repository": "readest/readest",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 30,
+      "rejected": 70
+    },
+    {
+      "repository": "winfunc/opcode",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 19
+    },
+    {
+      "repository": "ayangweb/BongoCat",
+      "license": "MIT",
+      "error": null,
+      "candidates": 19,
+      "rejected": 81
+    },
+    {
+      "repository": "pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 8,
+      "rejected": 92
+    },
+    {
+      "repository": "mountain-loop/yaak",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "nukeop/nuclear",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "eythaann/Seelen-UI",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "louis-e/arnis",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 4,
+      "rejected": 96
+    },
+    {
+      "repository": "Sjj1024/PakePlus",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 9
+    },
+    {
+      "repository": "libnyanpasu/clash-nyanpasu",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 3,
+      "rejected": 97
+    },
+    {
+      "repository": "codexu/note-gen",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 5,
+      "rejected": 95
+    },
+    {
+      "repository": "rustdesk/rustdesk-server",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 3,
+      "rejected": 86
+    },
+    {
+      "repository": "t8y2/dbx",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 19,
+      "rejected": 81
+    },
+    {
+      "repository": "Sjj1024/PakePlus-Android",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 2
+    },
+    {
+      "repository": "jely2002/youtube-dl-gui",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 10,
+      "rejected": 90
+    },
+    {
+      "repository": "fastrepl/anarlog",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "CyberTimon/RapidRAW",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 10,
+      "rejected": 90
+    },
+    {
+      "repository": "tonyantony300/alt-sendme",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 4,
+      "rejected": 96
+    },
+    {
+      "repository": "crynta/terax-ai",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 10,
+      "rejected": 90
+    },
+    {
+      "repository": "Sjj1024/PakePlus-iOS",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 0
+    },
+    {
+      "repository": "tauri-apps/awesome-tauri",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "HuLaSpark/HuLa",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 2,
+      "rejected": 98
+    }
+  ],
+  "digest": "sha256:e58e35080dce3ca4ea1d3c700579cca05b0a71193d5bbb873fbf48123b10ef70"
+}

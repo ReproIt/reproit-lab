@@ -1,0 +1,3895 @@
+{
+  "schemaVersion": 1,
+  "platform": "electron",
+  "repositoriesScanned": 22,
+  "candidateCount": 208,
+  "candidates": [
+    {
+      "id": "vscode-327841",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327841,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327841",
+      "title": "Trim custom endpoint API keys before storage",
+      "mergedAt": "2026-07-28T18:06:33Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/327212",
+      "issueTitle": "Chat custom endpoint: API key stored with trailing newline, causing 403 on all requests",
+      "issueLabels": [
+        "bug",
+        "unreleased",
+        "model-byok"
+      ],
+      "affectedRevision": "f3104ae5b1f0350d3ce302574f944413ac1966a5",
+      "fixedRevision": "32bd3a609d850da4c52413842fd7574b8ab7caf0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-327749",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327749,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327749",
+      "title": "Fix inconsistent skill paths in customizations view",
+      "mergedAt": "2026-07-28T18:05:49Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/327709",
+      "issueTitle": "\"No skill source folders found\"",
+      "issueLabels": [
+        "unreleased"
+      ],
+      "affectedRevision": "08c240a55d25a9916e33fc857010c804decabb9e",
+      "fixedRevision": "f3104ae5b1f0350d3ce302574f944413ac1966a5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-327851",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327851,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327851",
+      "title": "fix: guard agentHost pending-message subscription on resolved chat URI (fixes #327849)",
+      "mergedAt": "2026-07-28T18:02:51Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/327849",
+      "issueTitle": "[Error] unhandlederror-No AHP chat URI mapped for agent-host-copilotcli:/4f4fd0aa-f740-4c05-bb5e-3de99fa472b...",
+      "issueLabels": [
+        "bug",
+        "error-telemetry",
+        "unreleased",
+        "recent-regression",
+        "stable-anomaly",
+        "ai-generated",
+        "ai-analyzed"
+      ],
+      "affectedRevision": "4d5f056132743038252f4fee182a147d08fe624a",
+      "fixedRevision": "08c240a55d25a9916e33fc857010c804decabb9e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-325365",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 325365,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/325365",
+      "title": "Fix modern UI Windows caption button colors",
+      "mergedAt": "2026-07-15T13:12:45Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/325162",
+      "issueTitle": "Windows title bar buttons wrong style in Modern UI",
+      "issueLabels": [
+        "insiders-released",
+        "modernization"
+      ],
+      "affectedRevision": "9ae6f342714bd1e79aaa03380cc31c47e71318be",
+      "fixedRevision": "383b4c80069ea61cb83761da4d414681312a5ebb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-213686",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 213686,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/213686",
+      "title": "fix wrong colors when editor findMatchForeground is not defined",
+      "mergedAt": "2024-05-30T12:53:31Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/29091",
+      "issueTitle": "[themes] Add `editor.findMatchForeground`",
+      "issueLabels": [
+        "feature-request",
+        "verified",
+        "verification-found",
+        "themes",
+        "verification-needed",
+        "editor-core",
+        "insiders-released"
+      ],
+      "affectedRevision": "826a005eae376cd475cc0d7c8a167f9855a525d9",
+      "fixedRevision": "7ea8fbbc2858456163f1b590bf242126b31285bf",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-179553",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 179553,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/179553",
+      "title": "fix: printing of extension id in mainThreadExtensionService",
+      "mergedAt": "2023-04-10T18:03:48Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/179550",
+      "issueTitle": " improving typescript error message formatting: message contains [object Object]",
+      "issueLabels": [
+        "bug",
+        "verified",
+        "author-verification-requested",
+        "insiders-released"
+      ],
+      "affectedRevision": "58d75951548f5ad1628024e3ad62c892ca044ccf",
+      "fixedRevision": "05b1ae4886c3d4c51f871690715b964efe6ea749",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-186717",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 186717,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/186717",
+      "title": "fix: gracefully handle process stdout/stderr EPIPE error",
+      "mergedAt": "2023-06-30T18:15:19Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/186714",
+      "issueTitle": "Error: write EPIPE endless loop",
+      "issueLabels": [
+        "insiders-released"
+      ],
+      "affectedRevision": "00bfb8704f92be25ef1b36b74ef8db0657dee680",
+      "fixedRevision": "13c86674425232969f6da42aa7fa1d748968e044",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-327583",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327583,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327583",
+      "title": "fix: drop pending webview view revival on cancellation (fixes #320623)",
+      "mergedAt": "2026-07-28T16:45:48Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/320623",
+      "issueTitle": "[Error] unhandlederror-View already awaiting revival",
+      "issueLabels": [
+        "bug",
+        "error-telemetry",
+        "unreleased",
+        "recent-regression",
+        "stable-anomaly",
+        "ai-generated",
+        "ai-analyzed"
+      ],
+      "affectedRevision": "c1bc28bdaf5b0f515639a2ff9bfd65227fbf35ca",
+      "fixedRevision": "9b51cf9b8ca8c8ae09c409d9a9f3adf91019fb34",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-327381",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327381,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327381",
+      "title": "Restore hydrated image attachment previews in the Agents window",
+      "mergedAt": "2026-07-28T10:40:04Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/327057",
+      "issueTitle": "Inline image attachments don't survive a refresh in agent host sessions",
+      "issueLabels": [
+        "unreleased"
+      ],
+      "affectedRevision": "b5f7719d9e38e3871176f2dc567f939616fd1a4a",
+      "fixedRevision": "734e97358426847f2021c537ae41bbc6674d11b6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-327629",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327629,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327629",
+      "title": "Keep workspace-less quick chats out of bogus workspace groups",
+      "mergedAt": "2026-07-27T16:30:33Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/327630",
+      "issueTitle": "Workspace-less quick chats are grouped under a raw session UUID instead of \"Chats\"",
+      "issueLabels": [
+        "bug",
+        "unreleased",
+        "agents-window"
+      ],
+      "affectedRevision": "4f277fcec9cbdf4916ee210f167bb71e7db3e840",
+      "fixedRevision": "e823aaba403669e10bc2308efc7f69f8cc3510cf",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-327741",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327741,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327741",
+      "title": "Add unbalanced bracket scopes for Markdown",
+      "mergedAt": "2026-07-28T00:27:15Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/279576",
+      "issueTitle": "bracket pair colorization incorrectly renders `>` in C# markdown code fence",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "unreleased",
+        "bracket-pair-colorization"
+      ],
+      "affectedRevision": "60d2f890656e981000623541fc86deb212be4d6d",
+      "fixedRevision": "75c2a36fd279d7929d92f7c0666dcdbea1f9a1a1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-327757",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 327757,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/327757",
+      "title": "sessions: Align scroll-to-bottom button with chat content",
+      "mergedAt": "2026-07-28T02:57:46Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/327756",
+      "issueTitle": "Scroll-to-bottom button positioned far right in Agents view after PR #326961",
+      "issueLabels": [
+        "bug",
+        "unreleased"
+      ],
+      "affectedRevision": "75ead90481f08e98a59d392fa95c75661bdf7554",
+      "fixedRevision": "276f7a78ce0ed60bdcb4020fd6f90e2d1b41a71b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-287966",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 287966,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/287966",
+      "title": "customEditor: fix stale cache after file deletion",
+      "mergedAt": "2026-07-27T23:55:12Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/278883",
+      "issueTitle": "Deleting files with vscode fs api can cause contributed custom text editors to not be able to open subsequent files with the same name",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "custom-editors"
+      ],
+      "affectedRevision": "ead09c0d57caf958fa0708d74e2592df4590f409",
+      "fixedRevision": "7fa7018391482a809cf7550748f5090e9969a947",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "vscode-321011",
+      "repository": "https://github.com/microsoft/vscode",
+      "license": "MIT",
+      "pullRequest": 321011,
+      "pullRequestUrl": "https://github.com/microsoft/vscode/pull/321011",
+      "title": "Fix model configurations syncing across editors and locations",
+      "mergedAt": "2026-06-12T05:59:53Z",
+      "issueUrl": "https://github.com/microsoft/vscode/issues/320393",
+      "issueTitle": "Context length selector changes on all open editors",
+      "issueLabels": [
+        "bug",
+        "verified",
+        "on-testplan",
+        "insiders-released",
+        "context-widget"
+      ],
+      "affectedRevision": "50bf0dc186397b1465049ffe30d55f58a4e97514",
+      "fixedRevision": "037f7fbe03f78896c841adfd57aea4e0c85ccbc7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52424",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52424,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52424",
+      "title": "fix: Electron creates temporary icon files and does not delete them after use",
+      "mergedAt": "2026-07-27T23:40:08Z",
+      "issueUrl": "https://github.com/electron/electron/issues/52354",
+      "issueTitle": "Electron creates temporary icon files and does not delete them after use",
+      "issueLabels": [
+        "platform/windows",
+        "component/tray",
+        "bug :beetle:",
+        "has-repro-comment",
+        "42-x-y",
+        "43-x-y"
+      ],
+      "affectedRevision": "9a861c99d45d3b1185a89f6245c354644fecaa70",
+      "fixedRevision": "d84976dd64204b2139232c2d433a0a50e7c7ae0f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52467",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52467,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52467",
+      "title": "fix: filter discarded devices from WebHID chooser",
+      "mergedAt": "2026-07-28T14:47:44Z",
+      "issueUrl": "https://github.com/electron/electron/issues/52459",
+      "issueTitle": "WebHID chooser exposes devices that are discarded after recursive filtering",
+      "issueLabels": [
+        "upgrade-follow-up"
+      ],
+      "affectedRevision": "b8c6e0e3c707cd3f45d59685cfb29d893e3ddee5",
+      "fixedRevision": "aea8b50aa966459d5a4fdc1d0069488c57ebf629",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52025",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52025,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52025",
+      "title": "fix: fix `additionalData` parsing when serialized form has null byte followed by whitespace",
+      "mergedAt": "2026-07-27T21:25:32Z",
+      "issueUrl": "https://github.com/electron/electron/issues/52020",
+      "issueTitle": "requestSingleInstanceLock(additionalData): second instance gets the lock and SIGKILLs the first when additionalData.argv has ≥9 elements",
+      "issueLabels": [
+        "platform/macOS",
+        "crash :boom:",
+        "bug :beetle:",
+        "has-repro-comment",
+        "component/app",
+        "41-x-y",
+        "42-x-y"
+      ],
+      "affectedRevision": "7b3d5f8ce41dd7bd26c1539087252e4a96a475a7",
+      "fixedRevision": "3e199b67e4f3e652388fe6b05bc5311103d96fc7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52205",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52205,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52205",
+      "title": "fix: show DevTools popup menus for setDevToolsWebContents() frontends",
+      "mergedAt": "2026-07-20T14:15:49Z",
+      "issueUrl": "https://github.com/electron/electron/issues/51962",
+      "issueTitle": "Regression in 42.4.0: setDevToolsWebContents() + detached DevTools breaks DevTools dropdown/popup/context menus again (previously fixed, see #49753)",
+      "issueLabels": [
+        "platform/windows",
+        "platform/linux",
+        "component/devtools",
+        "bug :beetle:",
+        "has-repro-gist",
+        "42-x-y",
+        "43-x-y"
+      ],
+      "affectedRevision": "06757fdc1b872cfab4c82d2f8420bb120ef533c8",
+      "fixedRevision": "10cabfbcbc0da804d736584b4ce01cbf1efacd71",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52365",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52365,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52365",
+      "title": "fix: don't treat transparent overlays as occluders on macOS",
+      "mergedAt": "2026-07-18T06:58:38Z",
+      "issueUrl": "https://github.com/electron/electron/issues/51718",
+      "issueTitle": "[Bug] Transparent click-through overlay causes underlying window to be marked hidden on macOS",
+      "issueLabels": [
+        "platform/macOS",
+        "bug :beetle:",
+        "component/BrowserWindow",
+        "40-x-y"
+      ],
+      "affectedRevision": "633d7749933282cd109dc1b96f424e050923cf44",
+      "fixedRevision": "06757fdc1b872cfab4c82d2f8420bb120ef533c8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52243",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52243,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52243",
+      "title": "fix: relative defaultPath producing an unusable dialog location on Linux",
+      "mergedAt": "2026-07-20T20:22:05Z",
+      "issueUrl": "https://github.com/electron/electron/issues/52051",
+      "issueTitle": "`showSaveDialog`: directory-less `defaultPath` produces `current_folder=\".\"` on Linux (portal) — unlike macOS/Windows",
+      "issueLabels": [
+        "platform/linux",
+        "bug :beetle:",
+        "component/dialog",
+        "has-repro-comment",
+        "wayland",
+        "42-x-y"
+      ],
+      "affectedRevision": "3ab26c6ba8cf60afafe14e8553e19d5bd142a679",
+      "fixedRevision": "948d67d0324c78e93d8cda5382429a5f5d03b35b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52238",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52238,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52238",
+      "title": "fix: use GTK UI theme for Linux message boxes",
+      "mergedAt": "2026-07-21T01:27:45Z",
+      "issueUrl": "https://github.com/electron/electron/issues/51988",
+      "issueTitle": "Attempting to show a message box segfaults when using Qt backend",
+      "issueLabels": [
+        "platform/linux",
+        "crash :boom:",
+        "bug :beetle:",
+        "component/dialog",
+        "42-x-y"
+      ],
+      "affectedRevision": "e84a037730b0a9c805c406f514f0eecaf38a11f9",
+      "fixedRevision": "2cd3a56f2d5ef057b16b2b22033ab3aa918c65c6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-51236",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 51236,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/51236",
+      "title": "fix: use bundled devtools frontend URL for remote debugging",
+      "mergedAt": "2026-04-30T17:48:22Z",
+      "issueUrl": "https://github.com/electron/electron/issues/51035",
+      "issueTitle": "Remote debugging not working. Shows HTTP/1.1 404 Not Found",
+      "issueLabels": [
+        "platform/windows",
+        "component/devtools",
+        "bug :beetle:",
+        "bug/regression :leftwards_arrow_with_hook:",
+        "has-repro-gist",
+        "41-x-y"
+      ],
+      "affectedRevision": "a1d6918b59dc13c1e5d7d1c2849b8b67f46fab2c",
+      "fixedRevision": "4cad9c868ddc720bf320f8854c9ed9ca99aa9f00",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-52367",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 52367,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/52367",
+      "title": "fix: invalid printer settings when settings passed",
+      "mergedAt": "2026-07-17T16:13:23Z",
+      "issueUrl": "https://github.com/electron/electron/issues/52266",
+      "issueTitle": "Linux: webContents.print() returns \"Invalid printer settings\" in Electron 43, works in Electron 42",
+      "issueLabels": [
+        "platform/linux",
+        "component/printing",
+        "bug :beetle:",
+        "has-repro-comment",
+        "43-x-y"
+      ],
+      "affectedRevision": "4f0cb05eed2dabdea1db76da22e3a72f26621ab8",
+      "fixedRevision": "8fc3b07df976e37f20033bbbbdd432a5e7f6b0b8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-51817",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 51817,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/51817",
+      "title": "fix: append --disable-gpu switch in app.disableHardwareAcceleration()",
+      "mergedAt": "2026-07-16T19:59:17Z",
+      "issueUrl": "https://github.com/electron/electron/issues/51363",
+      "issueTitle": "app.disableHardwareAcceleration() no longer fully disables GPU usage on Windows Task Manager in Electron v38+ (worked in v37)",
+      "issueLabels": [
+        "platform/windows",
+        "bug :beetle:",
+        "has-repro-gist",
+        "component/gpu",
+        "component/app",
+        "41-x-y"
+      ],
+      "affectedRevision": "349e1a6c9f508f3e5a68a44831bb0f1cd722fd66",
+      "fixedRevision": "5efa4580afa4951d3c542b0e422626dd6147320e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-51562",
+      "repository": "https://github.com/electron/electron",
+      "license": "MIT",
+      "pullRequest": 51562,
+      "pullRequestUrl": "https://github.com/electron/electron/pull/51562",
+      "title": "fix: frameless windows do not shrink after constraints are applied on Windows",
+      "mergedAt": "2026-06-05T18:50:48Z",
+      "issueUrl": "https://github.com/electron/electron/issues/51465",
+      "issueTitle": "Electron window changes size when moving after using setResizable",
+      "issueLabels": [
+        "platform/windows",
+        "bug :beetle:",
+        "bug/regression :leftwards_arrow_with_hook:",
+        "component/BrowserWindow",
+        "has-repro-gist",
+        "42-x-y"
+      ],
+      "affectedRevision": "766c8a22f93397badafcb28f0360326569475666",
+      "fixedRevision": "dea88371a82dda73207f1e22c05eb9f7f23265c9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-42010",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 42010,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/42010",
+      "title": "fix(runner): do not force-kill worker while its teardown is in progress",
+      "mergedAt": "2026-07-28T15:44:44Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/42007",
+      "issueTitle": "[Regression]:  worker fixture with `timeout: 0` is force-killed mid-teardown by `PWTEST_CHILD_PROCESS_TIMEOUT`",
+      "issueLabels": [
+        "v1.63"
+      ],
+      "affectedRevision": "205633dc53104128ad1abeb147a4847e0146fe00",
+      "fixedRevision": "63ff5dc1b3a379a07da51315ff439dcea3bc479b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-42009",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 42009,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/42009",
+      "title": "fix(types): support branded primitives in evaluate arguments",
+      "mergedAt": "2026-07-28T09:15:34Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/42000",
+      "issueTitle": "[Regression]: page.evaluate() arg of a branded primitive type (`string & { brand }`) no longer type-checks since 1.62",
+      "issueLabels": [
+        "P1-resolve-asap",
+        "v1.62"
+      ],
+      "affectedRevision": "d529911d66f5649390d17a08ee64e2b411d1671a",
+      "fixedRevision": "748f7bc9e4a58561e62e5359cbdb8e1473f9946b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41988",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41988,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41988",
+      "title": "fix(aria): preserve names from collapsed text contributors",
+      "mergedAt": "2026-07-27T15:54:58Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41985",
+      "issueTitle": "Accessibility snapshot drops button name when text is nested inside spans with aria-hidden SVG",
+      "issueLabels": [
+        "P1-resolve-asap",
+        "v1.62"
+      ],
+      "affectedRevision": "28ae3de4aa5a446238ce09b7ea4f890f60f01755",
+      "fixedRevision": "59120d0639ddfe834c387232b22b06fec31e8f59",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-42005",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 42005,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/42005",
+      "title": "fix(tsconfig): do not throw when \"extends\"/\"references\" cannot be resolved",
+      "mergedAt": "2026-07-27T15:54:04Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41989",
+      "issueTitle": "[Regression]: tsconfig \"extends\" bare specifier isn't resolved via node_modules walk-up like tsc (fatal since 1.62)",
+      "issueLabels": [
+        "P1-resolve-asap",
+        "v1.62"
+      ],
+      "affectedRevision": "82cb42b2920316f9e9525c18762fd8696996a652",
+      "fixedRevision": "28ae3de4aa5a446238ce09b7ea4f890f60f01755",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41942",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41942,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41942",
+      "title": "fix(registry): evaluate `defaultCacheDirectory` lazily",
+      "mergedAt": "2026-07-23T18:31:58Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41852",
+      "issueTitle": "[Regression]: \"PLAYWRIGHT_BROWSERS_PATH=0\" no longer prevents evaluation of \"defaultCacheDirectory\" on Android/Termux",
+      "issueLabels": [],
+      "affectedRevision": "fd9395d740c2106acd7536b0af49b163e599d36a",
+      "fixedRevision": "3e14efd6b76d87f8ba67a5e437974064e4bd342d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41939",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41939,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41939",
+      "title": "fix(mcp): launch the Chrome profile that has the extension installed",
+      "mergedAt": "2026-07-22T21:03:45Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41916",
+      "issueTitle": "@playwright/mcp 0.0.78 --extension: preflight validation and browser launch can target different Chrome profiles",
+      "issueLabels": [],
+      "affectedRevision": "244a1ffdd8746b1418b4eedb95ff72687115ddb4",
+      "fixedRevision": "0edafe4baab7fd20122939d3cfe1acabd8ed84a9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41911",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41911,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41911",
+      "title": "fix(role): name `<meter>` and `<progress>` from an associated label",
+      "mergedAt": "2026-07-22T14:58:36Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41891",
+      "issueTitle": "[Bug]: <meter>/<progress> ignore associated <label> in accessible name; getByRole({ name }) and toHaveAccessibleName fail",
+      "issueLabels": [],
+      "affectedRevision": "18e7ca5421c319da6bf3da82f157cbfc569575e9",
+      "fixedRevision": "3e95c6c8fcc86ec46ed0fd1eb1cdf35572d04871",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41913",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41913,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41913",
+      "title": "fix(role): map input[type=search] to searchbox unless list is a datalist",
+      "mergedAt": "2026-07-22T00:05:17Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41899",
+      "issueTitle": "[Bug]: getByRole treats input[type=search] with a broken/non-datalist list attribute as combobox; Chrome computes searchbox",
+      "issueLabels": [],
+      "affectedRevision": "4a0c4e4e784132edcb2e505610f4aa097885ab91",
+      "fixedRevision": "6da193092664eee34993c344732c56621ce470e5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41517",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41517,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41517",
+      "title": "fix(transform): skip explicit-resource-management lowering on Node 24+",
+      "mergedAt": "2026-06-29T11:15:18Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41511",
+      "issueTitle": "`using` declaration inside page.evaluate() throws \"Cannot read properties of undefined (reading 'd')\"",
+      "issueLabels": [
+        "v1.62"
+      ],
+      "affectedRevision": "2a78ee542b9412ae562986c448b8db8058f5a9d5",
+      "fixedRevision": "6c0717dff699d15ae225c93ebcb92e9e056943d6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41909",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41909,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41909",
+      "title": "fix(mcp): report malformed JSON config instead of falling back to INI",
+      "mergedAt": "2026-07-21T20:48:00Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41893",
+      "issueTitle": "[MCP]: Malformed JSON config is parsed as INI instead of reporting an error",
+      "issueLabels": [],
+      "affectedRevision": "58cf15c7c0edb170ecb704960d4cb7e77f1c199a",
+      "fixedRevision": "ce37b096bdd18ea61e3d26ab5fa0485057962421",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41904",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41904,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41904",
+      "title": "fix(webkit): do not override Accept-Language header set by the page",
+      "mergedAt": "2026-07-21T18:19:32Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/23732",
+      "issueTitle": "[BUG] Wrong Accept-Language sent with Firefox and WebKit",
+      "issueLabels": [
+        "browser-webkit",
+        "browser-firefox"
+      ],
+      "affectedRevision": "d83ec3212fb550233d6fc63c3915a443995c89d6",
+      "fixedRevision": "0e142cef728686c19618e30f43fd98c2812d16d6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41845",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41845,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41845",
+      "title": "fix(extension): pass client name on token-bypass connect",
+      "mergedAt": "2026-07-20T17:21:53Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41839",
+      "issueTitle": "Playwright Extension: client name always shows as \"unknown\" on the token-bypass connect path",
+      "issueLabels": [
+        "v1.63"
+      ],
+      "affectedRevision": "f7342d2099363e0bf5b49d00cf4b3362e3421371",
+      "fixedRevision": "e8b395b2b02eb93f20bb6a5c88a16b4296858f17",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "playwright-41850",
+      "repository": "https://github.com/microsoft/playwright",
+      "license": "Apache-2.0",
+      "pullRequest": 41850,
+      "pullRequestUrl": "https://github.com/microsoft/playwright/pull/41850",
+      "title": "fix(fetch): use case-insensitive host header lookup on redirect",
+      "mergedAt": "2026-07-17T14:21:22Z",
+      "issueUrl": "https://github.com/microsoft/playwright/issues/41766",
+      "issueTitle": "Case-sensitive host header lookup in fetch redirect breaks cross-origin requests with custom headers",
+      "issueLabels": [
+        "v1.62"
+      ],
+      "affectedRevision": "f80c4061d7139131747a24f6c848de7883839afc",
+      "fixedRevision": "beff82dd595e2cbf00218f4e9d468480f23cbd25",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-1485",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 1485,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/1485",
+      "title": "fix: move some config files to make the target really portable",
+      "mergedAt": "2023-05-11T14:39:48Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/1281",
+      "issueTitle": "发现问题&建议",
+      "issueLabels": [
+        "enhancement ✨"
+      ],
+      "affectedRevision": "e6765380bc99564fcfc60b4b572de44eff234c76",
+      "fixedRevision": "f4ece13cebc57027887677518fae081b70a08a1d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-1482",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 1482,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/1482",
+      "title": "fix: increase the rpc secret length limit to 64",
+      "mergedAt": "2023-05-09T14:24:39Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/1481",
+      "issueTitle": "[BUG]: RPC Secret is cut by length to 24 chars",
+      "issueLabels": [],
+      "affectedRevision": "0172a003d350eb8fb904dd0364bfd9a419fc9698",
+      "fixedRevision": "e6765380bc99564fcfc60b4b572de44eff234c76",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-1472",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 1472,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/1472",
+      "title": "fix: btAutoDownloadContent boolean is inverted",
+      "mergedAt": "2023-05-03T05:49:14Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/1471",
+      "issueTitle": "[BUG]: 基础设置--BT设置失效",
+      "issueLabels": [],
+      "affectedRevision": "513f566a59a54fb9defd20ad813fb08f6984a90b",
+      "fixedRevision": "04446b582eddbb9fa696ddf17ba443d218228800",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-942",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 942,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/942",
+      "title": "fix: some bug",
+      "mergedAt": "2021-05-12T15:34:25Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/845",
+      "issueTitle": "连结任务中的「重新命名」，下载后的档名非预期正确",
+      "issueLabels": [],
+      "affectedRevision": "da2b6638d9cac9dcf170c71e181b69c656763e62",
+      "fixedRevision": "85ae4cdbca565e8f9e0f28503920c948e7d3f8af",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-1022",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 1022,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/1022",
+      "title": "fix: macos dark menu",
+      "mergedAt": "2021-08-15T06:36:16Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/1008",
+      "issueTitle": "暗色菜单栏在MacOS下的显示问题",
+      "issueLabels": [],
+      "affectedRevision": "ee05252163f029a1b5862fdb0776c0b79e1dd756",
+      "fixedRevision": "38fb29382b8ea9f842d6a5c344c45d39e674ea03",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-1019",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 1019,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/1019",
+      "title": "fix: showWindow won't restore minimized window",
+      "mergedAt": "2021-08-15T06:36:04Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/1011",
+      "issueTitle": "Minimized Window Problem.",
+      "issueLabels": [],
+      "affectedRevision": "6be0afd5fff8e334e6e26c43ec089e8502e338c2",
+      "fixedRevision": "ee05252163f029a1b5862fdb0776c0b79e1dd756",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-980",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 980,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/980",
+      "title": "fix: tasks list has old wrong items and add switch for auto download torrent",
+      "mergedAt": "2021-06-19T07:49:41Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/440",
+      "issueTitle": "希望取消自动开始种子文件",
+      "issueLabels": [],
+      "affectedRevision": "509c79989b1b2d48cc43d4fa216e37347fea4b7b",
+      "fixedRevision": "3245bbdaa16c0ea6a6fe626b509324ee4c141929",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "motrix-839",
+      "repository": "https://github.com/agalwood/Motrix",
+      "license": "MIT",
+      "pullRequest": 839,
+      "pullRequestUrl": "https://github.com/agalwood/Motrix/pull/839",
+      "title": "fix: big sur tray color",
+      "mergedAt": "2020-12-28T15:14:14Z",
+      "issueUrl": "https://github.com/agalwood/Motrix/issues/804",
+      "issueTitle": "Motrix 在 macOS Big Sur 状态栏的图标错误",
+      "issueLabels": [],
+      "affectedRevision": "924b39772731552fa794f1878da01c3af398f239",
+      "fixedRevision": "fbec4e7c4ddbb189ab1a4262d19a04034e949d5a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "upscayl-1257",
+      "repository": "https://github.com/upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "pullRequest": 1257,
+      "pullRequestUrl": "https://github.com/upscayl/upscayl/pull/1257",
+      "title": "fix: persist last used image format in \"Save image as\" setting",
+      "mergedAt": "2025-06-07T20:39:36Z",
+      "issueUrl": "https://github.com/upscayl/upscayl/issues/1225",
+      "issueTitle": "Remember \"Save image as\" in the setting everytime when I open Upscayl",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "86c144b1e3311c26c241c20d8b0a625462542cad",
+      "fixedRevision": "d736736e3cb9a2cf6ca8b06c0f95034abeb812e3",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "upscayl-1193",
+      "repository": "https://github.com/upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "pullRequest": 1193,
+      "pullRequestUrl": "https://github.com/upscayl/upscayl/pull/1193",
+      "title": "fix: enforce Windows filename length limit check only on Win32 platform",
+      "mergedAt": "2025-04-25T13:23:15Z",
+      "issueUrl": "https://github.com/upscayl/upscayl/issues/1167",
+      "issueTitle": "Error exceeds the maximum path length in Windows (on MAC)",
+      "issueLabels": [
+        "bug",
+        "HIGH PRIORITY"
+      ],
+      "affectedRevision": "6e2c44e12424c1b09e3aa070f1c94a3a773d785e",
+      "fixedRevision": "eb9f1348697c57d651a63839f1a857c5c08f1984",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "upscayl-711",
+      "repository": "https://github.com/upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "pullRequest": 711,
+      "pullRequestUrl": "https://github.com/upscayl/upscayl/pull/711",
+      "title": "Fix remember output folder path",
+      "mergedAt": "2024-04-09T18:23:41Z",
+      "issueUrl": "https://github.com/upscayl/upscayl/issues/662",
+      "issueTitle": "Output folder not remembered",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "a1d79035658e43f33f422be6e19392523862003b",
+      "fixedRevision": "86e2c763277fcc23dba7c666d3a442dfff11ccce",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "upscayl-1005",
+      "repository": "https://github.com/upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "pullRequest": 1005,
+      "pullRequestUrl": "https://github.com/upscayl/upscayl/pull/1005",
+      "title": "Rename import filenames to fix main",
+      "mergedAt": "2024-10-15T09:43:09Z",
+      "issueUrl": "https://github.com/upscayl/upscayl/issues/1004",
+      "issueTitle": "Case issues cause compilation to fail in ArchLinux",
+      "issueLabels": [
+        "bug",
+        "stale"
+      ],
+      "affectedRevision": "ddd286574b85980ebfea110b275d8f6f339fce69",
+      "fixedRevision": "39e879ffae935f5e71e0fce07e11d4d8ef7290d5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "upscayl-292",
+      "repository": "https://github.com/upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "pullRequest": 292,
+      "pullRequestUrl": "https://github.com/upscayl/upscayl/pull/292",
+      "title": "fixed preview not working when filename has special characters",
+      "mergedAt": "2023-04-29T17:00:26Z",
+      "issueUrl": "https://github.com/upscayl/upscayl/issues/217",
+      "issueTitle": "Upscayl fails to save output when path contains certain characters",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "cdf9549e0ae6cc89b15bb5836143d0bedcab1293",
+      "fixedRevision": "f39fac2be02a3c8a37baea773d3cea15aafd7503",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "upscayl-297",
+      "repository": "https://github.com/upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "pullRequest": 297,
+      "pullRequestUrl": "https://github.com/upscayl/upscayl/pull/297",
+      "title": "fixed react infinite loop on adding single image",
+      "mergedAt": "2023-05-05T14:53:27Z",
+      "issueUrl": "https://github.com/upscayl/upscayl/issues/296",
+      "issueTitle": "React goes into infinite loop when selecting or dropping a single image in version 2.5.0",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9a6841f453a0f3960d90f3ec86240539501ff4b3",
+      "fixedRevision": "31985b1de6ffbc8dcee6fd4cd737870c9148f7ec",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "upscayl-291",
+      "repository": "https://github.com/upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "pullRequest": 291,
+      "pullRequestUrl": "https://github.com/upscayl/upscayl/pull/291",
+      "title": "Platform-specific directory slashes",
+      "mergedAt": "2023-04-29T16:26:50Z",
+      "issueUrl": "https://github.com/upscayl/upscayl/issues/233",
+      "issueTitle": "Logs use \"/\" in front of file name even on windows",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ca2a8cd780805ed2714dfd124671938a8f20f777",
+      "fixedRevision": "24a8ec211f87dbf41e5151c2ded2f83dea567d55",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "trilium-10630",
+      "repository": "https://github.com/TriliumNext/Trilium",
+      "license": "AGPL-3.0",
+      "pullRequest": 10630,
+      "pullRequestUrl": "https://github.com/TriliumNext/Trilium/pull/10630",
+      "title": "fix(docker): pin Alpine base to 3.23, closes #10627",
+      "mergedAt": "2026-07-23T13:26:48Z",
+      "issueUrl": "https://github.com/TriliumNext/Trilium/issues/10627",
+      "issueTitle": "Docker upgrade v0.103.0 to v0.104.0 fails on CentOS 7 (SQLITE_IOERR_SHMSIZE)",
+      "issueLabels": [
+        "State: Triage",
+        "container"
+      ],
+      "affectedRevision": "cd603de84f34c916647a1a108d1844118c47205f",
+      "fixedRevision": "a8c45e0feee7633299dd2ecce7ae66481597ada1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "trilium-10598",
+      "repository": "https://github.com/TriliumNext/Trilium",
+      "license": "AGPL-3.0",
+      "pullRequest": 10598,
+      "pullRequestUrl": "https://github.com/TriliumNext/Trilium/pull/10598",
+      "title": "fix(desktop): restore browser/web access to a desktop instance (#10589)",
+      "mergedAt": "2026-07-21T17:10:48Z",
+      "issueUrl": "https://github.com/TriliumNext/Trilium/issues/10589",
+      "issueTitle": "v0.104.0 regression: Browser access broken after DB init, share links fail, WebSocket handshake returns 200",
+      "issueLabels": [
+        "State: Triage",
+        "regression",
+        "BE"
+      ],
+      "affectedRevision": "4f5641a26582043f51ff63ffc0b581fc66ca3e13",
+      "fixedRevision": "4706a8f96fbcbae13200a263aaeac4c4a043f18d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "trilium-10551",
+      "repository": "https://github.com/TriliumNext/Trilium",
+      "license": "AGPL-3.0",
+      "pullRequest": 10551,
+      "pullRequestUrl": "https://github.com/TriliumNext/Trilium/pull/10551",
+      "title": "Fix desktop sync behind multi-cookie reverse proxies + surface failed initial sync in setup",
+      "mergedAt": "2026-07-18T17:39:54Z",
+      "issueUrl": "https://github.com/TriliumNext/Trilium/issues/10548",
+      "issueTitle": "Sync hangs when using built-in OIDC auth",
+      "issueLabels": [
+        "State: Triage",
+        "awaiting feedback",
+        "desktop-app",
+        "sync"
+      ],
+      "affectedRevision": "cf8feb588a356da986b0c7f4bf2ce50559a94197",
+      "fixedRevision": "64cdac086ac24524d09ec840222120cf579f36ee",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18425",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18425,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18425",
+      "title": "fix(ui): account for Android safe area insets",
+      "mergedAt": "2026-07-27T10:30:55Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/18069",
+      "issueTitle": "Android status bar overlaps q-header in Capacitor apps - safe area not handled automatically",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "mode/capacitor",
+        "Qv2 🔝",
+        "bug/2-confirmed",
+        "flavour/quasar-cli-vite"
+      ],
+      "affectedRevision": "cd88fe4ebb57799e780c0340c402c1157e3fd28f",
+      "fixedRevision": "04339da6ffa842d5f763c40c447b22790fc762ff",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18411",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18411,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18411",
+      "title": "fix(QCarousel): preserve scroll position after exiting fullscreen (#18215)",
+      "mergedAt": "2026-07-22T14:37:07Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/18215",
+      "issueTitle": "Page scrolls down after QCarousel Fullscreen closes",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "bug/0-needs-info",
+        "Qv2 🔝",
+        "area/components",
+        "flavour/quasar-cli-vite"
+      ],
+      "affectedRevision": "84acefe325774f362ca56cf43b76e11dcd481d09",
+      "fixedRevision": "fdfd69298398a31211abb0a01805afecd1a19841",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18412",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18412,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18412",
+      "title": "fix(QMenu): don't close popups shielded by a modal QDialog (#18091)",
+      "mergedAt": "2026-07-22T12:19:14Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/18091",
+      "issueTitle": "'Closing popup' is propagated for all Selects components",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "Qv2 🔝",
+        "bug/1-repro-available",
+        "area/components",
+        "flavour/quasar-cli-vite"
+      ],
+      "affectedRevision": "5ec03321bc3ad00b476752c88ab7935736162d3a",
+      "fixedRevision": "8a0a913790970d1afeb3104390207f2a6d615fd0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18406",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18406,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18406",
+      "title": "fix(QDialog): restore scroll after URL metadata changes",
+      "mergedAt": "2026-07-21T05:53:55Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/18185",
+      "issueTitle": "QDialog: scroll position not restored if route changed",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "Qv2 🔝",
+        "bug/1-repro-available",
+        "area/components",
+        "flavour/quasar-cli-vite"
+      ],
+      "affectedRevision": "d019f6733f3051c5d4740cbd88c89e61899caff8",
+      "fixedRevision": "2413256779a92764469f26ce39722209346483c5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18403",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18403,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18403",
+      "title": "fix(QSlideItem): preserve pending action side",
+      "mergedAt": "2026-07-21T05:53:03Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/18216",
+      "issueTitle": "QSlideItem breaks with contitionnal side templates [repeat from quasar v2.14.3]",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "Qv2 🔝",
+        "bug/1-repro-available",
+        "area/components",
+        "flavour/quasar-cli-vite"
+      ],
+      "affectedRevision": "a46142d95c443ec040753f7693940eb08de172f6",
+      "fixedRevision": "d019f6733f3051c5d4740cbd88c89e61899caff8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18402",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18402,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18402",
+      "title": "fix(QInput): preserve focused value with v-model.trim",
+      "mergedAt": "2026-07-21T05:54:40Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/18294",
+      "issueTitle": "QInput model trim issue when using @update:model-value",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "Qv2 🔝",
+        "bug/1-repro-available",
+        "area/components",
+        "flavour/quasar-cli-vite"
+      ],
+      "affectedRevision": "b5d247b71ecb08f5ba413015e9076957ac81ed86",
+      "fixedRevision": "37e5b4f8feec316415ecf09c837c0143448054bb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18401",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18401,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18401",
+      "title": "fix(QCarousel): initialize navigation state on render",
+      "mergedAt": "2026-07-21T05:55:18Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/17776",
+      "issueTitle": "QCarousel initial navigation state is empty, regression between 2.16.6-2.17.7",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "Qv2 🔝",
+        "area/components",
+        "bug/2-confirmed",
+        "flavour/quasar-cli-vite"
+      ],
+      "affectedRevision": "37e5b4f8feec316415ecf09c837c0143448054bb",
+      "fixedRevision": "72b28b1132d45d75513ab10f8bba5c89c69dac18",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "quasar-18318",
+      "repository": "https://github.com/quasarframework/quasar",
+      "license": "MIT",
+      "pullRequest": 18318,
+      "pullRequestUrl": "https://github.com/quasarframework/quasar/pull/18318",
+      "title": "fix(QTooltip): show on keyboard focus & dismiss with ESC (fix #18241)",
+      "mergedAt": "2026-07-21T11:09:34Z",
+      "issueUrl": "https://github.com/quasarframework/quasar/issues/18241",
+      "issueTitle": "Tool tip information which gets displayed upon hovering is not displayed with keyboard focus.",
+      "issueLabels": [
+        "kind/bug 🐞",
+        "Qv2 🔝",
+        "bug/2-confirmed",
+        "flavour/quasar-cli-vite",
+        "area/a11y"
+      ],
+      "affectedRevision": "ced6f25b29c95f6ce5b8599dd0ada4d205d8e1ff",
+      "fixedRevision": "b87f3666ab75978fd91af805530c46f9b8d7b5d0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "switchhosts-1015",
+      "repository": "https://github.com/oldj/SwitchHosts",
+      "license": "Apache-2.0",
+      "pullRequest": 1015,
+      "pullRequestUrl": "https://github.com/oldj/SwitchHosts/pull/1015",
+      "title": "fix(tree): stale closure in React.memo causing sibling folder collapse",
+      "mergedAt": "2026-07-04T02:56:34Z",
+      "issueUrl": "https://github.com/oldj/SwitchHosts/issues/1014",
+      "issueTitle": "展开文件夹导致其他已展开的文件夹被自动折叠",
+      "issueLabels": [],
+      "affectedRevision": "ed94fe2aee683e526c919367271dadeb6e6a4501",
+      "fixedRevision": "7d982143bcbfe9d535394e8900daf962a6aec5cb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "switchhosts-749",
+      "repository": "https://github.com/oldj/SwitchHosts",
+      "license": "Apache-2.0",
+      "pullRequest": 749,
+      "pullRequestUrl": "https://github.com/oldj/SwitchHosts/pull/749",
+      "title": "fix: set max height for congfig menu list",
+      "mergedAt": "2022-08-29T01:43:35Z",
+      "issueUrl": "https://github.com/oldj/SwitchHosts/issues/717",
+      "issueTitle": "窗口高度小于右上角弹出菜单高度时，菜单跳动以及其他显示bug",
+      "issueLabels": [],
+      "affectedRevision": "0f2f22378482855e82692cddca1b347f199c6723",
+      "fixedRevision": "cd27432c23331fcc84a6f55c8c7a3ed0999a46ed",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "switchhosts-747",
+      "repository": "https://github.com/oldj/SwitchHosts",
+      "license": "Apache-2.0",
+      "pullRequest": 747,
+      "pullRequestUrl": "https://github.com/oldj/SwitchHosts/pull/747",
+      "title": "fix: modify ListItem layout from grid to flex",
+      "mergedAt": "2022-08-25T03:57:10Z",
+      "issueUrl": "https://github.com/oldj/SwitchHosts/issues/745",
+      "issueTitle": "icon和文本重叠",
+      "issueLabels": [],
+      "affectedRevision": "c5de4138aeeaae90991b2ec4715f3c2e97d1d86d",
+      "fixedRevision": "0f2f22378482855e82692cddca1b347f199c6723",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "picgo-1400",
+      "repository": "https://github.com/Molunerfinn/PicGo",
+      "license": "MIT",
+      "pullRequest": 1400,
+      "pullRequestUrl": "https://github.com/Molunerfinn/PicGo/pull/1400",
+      "title": "fix: pin pnpm to 10.29.2 for release builds",
+      "mergedAt": "2026-03-06T09:09:42Z",
+      "issueUrl": "https://github.com/Molunerfinn/PicGo/issues/1399",
+      "issueTitle": "[Bug]: 2.5.3安装报错",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ff85edeaaf0a795bdd5655b333ef523c5094f8b5",
+      "fixedRevision": "43a21de38097b4c8d8c1e82f6e4aff8953e00071",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "picgo-1397",
+      "repository": "https://github.com/Molunerfinn/PicGo",
+      "license": "MIT",
+      "pullRequest": 1397,
+      "pullRequestUrl": "https://github.com/Molunerfinn/PicGo/pull/1397",
+      "title": ":bug: Fix(update): correct latest version lookup with beta channel (#1396)",
+      "mergedAt": "2026-03-03T08:03:29Z",
+      "issueUrl": "https://github.com/Molunerfinn/PicGo/issues/1396",
+      "issueTitle": "[Bug]: 检查更新提示版本不对",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "0e452e1459acc8177a2f55361a331bd0d60b3e9f",
+      "fixedRevision": "c7ca0de0c3664f5ae0a775bd0221c8a28173b130",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "picgo-1373",
+      "repository": "https://github.com/Molunerfinn/PicGo",
+      "license": "MIT",
+      "pullRequest": 1373,
+      "pullRequestUrl": "https://github.com/Molunerfinn/PicGo/pull/1373",
+      "title": ":bug: Fix(gallery): fix picbed list visible status not sync with gallery",
+      "mergedAt": "2026-01-08T09:16:56Z",
+      "issueUrl": "https://github.com/Molunerfinn/PicGo/issues/1372",
+      "issueTitle": "[Bug]: 自定义相簿𡇙床显示列表",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3a9ff25071566b7260c56124211f0f3b88a750b4",
+      "fixedRevision": "dfe92d496bcf20a17ba9597c2bfd9159a7ecde4c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "picgo-1362",
+      "repository": "https://github.com/Molunerfinn/PicGo",
+      "license": "MIT",
+      "pullRequest": 1362,
+      "pullRequestUrl": "https://github.com/Molunerfinn/PicGo/pull/1362",
+      "title": ":bug: Fix: tray window clipboard image not show bug",
+      "mergedAt": "2025-12-08T13:16:25Z",
+      "issueUrl": "https://github.com/Molunerfinn/PicGo/issues/1310",
+      "issueTitle": "[Bug]: 剪貼板中的圖片沒有顯示在菜單欄介面",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "8e94b2a4d4e6db007ec03dcc20486d106400d1c2",
+      "fixedRevision": "56f61d458ee3cf83da082146ca7154c344e0e892",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "picgo-1301",
+      "repository": "https://github.com/Molunerfinn/PicGo",
+      "license": "MIT",
+      "pullRequest": 1301,
+      "pullRequestUrl": "https://github.com/Molunerfinn/PicGo/pull/1301",
+      "title": ":bug: Fix: unable to use clip in wayland",
+      "mergedAt": "2024-12-11T09:29:09Z",
+      "issueUrl": "https://github.com/Molunerfinn/PicGo/issues/1261",
+      "issueTitle": "[Bug]: 点击剪切板上传没有反应",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "dacb926f177f6ad3ad09b10841b7cc055e25144d",
+      "fixedRevision": "7df37a2526fe67867e4dca007708714dac384865",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "picgo-1300",
+      "repository": "https://github.com/Molunerfinn/PicGo",
+      "license": "MIT",
+      "pullRequest": 1300,
+      "pullRequestUrl": "https://github.com/Molunerfinn/PicGo/pull/1300",
+      "title": ":bug: Fix: auto-copy url can't be turned off",
+      "mergedAt": "2024-12-06T03:35:59Z",
+      "issueUrl": "https://github.com/Molunerfinn/PicGo/issues/1294",
+      "issueTitle": "[Bug]: 无法关闭设置页面的自动复制url",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1ea074e75fe0dd48045e6e504c821343a138a9e9",
+      "fixedRevision": "dacb926f177f6ad3ad09b10841b7cc055e25144d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-39788",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 39788,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/39788",
+      "title": "[ai] upload: Don't hold a read open on S3 objects during self-copy.",
+      "mergedAt": "2026-07-26T17:05:40Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/39752",
+      "issueTitle": "S3 backend: tus pre-finish hook stalls ~30s per upload on MinIO due to unclosed GET on the object it self-copies",
+      "issueLabels": [
+        "bug",
+        "area: uploads"
+      ],
+      "affectedRevision": "adf2c48767fdd0f7039410dc57570628fdf96d79",
+      "fixedRevision": "f317e656b5e5070e2206d66b58bdcefe630d64d5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-38646",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 38646,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/38646",
+      "title": "Trap focus inside for overlays during keyboard navigation. ",
+      "mergedAt": "2026-07-23T14:11:04Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/26941",
+      "issueTitle": "Keyboard navigation can escape overlays",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "area: keyboard UI",
+        "area: settings UI",
+        "area: modals and overlays"
+      ],
+      "affectedRevision": "53b44ae8884eed61736dfa035668d31dc956f0f5",
+      "fixedRevision": "ea31fb9e77c0f38fff38862adea40e49c5bb97af",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-39764",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 39764,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/39764",
+      "title": "upload: Don't hold a read open on S3 objects during self-copy.",
+      "mergedAt": "2026-07-21T08:33:11Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/39752",
+      "issueTitle": "S3 backend: tus pre-finish hook stalls ~30s per upload on MinIO due to unclosed GET on the object it self-copies",
+      "issueLabels": [
+        "bug",
+        "area: uploads"
+      ],
+      "affectedRevision": "5d26507848381af0ff011dcdf67cd8b0c81e98cc",
+      "fixedRevision": "95c912832352d6de4adcca9cba57ccab827db9a8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-39736",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 39736,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/39736",
+      "title": "reaction_pills: Shift from border to outline.",
+      "mergedAt": "2026-07-16T06:33:35Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/38923",
+      "issueTitle": "Later messages vertically shift when adding/removing yourself from emoji reaction",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "area: message feed (UI)"
+      ],
+      "affectedRevision": "41480799c379715d6248e8282f040b99ebae3f33",
+      "fixedRevision": "dde998a4526c1c4aa4da607e8036418297e71d50",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-37561",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 37561,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/37561",
+      "title": "frontend: Remove empty DM conversations from sidebar.",
+      "mergedAt": "2026-07-14T06:16:08Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/29275",
+      "issueTitle": "Remove empty dm conversation from left sidebar",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "difficult",
+        "area: left sidebar (logic & sorting)"
+      ],
+      "affectedRevision": "1bfaa7e7609605a9fe24a632cd0549bb7e1103fc",
+      "fixedRevision": "1a24572636d0f1ff33603a3ba8cd055317ce0a72",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-39689",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 39689,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/39689",
+      "title": "migrations: Fix invalid deleted user \"email\" field values.",
+      "mergedAt": "2026-07-08T16:37:13Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/28622",
+      "issueTitle": "Add a migration for invalid deleted user email addresses",
+      "issueLabels": [
+        "bug",
+        "area: production",
+        "area: db cleanup",
+        "area: data import/export"
+      ],
+      "affectedRevision": "4ba0fbb73e0db4354dee046bd985511d5205fc06",
+      "fixedRevision": "bce52ace5e05fe2203131614c31d63e6e425b651",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-38002",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 38002,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/38002",
+      "title": "Keep scheduling popover open when choosing custom time.",
+      "mergedAt": "2026-07-07T05:47:09Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/35464",
+      "issueTitle": "Keep scheduling popovers open when choosing a custom time",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "area: popovers and tooltips",
+        "blocked",
+        "area: compose (UI & widgets)"
+      ],
+      "affectedRevision": "002d13645d5a77d26f956698d843252884816ea5",
+      "fixedRevision": "64de8deedbb3576c8817f39d4849492863388ad0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "zulip-33609",
+      "repository": "https://github.com/zulip/zulip",
+      "license": "Apache-2.0",
+      "pullRequest": 33609,
+      "pullRequestUrl": "https://github.com/zulip/zulip/pull/33609",
+      "title": "tools: Include GMT offsets in timezone dropdown for better clarity (Fixes #20988).",
+      "mergedAt": "2025-03-26T23:54:18Z",
+      "issueUrl": "https://github.com/zulip/zulip/issues/20988",
+      "issueTitle": "Add UTC Offset in Timezone dropdown",
+      "issueLabels": [
+        "help wanted",
+        "area: settings (user)",
+        "area: settings UI"
+      ],
+      "affectedRevision": "fd65bf3d42fa41148e3814a84cc202ecbe66a864",
+      "fixedRevision": "b0844109ca67f6e2385874620b74ad5c7f5b006f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1992",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1992,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1992",
+      "title": "fix: resolve orphaned mihomo core process on session logout",
+      "mergedAt": "2026-07-18T21:59:31Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1981",
+      "issueTitle": "[Bug] Linux 中，图形化应用未退出的情况下登出操作系统，会导致 mihomo 内核成为孤儿进程",
+      "issueLabels": [
+        "invalid",
+        "more info needed"
+      ],
+      "affectedRevision": "c2b8e0934343b5db90c817510fca07fbdccd4fa8",
+      "fixedRevision": "84b19e33040b82ac28b3bd79d95313cef10ca31a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1918",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1918,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1918",
+      "title": "fix: fetch remote subscriptions with axios",
+      "mergedAt": "2026-06-14T14:42:27Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1904",
+      "issueTitle": "[Bug] Remote file update doesn't work.",
+      "issueLabels": [
+        "bug",
+        "more info needed"
+      ],
+      "affectedRevision": "52208b93966590dc500f4786f0e427b41a68a618",
+      "fixedRevision": "7ff9338387f940a8791601c363e5c1de0c6e091d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1917",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1917,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1917",
+      "title": "fix: clean stale autorun registry fallback",
+      "mergedAt": "2026-06-14T13:46:18Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1902",
+      "issueTitle": "[Bug] 静默启动无效",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6337ac892824faedde812200735a95a2d1e54a1b",
+      "fixedRevision": "52208b93966590dc500f4786f0e427b41a68a618",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1899",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1899,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1899",
+      "title": "fix: stop traffic logger immediately when disabled",
+      "mergedAt": "2026-06-06T12:32:56Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1819",
+      "issueTitle": "Disable Usage Feature Inquiry",
+      "issueLabels": [
+        "question"
+      ],
+      "affectedRevision": "98476eff3e898a6dfdcd58699bd323cf8d501c5a",
+      "fixedRevision": "549e6cc0a888d2c06151fe0627ffae16f4a8cca0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1883",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1883,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1883",
+      "title": "fix: guard profile autocomplete inputs against null",
+      "mergedAt": "2026-05-31T14:44:34Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1879",
+      "issueTitle": "[Bug] 编辑规则时应用崩溃",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "892c82a3f527750ea41cbb0b6153e6914908b28b",
+      "fixedRevision": "c83ed209962117563e6c7f02b2dd7d5117d9f2ad",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1873",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1873,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1873",
+      "title": "fix: disable GPU sandbox for elevated Windows startup",
+      "mergedAt": "2026-05-25T12:38:53Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1834",
+      "issueTitle": "[Bug] 无法以管理员身份运行",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "e42adaad560ca585fbb43d90aef9794adce49b8f",
+      "fixedRevision": "3207c1f73e052a45a72b8d6633ca37e14c17ca89",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1872",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1872,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1872",
+      "title": "fix: allow all valid log levels in generated profile",
+      "mergedAt": "2026-05-25T12:29:17Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1869",
+      "issueTitle": "[Bug] 内核的日志等级设置不生效",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1c10aa233330f7c0a133280a073b6e7a333ec3d4",
+      "fixedRevision": "e42adaad560ca585fbb43d90aef9794adce49b8f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1865",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1865,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1865",
+      "title": "fix: prevent window width growing on each restart",
+      "mergedAt": "2026-05-23T16:25:11Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1857",
+      "issueTitle": "[Bug] Windows 10 下, ClashParty  主窗口的 width, height 每次退出时, 都自动变大一点儿.",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "eb4adf4cbed1879d50fb9885e5b48b52dc6a8094",
+      "fixedRevision": "1c10aa233330f7c0a133280a073b6e7a333ec3d4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1791",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1791,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1791",
+      "title": "fix: guard deepMerge + syntax behind isOverride",
+      "mergedAt": "2026-04-27T12:30:11Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/781",
+      "issueTitle": "[Bug] DNS nameserver policy 中带特殊符号的域名会被错误解析并添加重复条目",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "176f48c1de5df9cbec9659b9db0499a9508ddd25",
+      "fixedRevision": "14ea267b67e7909e95a1f229aff733a0f10fae4f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1788",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1788,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1788",
+      "title": "fix: use netsh to manage firewall rules for Windows 7 compatibility",
+      "mergedAt": "2026-04-26T08:37:40Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1734",
+      "issueTitle": "[Bug] WIN7下TUN模式失效",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f494ff7d0060b0fd463aed71c99092c30dba023d",
+      "fixedRevision": "9ea9da7d586d2fd5115fc7cfeb42b2825210cb8e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1747",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1747,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1747",
+      "title": "fix: prioritize user delay test URL over proxy group config URL",
+      "mergedAt": "2026-04-07T15:29:51Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1206",
+      "issueTitle": "[Bug] “延迟测试 URL”功能无效",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1c4e048880a3463d80735ac6ca72bccc9d72301b",
+      "fixedRevision": "1b96e07b65c64c4592e0a5ab1bd16e640208ea93",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1736",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1736,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1736",
+      "title": "fix: support multiple hosts values and IPv6 addresses in DNS config",
+      "mergedAt": "2026-04-01T13:58:33Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/492",
+      "issueTitle": "[Bug] hosts配置项中存在以双冒号结尾的ipv6地址即报错",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "93d552870e61cea89bcb6dc2ae0d36b8b5087188",
+      "fixedRevision": "e4110f65c26e6ad9f698a1ca4dcea2e057c3b23d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1719",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1719,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1719",
+      "title": "fix: revert pnpm to 10.27.0 to fix wrappy missing in asar bundle",
+      "mergedAt": "2026-03-30T00:35:43Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1717",
+      "issueTitle": "[Bug] v1.9.4windows版更新后无法启动。回退9.3正常。",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f959801db2180239b30b641ef26478b1c9eece02",
+      "fixedRevision": "f58f78027501e6e952ccf9596ce1aade5b961bb5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1708",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1708,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1708",
+      "title": "fix: improve Node 16 compatibility for Win7 legacy build",
+      "mergedAt": "2026-03-27T14:10:47Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1544",
+      "issueTitle": "[Bug] 更新到1.9.1版本后无法打开",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "7600f82c34e17cd80f3c97013123d3720c538be5",
+      "fixedRevision": "3270e47a7b65d137ac98a6a554688643eb72a493",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1702",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1702,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1702",
+      "title": "fix: correct log cleanup regex to match prefixed filenames",
+      "mergedAt": "2026-03-26T04:25:27Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1691",
+      "issueTitle": "[Bug] 日志保留天数功能失效",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c57741fcc5207e97e459df36285aa140e5452f78",
+      "fixedRevision": "7600f82c34e17cd80f3c97013123d3720c538be5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1668",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1668,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1668",
+      "title": "fix: reset proxy list scroll position to top on page entry",
+      "mergedAt": "2026-03-18T03:31:52Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1656",
+      "issueTitle": "[Bug] 进入代理组界面，代理组列表默认置底而不是置顶",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5d4c0cbfb900c240f464c30a05742596d4537a85",
+      "fixedRevision": "e2fbb2a8ad9b0cde1a3056dd40b37b41a2239798",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1662",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1662,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1662",
+      "title": "Fix #1555: [Bug] 添加新订阅后需重启才能生效",
+      "mergedAt": "2026-03-18T03:12:19Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1555",
+      "issueTitle": "[Bug] 添加新订阅后需重启才能生效",
+      "issueLabels": [
+        "bug",
+        "more info needed"
+      ],
+      "affectedRevision": "34fc4d2d964922019d310882b3335fb93d169c60",
+      "fixedRevision": "5d4c0cbfb900c240f464c30a05742596d4537a85",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1652",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1652,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1652",
+      "title": "fix: use Virtuoso followOutput and always update logs state",
+      "mergedAt": "2026-03-09T14:44:27Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1646",
+      "issueTitle": "[Bug] 进入日志界面，日志滚动有延迟",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "b9a7e04eee659e4321c513ec6fe845ffb31a0df8",
+      "fixedRevision": "34fc4d2d964922019d310882b3335fb93d169c60",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1651",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1651,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1651",
+      "title": "fix: destroy floating window instead of close",
+      "mergedAt": "2026-03-09T14:17:54Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1643",
+      "issueTitle": "[Bug] 悬浮窗无法关闭",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1a52bff8af5a58e84e288d69d18372a6e76f95eb",
+      "fixedRevision": "b9a7e04eee659e4321c513ec6fe845ffb31a0df8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1650",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1650,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1650",
+      "title": "fix: disable compression for subscription requests to prevent ZIP response",
+      "mergedAt": "2026-03-09T14:17:25Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1645",
+      "issueTitle": "[Bug] 某些机场在有Accept-Encoding在请求头中时会返回一个压缩包导致配置导入失败",
+      "issueLabels": [
+        "bug",
+        "more info needed"
+      ],
+      "affectedRevision": "4fd7dec4db8b5cf18f16b742f8108348405ff14b",
+      "fixedRevision": "1a52bff8af5a58e84e288d69d18372a6e76f95eb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1642",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1642,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1642",
+      "title": "feat: add download progress and sha256 integrity verification for updates",
+      "mergedAt": "2026-03-07T06:50:16Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1640",
+      "issueTitle": "[Bug] 更新到1.9.2无法启动",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f5cff160f293e099991a9874a44c36661f83f863",
+      "fixedRevision": "9ddb0f15ff9de47f16420cc89789b0b6831dc0ba",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1639",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1639,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1639",
+      "title": "fix: remove download timeout limit for auto updater",
+      "mergedAt": "2026-03-06T06:05:43Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1638",
+      "issueTitle": "[Feature] 下载更新时的超时时间修改",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "46f03897704322202748afb4c54f302d81e4673b",
+      "fixedRevision": "f5cff160f293e099991a9874a44c36661f83f863",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1627",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1627,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1627",
+      "title": "fix: freeze log display when auto-scroll is disabled",
+      "mergedAt": "2026-03-01T15:37:03Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1038",
+      "issueTitle": "[Bug] 开debug的时候，取消自动滚动不起作用",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "31bec33064afa774816738c08389526ee94200e6",
+      "fixedRevision": "25b20250a19efdddc9dead6b53a50046e055351d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1626",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1626,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1626",
+      "title": "fix: auto-refresh relative time on profiles page",
+      "mergedAt": "2026-03-01T14:50:47Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1616",
+      "issueTitle": "[Bug] 订阅的上次更新时间显示更新不及时，需要手动点击才更新",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9bbb495dae9e5e3d87aa8cda28543dd1d3595e18",
+      "fixedRevision": "31bec33064afa774816738c08389526ee94200e6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1618",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1618,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1618",
+      "title": "fix: guard against undefined proxy in group.all filter",
+      "mergedAt": "2026-02-25T11:21:39Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1592",
+      "issueTitle": "TypeError: Cannot read properties of undefined (reading 'name') in Clash Party v1.9.1 on Windows 11",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "33a6e4517e2f9f61312a808e8fa11163cc1a93a7",
+      "fixedRevision": "c35d150157526af2697ea7d00c65ae1660335217",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1613",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1613,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1613",
+      "title": "fix: use https as default delay test URL",
+      "mergedAt": "2026-02-18T05:00:52Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1611",
+      "issueTitle": "[Feature] 可关闭延迟测试URL强制覆写",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "7c46a0e4fa6f40424c3248a4a0ebb2616528b1a5",
+      "fixedRevision": "a692dc9ead4e02e2205d3e0ddea638a93b70fe28",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1588",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1588,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1588",
+      "title": "feat: Improve backup config import handling",
+      "mergedAt": "2026-01-31T11:17:21Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1578",
+      "issueTitle": "[Bug] 导入本地备份部分GUI设置未同步",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "842e7f1002d619f51ea5e457a4943f13c3f69e39",
+      "fixedRevision": "8e6bfb0bd1af29e2b84f85cf7269bc628c7e6f93",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1571",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1571,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1571",
+      "title": "fix: unmaximize save",
+      "mergedAt": "2026-01-22T05:57:32Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1569",
+      "issueTitle": "[Bug] 重启电脑后软件无法记忆窗口大小",
+      "issueLabels": [],
+      "affectedRevision": "197c9d3af88bcf1bbb003aabb815ce0595ee8375",
+      "fixedRevision": "767cdfeef3643984c5ae5a5ff75bcb3340086b18",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "clash-party-1428",
+      "repository": "https://github.com/mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "pullRequest": 1428,
+      "pullRequestUrl": "https://github.com/mihomo-party-org/clash-party/pull/1428",
+      "title": "fix: ensure all default config fields are present in config.yaml",
+      "mergedAt": "2025-12-07T05:53:06Z",
+      "issueUrl": "https://github.com/mihomo-party-org/clash-party/issues/1308",
+      "issueTitle": "[Bug] 设置面板几乎全部为空",
+      "issueLabels": [
+        "bug",
+        "more info needed"
+      ],
+      "affectedRevision": "508d7d63c96ba4ae2c01ac2da3c02706dbd1ff6d",
+      "fixedRevision": "392285058e1c502d67b875b49a667ee1e81267dc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1478",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1478,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1478",
+      "title": "fix: align preview layout store key",
+      "mergedAt": "2026-03-23T10:38:43Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1458",
+      "issueTitle": "Inconsistent previewlayout key in electron-store schema",
+      "issueLabels": [],
+      "affectedRevision": "826f22f5b34316d88c6146d03d60c4ec4082ed5f",
+      "fixedRevision": "9f580e12e3d9c5b10b0e2a1af64428ff4493ffa2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1474",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1474,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1474",
+      "title": "Replaced the outdated electron-devtools-assembler with electron-devtools-installer",
+      "mergedAt": "2026-02-28T11:45:52Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1226",
+      "issueTitle": "Fix the `vue-devtools` extension installation",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "affectedRevision": "91530d16a925904092b4b95eff3f7ec8f4bf78ad",
+      "fixedRevision": "826f22f5b34316d88c6146d03d60c4ec4082ed5f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1454",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1454,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1454",
+      "title": "fix: disable fullscreen on F while typing (#1441)",
+      "mergedAt": "2025-12-16T09:38:06Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1441",
+      "issueTitle": "Typing 'F' in a text field attempts to full screen the page",
+      "issueLabels": [],
+      "affectedRevision": "48a6013c06c714fbacdfba9c3263f7622e672f75",
+      "fixedRevision": "bf1993b5677523a428d7ed190d3a8580f17c523f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1112",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1112,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1112",
+      "title": "Fixes issue #1111: Screenshot location input remains white in dark mode In Settings Dialog",
+      "mergedAt": "2023-10-06T08:22:44Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1111",
+      "issueTitle": "Screenshot location input remains white in dark mode In Settings",
+      "issueLabels": [],
+      "affectedRevision": "c14509d889f6e791fccbfd76dc392b65088aa88d",
+      "fixedRevision": "f33bd5a99b16d63f9d167d1fac90beb2e879defc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1396",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1396,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1396",
+      "title": "Fix/url naviagtion not working",
+      "mergedAt": "2025-07-26T07:09:23Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1395",
+      "issueTitle": "URL search bar broken, Unable to navigate",
+      "issueLabels": [],
+      "affectedRevision": "2df57abf43941ee51807d0d239fe0ec3171ad536",
+      "fixedRevision": "29c3cd3f08b3ba9fea47642ef6324d9b1d59c5f4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-179",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 179,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/179",
+      "title": "Fix app automatically navigating to iframe URL",
+      "mergedAt": "2020-06-10T03:12:31Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/164",
+      "issueTitle": "App automatically navigates to iframe URL if lazy loaded",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3542868b2d8bc57fe93f46c2e868200083adc863",
+      "fixedRevision": "bcd8fecf930297ea630438e8dccdd80ddb57abcd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1340",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1340,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1340",
+      "title": "fix: Fix restricted device size to enable phones landscape",
+      "mergedAt": "2024-12-14T10:29:41Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1210",
+      "issueTitle": "When rotating to landscape, update the aspect ratio of the location on the main screen for some phone targets",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3cf60a0e3c763581fb8240ddb4db8e7feb22f47f",
+      "fixedRevision": "f56f94d23a9d86b96542385380b00573858667bc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1307",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1307,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1307",
+      "title": "Fix #1306 - Update address bar on clicking a link",
+      "mergedAt": "2024-09-18T12:17:45Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1306",
+      "issueTitle": "[Bug] URL Not Updating When Navigating Between Pages",
+      "issueLabels": [],
+      "affectedRevision": "6e7c23a11436172234f72bf94386f09f485b60a8",
+      "fixedRevision": "508fd7372ae5e50aa427b6e5b6920b7d18054ece",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1295",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1295,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1295",
+      "title": "Fixes #1184",
+      "mergedAt": "2024-09-09T04:34:08Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/837",
+      "issueTitle": "App calls focus each page refresh ",
+      "issueLabels": [],
+      "affectedRevision": "0539673a334d963bbab2febaa8d801d4876b53ea",
+      "fixedRevision": "2e5273d66f3922a734ba9cd0785f1d73817c09e7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1247",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1247,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1247",
+      "title": "Extension deep link bug fix",
+      "mergedAt": "2024-06-07T07:40:50Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1246",
+      "issueTitle": "Bug Report for \"Responsively Helper\" Chrome Extension",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "98c456de7dba5b6769eebadd473fec735bdb4f13",
+      "fixedRevision": "f3fcc67a124ed49e275472f7ae5508f80c1fd881",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1187",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1187,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1187",
+      "title": "fix: show ctrl as mod button in shortcut modal for windows devices",
+      "mergedAt": "2024-01-22T09:32:10Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/1185",
+      "issueTitle": "Add ctrl key icons in shortcuts window",
+      "issueLabels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "affectedRevision": "47f982775c0dfaa9ada0de024ab92c0269cb3aca",
+      "fixedRevision": "ba4dd5e31416e2b224daab096fe1a205c5f58b3a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "responsively-app-1188",
+      "repository": "https://github.com/responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "pullRequest": 1188,
+      "pullRequestUrl": "https://github.com/responsively-org/responsively-app/pull/1188",
+      "title": "fix: lock screenshot if screenshot capturing already in progress",
+      "mergedAt": "2024-01-22T09:33:47Z",
+      "issueUrl": "https://github.com/responsively-org/responsively-app/issues/984",
+      "issueTitle": "Lock the screenshot generation logic, so that only one screenshot is running per device at a given moment. ",
+      "issueLabels": [
+        "help wanted"
+      ],
+      "affectedRevision": "ba4dd5e31416e2b224daab096fe1a205c5f58b3a",
+      "fixedRevision": "e9eb4e733b081e25d898a5a981e77f228806f674",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3697",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3697,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3697",
+      "title": "fix notarize script macos",
+      "mergedAt": "2025-05-23T00:17:14Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/3635",
+      "issueTitle": "Issue with code signing \"code has no resources but signature indicates they must be present\"",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "86b71c37bb1ab7a9e8541112bc76cc06bfd731e6",
+      "fixedRevision": "0c83f5faa4ba503bdfa6f75e3bc273560f938ccd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3665",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3665,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3665",
+      "title": "fix: allow compilation with npm 10.9.0",
+      "mergedAt": "2024-12-18T07:49:18Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/3648",
+      "issueTitle": "Can't get it working with npm 10.9.0",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5f0a751a60d30d1ed191591f9dc0d6026407c81f",
+      "fixedRevision": "f62a689658ee1128c0dbff4fccdeb8cd4e3f3a91",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3370",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3370,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3370",
+      "title": "fix: set main process.type to \"browser\" in production",
+      "mergedAt": "2023-01-04T02:01:21Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/3391",
+      "issueTitle": "electron-devtools-installer doesn't work with packed app (prod)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "caaace238bc2a5ca4425bdd649fb6cac2508a897",
+      "fixedRevision": "7b74898774685b21c082ce089521a41b9e76d762",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3328",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3328,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3328",
+      "title": "fix: enable sandboxing",
+      "mergedAt": "2022-09-29T20:17:10Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/3324",
+      "issueTitle": "Why was sandbox disabled for renderer in electron v20?",
+      "issueLabels": [
+        "question"
+      ],
+      "affectedRevision": "7dabac9b8a1776f202ce5ecb9104b33735b59934",
+      "fixedRevision": "0450601a481a9da865dd91998f8f1b8756cd2e10",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3308",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3308,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3308",
+      "title": "add support of SVG as Component",
+      "mergedAt": "2022-09-06T15:17:30Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/3193",
+      "issueTitle": "Unable to load svgs as react components",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "a0d0afa70940be27e5f7a6f555f03e7ecbc1e459",
+      "fixedRevision": "c07c2ef891851a181ed77fe750beb1b81aedffc8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3327",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3327,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3327",
+      "title": "fix: allow absolute renderer imports in Jest",
+      "mergedAt": "2022-09-29T20:23:01Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/3326",
+      "issueTitle": "Can't use absolute module names in Jest",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "0450601a481a9da865dd91998f8f1b8756cd2e10",
+      "fixedRevision": "e933be334c03f8bfb5acbb55f2d25f0d964e7321",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3169",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3169,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3169",
+      "title": "Fix: vscode debugging (#428)",
+      "mergedAt": "2022-06-23T22:45:13Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/428",
+      "issueTitle": "Question: Debugging Main/Renderer Processes",
+      "issueLabels": [
+        "enhancement",
+        "question",
+        "doc",
+        "discussion"
+      ],
+      "affectedRevision": "31e194ba55e3345e444f6783dc21db9a7af02c04",
+      "fixedRevision": "b32c5627fc0c2cac87b4c92384e3af7d965731ca",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "electron-react-boilerplate-3165",
+      "repository": "https://github.com/electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "pullRequest": 3165,
+      "pullRequestUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/pull/3165",
+      "title": "Fix eslint ignoring the .erb directory by default",
+      "mergedAt": "2022-03-15T12:06:28Z",
+      "issueUrl": "https://github.com/electron-react-boilerplate/electron-react-boilerplate/issues/3140",
+      "issueTitle": "Files in the `.erb` directory don't seem to be linted",
+      "issueLabels": [
+        "bug",
+        "waiting-for-response"
+      ],
+      "affectedRevision": "3443e6694e85dd4f8712b338b70faf8b02049b2e",
+      "fixedRevision": "7741f6c0a8fc053c256a5b58b2928054bbda2381",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-617",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 617,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/617",
+      "title": "Harden macOS system-proxy service resolution to prevent `apiInvoke` toggle failures",
+      "mergedAt": "2026-05-17T19:13:55Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/616",
+      "issueTitle": "macOS 下无法打开系统代理",
+      "issueLabels": [
+        "Bug",
+        "Help Wanted（请求大佬帮助）",
+        "known issues",
+        "OS: MacOS",
+        "Waiting for a reply/降级保留issue/inactive"
+      ],
+      "affectedRevision": "93a956b5e9dbc2ab685ccba521e806f5cb3b962a",
+      "fixedRevision": "77c55cafbbc5bc27a6be93ca0b2d210c5e56a729",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-645",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 645,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/645",
+      "title": "fix: add proper error code for proxy timeout and handle missing e.code in error template",
+      "mergedAt": "2026-06-28T14:14:47Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/638",
+      "issueTitle": "2.0.2莫名无法加速、重装无效，退到2.0.1就恢复了。",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "256f127ea6f5b8e82af7fdd38d175af4d0024543",
+      "fixedRevision": "65e87534e2139fc3b79992d3dd2bf3e2d5a7a615",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-593",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 593,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/593",
+      "title": "fix: install flatpak tooling on Ubuntu CI runners to fix `spawn flatpak ENOENT`",
+      "mergedAt": "2026-04-13T10:15:01Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/453",
+      "issueTitle": "【非glibc的linux】能发布一个真正通用的版本吗",
+      "issueLabels": [
+        "Help Wanted（请求大佬帮助）",
+        "Feature Request",
+        "OS: Linux",
+        "Waiting for a reply/降级保留issue/inactive",
+        "Todo"
+      ],
+      "affectedRevision": "f69b9c9408e2f2219375d27c419c74190d31437f",
+      "fixedRevision": "f47fc12c9d61d405cdf780bbc27d0fbab26378a1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-589",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 589,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/589",
+      "title": "fix(update): 更改获取GitHub的更新逻辑",
+      "mergedAt": "2026-04-11T18:07:00Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/579",
+      "issueTitle": "已是最新预发布版本但仍提示更新",
+      "issueLabels": [
+        "Bug",
+        "known issues",
+        "v2.0.2"
+      ],
+      "affectedRevision": "405910d3085082580fce21c93ccbbe2b8655d2fa",
+      "fixedRevision": "0a2e80dbaf90fbeef0eb2058d13348e1013fd9e7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-534",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 534,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/534",
+      "title": "通过缓存机制修复 GitHub star 徽章速率限制错误",
+      "mergedAt": "2025-11-15T15:18:24Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/533",
+      "issueTitle": "右下角Github star寄了",
+      "issueLabels": [
+        "Bug",
+        "Style Issue",
+        "v2.0.2"
+      ],
+      "affectedRevision": "44a649c9b10111f61f33211af46668bdb42b9a58",
+      "fixedRevision": "c2c102795b6bfc80e667ef367d7cf25abc0a1e29",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-448",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 448,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/448",
+      "title": "optimize: linux允许隐藏窗口了，前提是先设置好快捷键",
+      "mergedAt": "2025-02-10T12:01:09Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/259",
+      "issueTitle": "建议打开后任务栏图标不要显示，后台安静的运行即可（Manjaro 系统，Gnome 45.2，图标没法隐藏）",
+      "issueLabels": [
+        "Feature Request",
+        "OS: Linux",
+        "Waiting for a reply/降级保留issue/inactive",
+        "OS: Manjaro",
+        "v2.0.0",
+        "Todo"
+      ],
+      "affectedRevision": "3eb31c26c717c649006da8e4ad50bee4dc33c17c",
+      "fixedRevision": "a4079e1f1119bf799251343794497e54f051888a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-434",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 434,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/434",
+      "title": "bugfix: 多进程导致日志记录异常的问题修复",
+      "mergedAt": "2025-01-13T08:44:57Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/433",
+      "issueTitle": "备份日志文件后，三个日志文件中，只有2个重新生成，其中1个文件未重新生成，打开它提示文件不存在",
+      "issueLabels": [
+        "Bug",
+        "v2.0.0"
+      ],
+      "affectedRevision": "80e3f9885c4077e3f0220c7f7c29dbcc4c543610",
+      "fixedRevision": "8a96850e4274f777baad744a2618c091a49db8ae",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-415",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 415,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/415",
+      "title": "bugfix: 修复缺少 `vcruntime` 导致导入 `napi-rs` 编译的原生模块失败的问题",
+      "mergedAt": "2024-12-09T17:27:11Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/409",
+      "issueTitle": "【请求帮助】【win11 Arm 24H2】Process Uncaught Exception: Error: The specified module could not be found.",
+      "issueLabels": [
+        "Bug",
+        "Help Wanted（请求大佬帮助）",
+        "OS: Windows",
+        "v2.0.0"
+      ],
+      "affectedRevision": "e30534cde33b3e1a38d0fcb72c05cfc184cadde2",
+      "fixedRevision": "4daeb26db730a062732de758400a2674ba77dede",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-406",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 406,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/406",
+      "title": "bugfix: try fix native module load failded",
+      "mergedAt": "2024-12-03T02:59:05Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/402",
+      "issueTitle": "【测试ARM64】ARM64测试版已发布，欢迎参与测试",
+      "issueLabels": [
+        "v2.0.0",
+        "Test"
+      ],
+      "affectedRevision": "4a7c44589417a738d9399d51dbb90b9dfffc1a4c",
+      "fixedRevision": "2bcf865dd2086ce23c22e8d35ae0be43de1dc238",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-377",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 377,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/377",
+      "title": "bugfix: Windows操作系统，开着DS应用重启电脑后无法上网的问题修复",
+      "mergedAt": "2024-10-20T14:47:06Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/109",
+      "issueTitle": "Windows操作系统，开着DS应用重启电脑后无法上网的问题说明（原因：系统代理未关闭，但重启后DS代理服务未启动）",
+      "issueLabels": [
+        "Bug",
+        "重要提示（用户必看）",
+        "v1.8.9"
+      ],
+      "affectedRevision": "c92038be621519e12fec135fbe1e4151efd27154",
+      "fixedRevision": "113fd100bd986f2dad8e69da9041caaa14760f2b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-375",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 375,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/375",
+      "title": "feature: 新增兼容程序，在遇到部分特定异常时，通过自动调整参数达到规避异常的目的",
+      "mergedAt": "2024-10-16T09:32:55Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/337",
+      "issueTitle": "开启代理后，websocket无法访问",
+      "issueLabels": [
+        "Bug",
+        "Help Wanted（请求大佬帮助）",
+        "v1.8.7"
+      ],
+      "affectedRevision": "5901a2e5d1614021e33d7d537e4560411d618e8f",
+      "fixedRevision": "2218e808dd11a01e533f02264e7fc24c2b15f5ae",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-333",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 333,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/333",
+      "title": "optimize: DNS获取到的IP，如果测速未通过，则不使用该IP，直接使用域名发起请求。",
+      "mergedAt": "2024-08-20T08:10:06Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/308",
+      "issueTitle": "测速不通过的IP，不应该发起请求。",
+      "issueLabels": [
+        "Bug",
+        "v1.8.3"
+      ],
+      "affectedRevision": "05b45e1bd66185b95f630a7ef6d30cf10d97707e",
+      "fixedRevision": "25fe1852f8459b08111a5227f67730d205b9e709",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-289",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 289,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/289",
+      "title": "bugfix: 调整github油猴脚本的拦截配置，修复在先访问其他页面（如：issue、PR页面），再通过tab切换到code页面时，由于页面是局部刷新，导致油猴脚本未加载的问题。",
+      "mergedAt": "2024-04-08T02:39:12Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/288",
+      "issueTitle": "油猴脚本，在部分情况下不生效的问题",
+      "issueLabels": [
+        "Config Issue",
+        "v1.8.0"
+      ],
+      "affectedRevision": "43c7ac81be5c9abb69eb9bb97420be1e27e85628",
+      "fixedRevision": "6f45f484a2b6b45cd43b1fc91e2c66ae5ad05e50",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dev-sidecar-284",
+      "repository": "https://github.com/docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "pullRequest": 284,
+      "pullRequestUrl": "https://github.com/docmirror/dev-sidecar/pull/284",
+      "title": "bugfix: 解析IPv6时，hostname和port有误的问题修复。",
+      "mergedAt": "2024-03-29T03:46:10Z",
+      "issueUrl": "https://github.com/docmirror/dev-sidecar/issues/217",
+      "issueTitle": "[Bug]系统代理功能，不能正确识别IPv6网址",
+      "issueLabels": [
+        "Bug",
+        "v1.8.0"
+      ],
+      "affectedRevision": "4c7be0dc71f0c23330a5085e5ca6d5b7ab4046cf",
+      "fixedRevision": "d69c25de2659ba5e357e01ab9672190334062ca7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22438",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22438,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22438",
+      "title": "[Fixed] Repository list scrolling gets stuck over tall groups",
+      "mergedAt": "2026-06-30T21:28:58Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22387",
+      "issueTitle": "Version 3.6.0 (x64): Repository list - After updating to 3.6.0 the \"scrolling\" occasionally gets stuck",
+      "issueLabels": [
+        "bug",
+        "help wanted",
+        "priority-2"
+      ],
+      "affectedRevision": "1ca446e8f8937e92de7b23401941e86e787f42c9",
+      "fixedRevision": "82ad6c1f421511f0d9276cdfbaaeb9e6b6f19328",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22443",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22443,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22443",
+      "title": "Store Copilot SDK sessions in memory",
+      "mergedAt": "2026-07-01T17:57:51Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22408",
+      "issueTitle": "Version 3.6.1 (x64): Generating Commit Message via Copilot creates empty session in Chat Pane in Visual Studio Code",
+      "issueLabels": [
+        "bug",
+        "priority-3"
+      ],
+      "affectedRevision": "a6f64b34ace57107964408eebbea5773cb58785e",
+      "fixedRevision": "904549e1c6262578cc8069827d2d816a694c887b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22474",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22474,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22474",
+      "title": "Fix missing worktree fallback",
+      "mergedAt": "2026-07-07T08:15:46Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22473",
+      "issueTitle": "Repository shown as missing when its worktree directory is removed, instead of falling back to the main worktree",
+      "issueLabels": [
+        "bug",
+        "priority-2"
+      ],
+      "affectedRevision": "5ca92e44ab199c2ce1481be4b51dd77dbcd2f9b9",
+      "fixedRevision": "edbe586ab0a8b80e419a970b70aae96c4fae3190",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-21446",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 21446,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/21446",
+      "title": "Clarify EOL conversion warning",
+      "mergedAt": "2026-06-30T20:59:26Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/3841",
+      "issueTitle": "\"Warning: line endings have changed from 'LF' to 'CRLF'.\" when files have LF line endings on Windows",
+      "issueLabels": [
+        "investigation-needed"
+      ],
+      "affectedRevision": "7814a05eadee8eeb33448bbabce5299e890807ed",
+      "fixedRevision": "1ca446e8f8937e92de7b23401941e86e787f42c9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22432",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22432,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22432",
+      "title": "Ignore middle-button diff gutter selection",
+      "mergedAt": "2026-06-29T15:11:18Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22393",
+      "issueTitle": "Middle button click selects/unselects hunk",
+      "issueLabels": [
+        "bug",
+        "priority-3"
+      ],
+      "affectedRevision": "cbafa82e1e3d1077730bb853d608b4568901086d",
+      "fixedRevision": "099a5395cbc455d673139db1a058effbcee0c03b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22410",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22410,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22410",
+      "title": "Disable session store for Copilot requests",
+      "mergedAt": "2026-06-29T07:33:04Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22408",
+      "issueTitle": "Version 3.6.1 (x64): Generating Commit Message via Copilot creates empty session in Chat Pane in Visual Studio Code",
+      "issueLabels": [
+        "bug",
+        "priority-3"
+      ],
+      "affectedRevision": "1859e2226935059abac8544e6ec80ce9504d2ab7",
+      "fixedRevision": "140d0bc4537478c3c29c50275d82ace7a3645687",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22379",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22379,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22379",
+      "title": "fix(license-overrides.ts): add missing linuxmusl copilot platform",
+      "mergedAt": "2026-06-25T07:19:05Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22377",
+      "issueTitle": "build.ts: Missing copilot-cli package variant",
+      "issueLabels": [
+        "bug",
+        "help wanted"
+      ],
+      "affectedRevision": "42f946511447438917cdf01449022a4e73b9a604",
+      "fixedRevision": "60a43d9e2bf110cb20960196ea0d551011e9bddd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22391",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22391,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22391",
+      "title": "Hard code copilot picker popover heights for now",
+      "mergedAt": "2026-06-25T10:58:39Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22384",
+      "issueTitle": "Model picker popover does not shrink to fit contents and is clipped at minimum window size",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "60a43d9e2bf110cb20960196ea0d551011e9bddd",
+      "fixedRevision": "f56ab450c95def3898dbe8c857b65b132811dd41",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22364",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22364,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22364",
+      "title": "Fix worktree list sync and toolbar foldout width issues",
+      "mergedAt": "2026-06-22T17:37:24Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22335",
+      "issueTitle": "UI state not updated when renaming or deleting worktrees",
+      "issueLabels": [
+        "bug",
+        "priority-2"
+      ],
+      "affectedRevision": "28359facf6d8e2e9009f87a5eb2b0e62b5f14f3e",
+      "fixedRevision": "871fea67a7ca28672231a9f964e287965e363d64",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22363",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22363,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22363",
+      "title": "Render dialog error as a child of dialog",
+      "mergedAt": "2026-06-22T11:29:58Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22362",
+      "issueTitle": "[UI][Options][Git] Alert 'invalid name...'",
+      "issueLabels": [
+        "bug",
+        "priority-3"
+      ],
+      "affectedRevision": "4ea7d965e4527daff7e016ca81b46312e8fb0aac",
+      "fixedRevision": "9959a14688fed5a97cf5a7f7a9789403a6dda322",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22348",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22348,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22348",
+      "title": "Recover conflict dialog from invalid states instead of freezing",
+      "mergedAt": "2026-06-18T19:31:38Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22343",
+      "issueTitle": "Resolve conflicts before merge is broken and loads forever",
+      "issueLabels": [
+        "bug",
+        "priority-2"
+      ],
+      "affectedRevision": "2e462ec128b546765b073966e32b99d160fee477",
+      "fixedRevision": "585d0231176d5599a5809ca3e94f3154e1760a15",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22186",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22186,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22186",
+      "title": "Fix launching custom shells",
+      "mergedAt": "2026-05-26T09:05:38Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22165",
+      "issueTitle": "Custom Editor argument interpolation appends escaping backslashes to %TARGET_PATH% on Windows",
+      "issueLabels": [
+        "bug",
+        "windows",
+        "integrations",
+        "priority-2"
+      ],
+      "affectedRevision": "c8f4f9cd577f4eb15c2dd75379d9f3f3c4d60e78",
+      "fixedRevision": "2963b8f407861131bf25dc37d04f64246a4c1659",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22228",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22228,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22228",
+      "title": "Fix accessibility regression from react-virtualized 9.22.6 upgrade",
+      "mergedAt": "2026-06-01T16:07:49Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22203",
+      "issueTitle": "Accessibility issue started to happen suddenly.",
+      "issueLabels": [],
+      "affectedRevision": "340c806429f2004578156a3e360104ad516f09e6",
+      "fixedRevision": "a22c2785f47440d261c03a0f0da1301f7a66cbfc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "desktop-22180",
+      "repository": "https://github.com/desktop/desktop",
+      "license": "MIT",
+      "pullRequest": 22180,
+      "pullRequestUrl": "https://github.com/desktop/desktop/pull/22180",
+      "title": "Use tracked patterns for Git LFS detection",
+      "mergedAt": "2026-06-03T12:04:37Z",
+      "issueUrl": "https://github.com/desktop/desktop/issues/22181",
+      "issueTitle": "Non-LFS Git filters trigger Git LFS initialization prompt",
+      "issueLabels": [
+        "bug",
+        "help wanted"
+      ],
+      "affectedRevision": "f23bf9452b47f99d71a930eafe566cd4ff5c34c7",
+      "fixedRevision": "aec59e90b3abce982eadf16084a52a951f24df10",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17693",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17693,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17693",
+      "title": "fix: sync telemetry logger enable states",
+      "mergedAt": "2026-07-22T13:00:12Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17592",
+      "issueTitle": "TelemetryLogger.isUsageEnabled/isErrorsEnabled hardcoded to true, ignoring telemetry settings",
+      "issueLabels": [
+        "bug",
+        "plug-in system"
+      ],
+      "affectedRevision": "620c94a47abfdd00b63c73ec645dd3124ecd891f",
+      "fixedRevision": "4054d107c43b29999cffa353ec64cfef156cf714",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17661",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17661,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17661",
+      "title": "feat(ai-chat): enhance command parsing and integrate PromptService for command disambiguation",
+      "mergedAt": "2026-07-17T13:12:30Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17659",
+      "issueTitle": "No possible to add two skills via chat",
+      "issueLabels": [
+        "bug",
+        "theia-ai"
+      ],
+      "affectedRevision": "1321fbca9addb502017a04359f6850b854aa7e3c",
+      "fixedRevision": "3595b053a48a1a4c7171aea0361a25f782140af9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17654",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17654,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17654",
+      "title": "fix(plugin-ext): match custom editor filenamePattern against full path",
+      "mergedAt": "2026-07-16T15:22:13Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/16492",
+      "issueTitle": "vscode.window.showTextDocument doesn't open built-in text editor when a custom editor is registered for document type",
+      "issueLabels": [
+        "bug",
+        "editor",
+        "vscode"
+      ],
+      "affectedRevision": "2af4e94277aca6b7c6facf43e7cdc75e5b53b1f1",
+      "fixedRevision": "9ecf480caa3af5c4f78af906654a88948f477b34",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17734",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17734,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17734",
+      "title": "fix(vsx-registry): deploy Open VSX extensions under the versioned id",
+      "mergedAt": "2026-07-13T10:45:29Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17733",
+      "issueTitle": "Open VSX installs use a `name-version` directory but `name@version` key, causing ENOENT",
+      "issueLabels": [],
+      "affectedRevision": "dfa556c0ce15da8496f5c9c2ad913bfc722d3f45",
+      "fixedRevision": "49bbde40df24fcc1ad846743aff268253d395224",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17749",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17749,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17749",
+      "title": "fix(core): always show the bottom-panel toggle",
+      "mergedAt": "2026-07-13T09:56:58Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17679",
+      "issueTitle": "Bottom-panel toggle is not always shown",
+      "issueLabels": [],
+      "affectedRevision": "9f1d579e8c7c9c40cce7942aa4c8c78ad2874495",
+      "fixedRevision": "786e6fec8aa7be6b0923f21e98d4ecc19f1438cd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17778",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17778,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17778",
+      "title": "Fix color list.activeSelectionBackground in light theme",
+      "mergedAt": "2026-07-13T09:23:22Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17531",
+      "issueTitle": "Style var(--vscode-list-activeSelectionBackground) not looking good with light theme",
+      "issueLabels": [
+        "bug",
+        "theming",
+        "vscode"
+      ],
+      "affectedRevision": "3351cf1363eb15fad7088cfc9e6857377baf0acc",
+      "fixedRevision": "8273dc7a410c0897a52a910fb9ff6c0482b66207",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17772",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17772,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17772",
+      "title": "fix(plugin-ext): defer plugin view initialization until layout restore completes",
+      "mergedAt": "2026-07-09T09:34:04Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17770",
+      "issueTitle": "Layout restore fails intermittently since 1.71: plugin view containers disposed by removeStaleWidgets during restore (\"view container is disposed\", empty activity bar)",
+      "issueLabels": [],
+      "affectedRevision": "28d45f4284702e106aa784d69bc3d3418243a05a",
+      "fixedRevision": "6f4bc1720636753c6c0f39530473d9df56c365fb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17740",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17740,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17740",
+      "title": "fix(ai-registry): correct search query for MCP \"From registry\" link",
+      "mergedAt": "2026-07-06T13:12:34Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17739",
+      "issueTitle": "MCP \"From registry\" link shows no results in Extensions search",
+      "issueLabels": [
+        "bug",
+        "theia-ai"
+      ],
+      "affectedRevision": "f24bc8b12e11ee4b054527565df3648c363b7f86",
+      "fixedRevision": "a3326786bf47e6e12172815eba3578ca4234bb23",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17736",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17736,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17736",
+      "title": "fix(ai-registry): route registry fetch through the backend",
+      "mergedAt": "2026-06-30T11:49:42Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17735",
+      "issueTitle": "AI registry fetch logs CORS errors for ai.open-vsx.org on startup (should route through backend)",
+      "issueLabels": [],
+      "affectedRevision": "47b5799e2ede375535a3e1861a62fb7e41f5af5f",
+      "fixedRevision": "9d728ba1787d801574057a63af232b8c4b54b181",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17738",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17738,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17738",
+      "title": "fix(vsx-registry): render README for installed extensions",
+      "mergedAt": "2026-06-30T11:18:13Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17737",
+      "issueTitle": "[vsx-registry] README not shown for installed extensions (1.73 regression)",
+      "issueLabels": [],
+      "affectedRevision": "52eb4bc6acea44a17a56cb51ce4e2980abc707c6",
+      "fixedRevision": "d6be5643128e289b1d3f11d82bdb677dfe35257a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17744",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17744,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17744",
+      "title": "fix(ai-core): opt-in custom-agent migration",
+      "mergedAt": "2026-07-01T09:44:49Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17743",
+      "issueTitle": "Custom-agent migration runs silently and produces unexpected workspace changes",
+      "issueLabels": [
+        "bug",
+        "theia-ai"
+      ],
+      "affectedRevision": "afc1eefc56e9b67b67e13f4d71b35162d5f126ea",
+      "fixedRevision": "04cb275b0eb41688cdf025c43555938fea5bc1ef",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17683",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17683,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17683",
+      "title": "fix: don't take dead keys in key mappings for glyphs",
+      "mergedAt": "2026-06-30T18:44:23Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17677",
+      "issueTitle": "Wrong keybinding for Settings (and more) on Mac platform",
+      "issueLabels": [
+        "keybindings",
+        "OS/Mac"
+      ],
+      "affectedRevision": "d541c079c8f3dc4f4e41b0a8db6ccc3ad0813c03",
+      "fixedRevision": "afc1eefc56e9b67b67e13f4d71b35162d5f126ea",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17730",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17730,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17730",
+      "title": "fix(core): always resolve the logger promise",
+      "mergedAt": "2026-06-30T17:31:36Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17729",
+      "issueTitle": "Logger hangs on disabled log level",
+      "issueLabels": [],
+      "affectedRevision": "9d728ba1787d801574057a63af232b8c4b54b181",
+      "fixedRevision": "d541c079c8f3dc4f4e41b0a8db6ccc3ad0813c03",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17665",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17665,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17665",
+      "title": "fix(filesystem): fix file dialog location input navigation",
+      "mergedAt": "2026-06-30T11:23:48Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17664",
+      "issueTitle": "File dialog: editing the location path and pressing Enter does not navigate to a previously visited folder",
+      "issueLabels": [
+        "bug",
+        "file dialog",
+        "filesystem"
+      ],
+      "affectedRevision": "d6be5643128e289b1d3f11d82bdb677dfe35257a",
+      "fixedRevision": "47b5799e2ede375535a3e1861a62fb7e41f5af5f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17630",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17630,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17630",
+      "title": "fix(filesystem): apply files.watcherExclude to all watchers",
+      "mergedAt": "2026-06-25T09:56:55Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/10794",
+      "issueTitle": "file.watcherExclude preference doesn't prevent watcher from being created",
+      "issueLabels": [
+        "file-watchers"
+      ],
+      "affectedRevision": "35ec9371b3e3ff73c51ab00ae58a38ca0cf7119b",
+      "fixedRevision": "a7642e2503de07df1f5cd8e129f0df1bdabbf22f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17712",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17712,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17712",
+      "title": "fix(ai-mcp): preserve cursor when editing MCP server fields",
+      "mergedAt": "2026-06-25T09:17:31Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17414",
+      "issueTitle": "When configuring an MCP server in the \"Edit MCP Server\" popup, the cursor always jumps to the end of the text field",
+      "issueLabels": [
+        "bug",
+        "theia-ai"
+      ],
+      "affectedRevision": "dcc9439cb1fad38f8e6e4ddad85dfe03cb6fff29",
+      "fixedRevision": "aadced964bf400c0afe8fb5872ce189de3302b99",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17633",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17633,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17633",
+      "title": "fix(plugin-ext): skip plugin watches rooted at an ancestor of the workspace",
+      "mergedAt": "2026-06-25T08:14:16Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17632",
+      "issueTitle": "Watcher rooted at the parent of the workspace folder causes a recursive crawl of sibling trees (inotify exhaustion)",
+      "issueLabels": [
+        "bug",
+        "plug-in system",
+        "file-watchers"
+      ],
+      "affectedRevision": "2f7639386d0b7da3cf9989a58690d13a54e99f70",
+      "fixedRevision": "a49f01380946d08016daca275e0a931266708564",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17696",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17696,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17696",
+      "title": "fix: incorrect colour IDs in MonacoQuickInputService",
+      "mergedAt": "2026-06-23T18:08:00Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17695",
+      "issueTitle": "Hover highlight and other styling are absent in Command Palette",
+      "issueLabels": [
+        "bug",
+        "monaco",
+        "css"
+      ],
+      "affectedRevision": "1635004f996d7a50fa7fb758563c29a63b900f2d",
+      "fixedRevision": "154e74fa48e7b7427a902630240df88e7865f4b1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17688",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17688,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17688",
+      "title": "Check options.value when creating a quick pick modal with `MonacoQuickInputService`",
+      "mergedAt": "2026-06-23T08:59:11Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17643",
+      "issueTitle": "`MonacoQuickInputService` does not respect `options.value`",
+      "issueLabels": [
+        "bug",
+        "monaco",
+        "quick-open"
+      ],
+      "affectedRevision": "81d63e90810889dd097885718ad48fe6db0b143b",
+      "fixedRevision": "2acadbe5425bac723a7b8d98390acc10ba9c0a31",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17685",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17685,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17685",
+      "title": "fix(vsx-registry): enable 'Install Specific Version' for installed extensions",
+      "mergedAt": "2026-06-23T07:33:43Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17607",
+      "issueTitle": "Extensions: \"Install Specific Version\" command is disabled for an installed extension",
+      "issueLabels": [
+        "bug",
+        "vsx-registry",
+        "extensions"
+      ],
+      "affectedRevision": "39d328622a0c2226daec3d331dfc18dd5c3eebde",
+      "fixedRevision": "596532cbde41c76bd4f360979b54bf22a9f0d2ed",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17644",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17644,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17644",
+      "title": "Fix issue 17621",
+      "mergedAt": "2026-06-22T08:19:08Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17621",
+      "issueTitle": "Tree view toolbar actions lose DOM id after #16148",
+      "issueLabels": [
+        "bug",
+        "toolbar"
+      ],
+      "affectedRevision": "072d18f83a51d742af3ada38675eacb84b4920d9",
+      "fixedRevision": "bd12aa68de9cce7b99346fa901d860d24c97f2ce",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-16932",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 16932,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/16932",
+      "title": "Fix whitespace collapsing in Explorer file/folder names",
+      "mergedAt": "2026-02-06T09:05:02Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/16865",
+      "issueTitle": "Theia explorer shows multiple consecutive spaces in file or folder name as one space",
+      "issueLabels": [
+        "bug",
+        "ui/ux"
+      ],
+      "affectedRevision": "b268541e54c67ae5d8ecc6114b6153f5b2389fc6",
+      "fixedRevision": "c361de17c8b612982cfdd2b1c7978deafc1204f9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17642",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17642,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17642",
+      "title": "fix(ai-chat): filter out thinking content from agent delegation tool result",
+      "mergedAt": "2026-06-17T20:07:24Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17618",
+      "issueTitle": "delegateToAgent tool includes thinking type messages as tool result",
+      "issueLabels": [
+        "bug",
+        "theia-ai"
+      ],
+      "affectedRevision": "dbcf4e4023368b7b716ca43d275c6de4d6e0a363",
+      "fixedRevision": "f888a90fa9ccf8c0468fcb567369625c51ede3ee",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "theia-17512",
+      "repository": "https://github.com/eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "pullRequest": 17512,
+      "pullRequestUrl": "https://github.com/eclipse-theia/theia/pull/17512",
+      "title": "fix(plugin-ext): match plugins by folder boundary",
+      "mergedAt": "2026-06-15T09:53:43Z",
+      "issueUrl": "https://github.com/eclipse-theia/theia/issues/17504",
+      "issueTitle": "VS Code plugin API may be routed to the wrong plugin when one plugin's folder name is a prefix of another's",
+      "issueLabels": [],
+      "affectedRevision": "d6f45631a893ad1944a87db5aaf4bc94c64b1c60",
+      "fixedRevision": "5c76836b264f2536617f1dfa72b00fc19f75d06b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-1140",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 1140,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/1140",
+      "title": "Fix drag n drop exported filename is not customized name",
+      "mergedAt": "2022-10-27T10:51:59Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/1074",
+      "issueTitle": "Filenames are not customized when using Drag and Drop from the Export Complete window",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted",
+        "Priority: Low",
+        "Good First Issue"
+      ],
+      "affectedRevision": "9d2255f5d7c3700b80f23bb1b22fe16ee06d5e8e",
+      "fixedRevision": "10110fd225458b7a90f391dacd91439b8de9171a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-1129",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 1129,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/1129",
+      "title": "#1095 Update mac-screen-capture-permissions to 2.0.0",
+      "mergedAt": "2022-08-09T00:57:46Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/1095",
+      "issueTitle": "`mac-screen-capture-permissions` causing Unhandled Promise Rejection",
+      "issueLabels": [
+        "Type: Bug",
+        "Is Upstream",
+        "Sentry"
+      ],
+      "affectedRevision": "d6ef34a038d1fe4ec0578e359c02eedeff3d5a6f",
+      "fixedRevision": "fcc54cd1061a3f274098209787a2f61e4befb18a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-1118",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 1118,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/1118",
+      "title": "Fix css",
+      "mergedAt": "2022-08-09T00:52:58Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/1113",
+      "issueTitle": "Okey Button for plugin options is half cut off",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted",
+        "Good First Issue"
+      ],
+      "affectedRevision": "1fd8a8d716a36ea85ffa44bb12706fc7b8cf89ae",
+      "fixedRevision": "d6ef34a038d1fe4ec0578e359c02eedeff3d5a6f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-1108",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 1108,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/1108",
+      "title": "Set conversion video preview max height",
+      "mergedAt": "2022-04-06T21:15:24Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/1099",
+      "issueTitle": "Information text cut off in export window",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted",
+        "Good First Issue"
+      ],
+      "affectedRevision": "2fafe9bfddaf09d897b2a13cc9d6a968a77f0a60",
+      "fixedRevision": "1fd8a8d716a36ea85ffa44bb12706fc7b8cf89ae",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-1028",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 1028,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/1028",
+      "title": "Fix macOS 12 compatibility",
+      "mergedAt": "2021-08-19T13:48:51Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/1019",
+      "issueTitle": "cannot launch on macOS Monterey",
+      "issueLabels": [],
+      "affectedRevision": "d4007c3d4d0a7d980bac3288cf24ddfef3084c4b",
+      "fixedRevision": "448e7f0171c033d06d57770b70131cbf4281f47c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-1014",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 1014,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/1014",
+      "title": "Fix README download link",
+      "mergedAt": "2021-05-11T21:19:54Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/1013",
+      "issueTitle": "404 when clicking on Download the latest release link",
+      "issueLabels": [],
+      "affectedRevision": "eaf8193b76ac6cd908f5da62584f1346c537cc24",
+      "fixedRevision": "45a7a522f1cdd547b8123b685ae7948a769cfb49",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-931",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 931,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/931",
+      "title": "Replace first-run with electron-util's `isFirstAppLaunch`",
+      "mergedAt": "2020-09-09T16:14:05Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/887",
+      "issueTitle": "Error: EACCES: permission denied, open '~/.config/configstore/first-run_kap.json'",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted",
+        "Priority: Low",
+        "Good First Issue",
+        "Sentry"
+      ],
+      "affectedRevision": "4ea2c3c2102ce3a7edacd4201f940427982d5f11",
+      "fixedRevision": "f2d87bd83837473ba044b4c9941a5f132880a2d7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-929",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 929,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/929",
+      "title": "Fix infinite error loop",
+      "mergedAt": "2020-09-09T14:10:48Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/926",
+      "issueTitle": "Swarm of error windows overnight",
+      "issueLabels": [
+        "Sentry"
+      ],
+      "affectedRevision": "f9c753536146b710d1ee95ccf2582271cc52ff3f",
+      "fixedRevision": "25fde50c042a2fe0cce952d02c73146c988c81cf",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-900",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 900,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/900",
+      "title": "Fix time label when time is more than an hour",
+      "mergedAt": "2020-07-29T17:47:57Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/893",
+      "issueTitle": "Video time displayed incorrectly after 60 minutes",
+      "issueLabels": [],
+      "affectedRevision": "efff407297984631f67f54f50b530550b671682a",
+      "fixedRevision": "63a239a00a2121569f25f6070342195dd6a79fb4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-860",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 860,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/860",
+      "title": "Fix export time estimate",
+      "mergedAt": "2020-06-10T19:23:31Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/852",
+      "issueTitle": "Converting — m remaining",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted"
+      ],
+      "affectedRevision": "0c3a9f35465e8d06af642801cee948692df7642e",
+      "fixedRevision": "bd0ff3fb594a6cfc34d264b13db7a2488e26c39a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-827",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 827,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/827",
+      "title": "Fix editor options bug",
+      "mergedAt": "2020-04-28T04:45:15Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/824",
+      "issueTitle": "Unable to export anything after upgrade to 3.2.0",
+      "issueLabels": [
+        "Type: Bug",
+        "Can't Reproduce"
+      ],
+      "affectedRevision": "647459b105d9e0ab7626b58576bdf5b44c733521",
+      "fixedRevision": "144077bdba8385f0c43548834972c0f18aca45d3",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-830",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 830,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/830",
+      "title": "Fix app not showing over fullscreen apps",
+      "mergedAt": "2020-04-19T18:02:24Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/773",
+      "issueTitle": "Can not use under fullscreen app",
+      "issueLabels": [
+        "Type: Enhancement",
+        "Help Wanted",
+        "Priority: High",
+        "Is Upstream"
+      ],
+      "affectedRevision": "f901ef4a4d85b0059f9cf5c2f7604dd6d7db1c4c",
+      "fixedRevision": "1156945e266ef010ee450c6c156306f24b291586",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-816",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 816,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/816",
+      "title": "Fix UX for incompatible plugins",
+      "mergedAt": "2020-03-26T07:12:52Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/811",
+      "issueTitle": "Plugins unavailable.",
+      "issueLabels": [],
+      "affectedRevision": "98f3d4097bb027ea78950bdf0f4e1e922e67cbf8",
+      "fixedRevision": "9917c3c1c86fe95b8673076025912f6cf97a008a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-756",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 756,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/756",
+      "title": "Use yarn for plugin installation",
+      "mergedAt": "2019-11-21T17:28:32Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/753",
+      "issueTitle": "Unable to install plugins w/ 3.0.0 ?",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted",
+        "Status: Community Feedback Wanted",
+        "Priority: High"
+      ],
+      "affectedRevision": "78c9b3fec3d96cde4c8d8748b51090537eebbf2a",
+      "fixedRevision": "bd50d2799270839137cff41b0e16ee37e6b899fd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-780",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 780,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/780",
+      "title": "Fix prompt that is shown when quitting while exporting",
+      "mergedAt": "2019-12-22T12:41:30Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/772",
+      "issueTitle": "Bug when quitting while exporting",
+      "issueLabels": [
+        "Type: Bug",
+        "Status: In Progress",
+        "Priority: Low"
+      ],
+      "affectedRevision": "876bb4a4d55ae8cf9deecaae1a618e7e6b3d8cb9",
+      "fixedRevision": "bcb9781792b576e281b36a4b185f41199f1d2ca8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-764",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 764,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/764",
+      "title": "Ensure dock is showing before showing dialogs",
+      "mergedAt": "2019-11-29T05:16:50Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/758",
+      "issueTitle": "\"Open Video\" bugs",
+      "issueLabels": [
+        "Type: Bug",
+        "Priority: Medium"
+      ],
+      "affectedRevision": "6832d826e66c5db65c3a8657bf5c0faa3f9ae8d6",
+      "fixedRevision": "086e8403fbd29d8eb46ef000a4450e3aa83d63de",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-767",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 767,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/767",
+      "title": "Fix plugin usage history",
+      "mergedAt": "2019-11-29T03:09:40Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/766",
+      "issueTitle": "Remember last used export option",
+      "issueLabels": [
+        "Type: Bug",
+        "Priority: Medium"
+      ],
+      "affectedRevision": "6f7f61f2287ad536a0d531aa1a070f37c3f6662d",
+      "fixedRevision": "6832d826e66c5db65c3a8657bf5c0faa3f9ae8d6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-763",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 763,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/763",
+      "title": "Updates to microphone permissions and plugins",
+      "mergedAt": "2019-11-29T03:05:59Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/760",
+      "issueTitle": "Enabling audio recording crashes the app",
+      "issueLabels": [
+        "Type: Bug",
+        "Priority: High"
+      ],
+      "affectedRevision": "3382c96835c73c4f3425ff4f71effebfd82e221b",
+      "fixedRevision": "6f7f61f2287ad536a0d531aa1a070f37c3f6662d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-749",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 749,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/749",
+      "title": "Support Catalina",
+      "mergedAt": "2019-11-13T17:21:53Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/743",
+      "issueTitle": "macOS Catalina",
+      "issueLabels": [
+        "Type: Bug",
+        "Status: In Progress",
+        "Priority: High"
+      ],
+      "affectedRevision": "aa1326ff720ceb05ee5dbe30f6365e191f4cffd7",
+      "fixedRevision": "fba30c69e5cd009d7105f502feb7d088d1830a3a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-741",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 741,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/741",
+      "title": "Preview shows 59:59.98 time at the beginning of time interval #738",
+      "mergedAt": "2019-10-30T13:17:12Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/738",
+      "issueTitle": "Preview shows 59:59.98 time at the beginning of time interval",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted"
+      ],
+      "affectedRevision": "d32acc18c27844a14ce41afc1266e8461924f53a",
+      "fixedRevision": "3faf942243dfab27e5926220655fbd9d1c571aad",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-736",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 736,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/736",
+      "title": "Playback bar not visualizing clicked position when video is paused #731",
+      "mergedAt": "2019-10-30T13:16:07Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/731",
+      "issueTitle": "Playback bar not visualizing clicked position when video is paused",
+      "issueLabels": [
+        "Type: Bug"
+      ],
+      "affectedRevision": "57c21beb5473584e18544880a6ae632df00284b4",
+      "fixedRevision": "d32acc18c27844a14ce41afc1266e8461924f53a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-740",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 740,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/740",
+      "title": "Preview time is not computed correctly when start time is not 0 #737",
+      "mergedAt": "2019-10-30T13:15:50Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/737",
+      "issueTitle": "Preview time is not computed correctly when start time is not 0",
+      "issueLabels": [
+        "Type: Bug",
+        "Help Wanted",
+        "Status: Planned"
+      ],
+      "affectedRevision": "735ddaf8cdfd03db4481c816647a6bcce10aa936",
+      "fixedRevision": "57c21beb5473584e18544880a6ae632df00284b4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-716",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 716,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/716",
+      "title": "Window dark mode background styles and cropper bug fix",
+      "mergedAt": "2019-09-13T18:53:17Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/709",
+      "issueTitle": "Parts of Kap become unresponsive",
+      "issueLabels": [
+        "Type: Bug"
+      ],
+      "affectedRevision": "b1f26f48186432f2fed9271bb99ef293ecf2092c",
+      "fixedRevision": "da48452442fd3ebd59529fb332f47359b7b798b6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-711",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 711,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/711",
+      "title": "Ensure resetting the tray works",
+      "mergedAt": "2019-09-06T13:40:31Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/691",
+      "issueTitle": "Menubar icon stuck in recording state",
+      "issueLabels": [
+        "Type: Bug",
+        "Status: In Progress",
+        "Priority: Medium"
+      ],
+      "affectedRevision": "9ff5c2744e92fb7c32a452771e8b68c039af247b",
+      "fixedRevision": "cc3fa05087d50eef652fefe4cf69b7377fc03b46",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-710",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 710,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/710",
+      "title": "Fix audio related issues",
+      "mergedAt": "2019-09-06T13:39:54Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/275",
+      "issueTitle": "Unable to mute the Preview in the Editor ",
+      "issueLabels": [
+        "Type: Bug",
+        "Status: In Progress",
+        "Priority: High"
+      ],
+      "affectedRevision": "ddba6081725f806dc97fb35eb8e326b9ccf823d1",
+      "fixedRevision": "355177944613a1a8ad4c561f858e6e6c52c29f21",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kap-700",
+      "repository": "https://github.com/wulkano/Kap",
+      "license": "MIT",
+      "pullRequest": 700,
+      "pullRequestUrl": "https://github.com/wulkano/Kap/pull/700",
+      "title": "Allow plugins to overwrite default file format",
+      "mergedAt": "2019-08-08T21:14:58Z",
+      "issueUrl": "https://github.com/wulkano/Kap/issues/698",
+      "issueTitle": "Add ability for a plugin to override the file type it receives",
+      "issueLabels": [
+        "Type: Enhancement",
+        "Status: Planned"
+      ],
+      "affectedRevision": "44d9a0d0a67a2bbfe237b13e79401a7fe25ef36e",
+      "fixedRevision": "accb695f991c6d514ab9f469eb78eaeea606f18e",
+      "qualification": "unqualified"
+    }
+  ],
+  "perRepository": [
+    {
+      "repository": "microsoft/vscode",
+      "license": "MIT",
+      "error": null,
+      "candidates": 14,
+      "rejected": 86
+    },
+    {
+      "repository": "electron/electron",
+      "license": "MIT",
+      "error": null,
+      "candidates": 11,
+      "rejected": 89
+    },
+    {
+      "repository": "microsoft/playwright",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 13,
+      "rejected": 87
+    },
+    {
+      "repository": "agalwood/Motrix",
+      "license": "MIT",
+      "error": null,
+      "candidates": 8,
+      "rejected": 92
+    },
+    {
+      "repository": "upscayl/upscayl",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 7,
+      "rejected": 93
+    },
+    {
+      "repository": "siyuan-note/siyuan",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "TriliumNext/Trilium",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 3,
+      "rejected": 97
+    },
+    {
+      "repository": "pear-devs/pear-desktop",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "sindresorhus/awesome-electron",
+      "license": "CC0-1.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "quasarframework/quasar",
+      "license": "MIT",
+      "error": null,
+      "candidates": 8,
+      "rejected": 92
+    },
+    {
+      "repository": "oldj/SwitchHosts",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 3,
+      "rejected": 97
+    },
+    {
+      "repository": "Molunerfinn/PicGo",
+      "license": "MIT",
+      "error": null,
+      "candidates": 6,
+      "rejected": 44
+    },
+    {
+      "repository": "zulip/zulip",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 8,
+      "rejected": 92
+    },
+    {
+      "repository": "mihomo-party-org/clash-party",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 29,
+      "rejected": 71
+    },
+    {
+      "repository": "responsively-org/responsively-app",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 12,
+      "rejected": 88
+    },
+    {
+      "repository": "electron-react-boilerplate/electron-react-boilerplate",
+      "license": "MIT",
+      "error": null,
+      "candidates": 8,
+      "rejected": 92
+    },
+    {
+      "repository": "docmirror/dev-sidecar",
+      "license": "MPL-2.0",
+      "error": null,
+      "candidates": 14,
+      "rejected": 78
+    },
+    {
+      "repository": "typicode/lowdb",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 77
+    },
+    {
+      "repository": "desktop/desktop",
+      "license": "MIT",
+      "error": null,
+      "candidates": 14,
+      "rejected": 86
+    },
+    {
+      "repository": "eclipse-theia/theia",
+      "license": "EPL-2.0",
+      "error": null,
+      "candidates": 24,
+      "rejected": 76
+    },
+    {
+      "repository": "pavlobu/deskreen",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 52
+    },
+    {
+      "repository": "wulkano/Kap",
+      "license": "MIT",
+      "error": null,
+      "candidates": 26,
+      "rejected": 74
+    }
+  ],
+  "digest": "sha256:a1b1d4c793859bae9ec0fe11ed0c7c0756d13367e0c52ced7ce50871c4b77a2b"
+}

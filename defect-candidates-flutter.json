@@ -1,0 +1,2051 @@
+{
+  "schemaVersion": 1,
+  "platform": "flutter",
+  "repositoriesScanned": 21,
+  "candidateCount": 112,
+  "candidates": [
+    {
+      "id": "flutter-188394",
+      "repository": "https://github.com/flutter/flutter",
+      "license": "BSD-3-Clause",
+      "pullRequest": 188394,
+      "pullRequestUrl": "https://github.com/flutter/flutter/pull/188394",
+      "title": "Fix non primary buttons not being captured on windows",
+      "mergedAt": "2026-07-23T01:16:40Z",
+      "issueUrl": "https://github.com/flutter/flutter/issues/166309",
+      "issueTitle": "PanGestureRecognizer with non-primary button gets cancelled when dragging out of the window",
+      "issueLabels": [
+        "framework",
+        "platform-windows",
+        "f: gestures",
+        "a: mouse",
+        "has reproducible steps",
+        "P2",
+        "team-framework",
+        "triaged-framework",
+        "found in release: 3.29",
+        "found in release: 3.31"
+      ],
+      "affectedRevision": "c72bd32b3788b3a44c837a38732a317f65da2e71",
+      "fixedRevision": "2b9bbc8589390d07f3719f8e0049d28827283cdc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-15598",
+      "repository": "https://github.com/rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "pullRequest": 15598,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk/pull/15598",
+      "title": "Fix disabled installation bypass",
+      "mergedAt": "2026-07-16T08:00:38Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk-server-pro/issues/991",
+      "issueTitle": "Custom Client BUG - disable Installation not working",
+      "issueLabels": [],
+      "affectedRevision": "cf2b28faf934fedb498c33b9746cd289426d8645",
+      "fixedRevision": "5abf4e9724dc9a8c9b45dfe13e71af11616eb2c8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-15419",
+      "repository": "https://github.com/rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "pullRequest": 15419,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk/pull/15419",
+      "title": "fix(android): sync input service state with Flutter",
+      "mergedAt": "2026-06-29T07:14:35Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk/issues/15418",
+      "issueTitle": "Android input control status is not updated after accessibility service changes",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "10d5250d234c4d218cfb9cee2a000360dfd60ab4",
+      "fixedRevision": "4b1ef9e20db8dd7087e8c2543fb19df1abfd983d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-15324",
+      "repository": "https://github.com/rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "pullRequest": 15324,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk/pull/15324",
+      "title": "fix(arm64-linux): fix CJK font rendering on flutter-elinux",
+      "mergedAt": "2026-06-18T12:47:24Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk/issues/10666",
+      "issueTitle": "Ubuntu ARM64: Chinese Characters Display as Squares",
+      "issueLabels": [
+        "bug",
+        "wontfix"
+      ],
+      "affectedRevision": "8a955888bf367d0d283e7cbbd908a5e3d29e9b48",
+      "fixedRevision": "c9391fb894483bec7e87e37d880a744f10323cbf",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-15337",
+      "repository": "https://github.com/rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "pullRequest": 15337,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk/pull/15337",
+      "title": "fix(linux): reap leftover logind session procs on headless teardown",
+      "mergedAt": "2026-06-20T06:21:43Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk/issues/15183",
+      "issueTitle": "[Linux] Orphaned PipeWire sockets cause logind session leak and \"Session Already Running\" loop",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "a7c55db9ac232087e0b1a0ea68fd80e78dbaa989",
+      "fixedRevision": "d72952bf937230cdea1929e22ee09b25c02d16d0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-14652",
+      "repository": "https://github.com/rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "pullRequest": 14652,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk/pull/14652",
+      "title": "fix(iPad): keep touch gestures with external mouse",
+      "mergedAt": "2026-04-27T11:44:36Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk/issues/13011",
+      "issueTitle": "mouse mode = touch mode (and broken) when iPad external keyboard is attached",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "7308c448f177c9a22d2c9300227425406ebd7fb7",
+      "fixedRevision": "5b7ad339b899a17aa3bc591bf16b20ee8a84ac9d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rustdesk-15143",
+      "repository": "https://github.com/rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "pullRequest": 15143,
+      "pullRequestUrl": "https://github.com/rustdesk/rustdesk/pull/15143",
+      "title": "fix(android): close session on dispose to prevent reconnect wedge",
+      "mergedAt": "2026-06-01T02:24:54Z",
+      "issueUrl": "https://github.com/rustdesk/rustdesk/issues/15060",
+      "issueTitle": "Android client: tap-connect hangs at \"Connecting...\" indefinitely after extended background; force-stop fixes",
+      "issueLabels": [],
+      "affectedRevision": "fa369365a576cc3a86e4643ba7224f65b48bdf9c",
+      "fixedRevision": "152c5c71b11c4cf0945a9c063ce029e59fab59b9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-3210",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 3210,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/3210",
+      "title": "fix(linux): stop accumulating ScreenSaver inhibit locks during transfer",
+      "mergedAt": "2026-07-26T12:36:12Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/3209",
+      "issueTitle": "bug: Linux: ScreenSaver inhibit locks accumulate indefinitely on every transfer (not fixed by auto-complete)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "dae4f261b128f6fb45c7a910053fb74167b8f796",
+      "fixedRevision": "8b51680c3cb336e96eb149aab529a10a8a404826",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2975",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2975,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2975",
+      "title": "fix: prevent text starting with URL from being misidentified as link",
+      "mergedAt": "2026-03-18T16:39:17Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/2904",
+      "issueTitle": "bug: Receive Text or Paste are incorrectly identified as link when message starts with URI but has more text after",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3ec2d77875fc31dab21548ae4966ca693e8b2733",
+      "fixedRevision": "9e4a5985b5fd1377f7c4c1fa9127a00b8fc9abff",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2756",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2756,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2756",
+      "title": "fix: android shared links not downloading files",
+      "mergedAt": "2025-10-17T12:38:55Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/2359",
+      "issueTitle": "Bug report: Client can not download files when using \"Share via link\" from Android",
+      "issueLabels": [
+        "bug",
+        "android",
+        "regression"
+      ],
+      "affectedRevision": "1fe1e04b9890fb3c686f433d42dd3afec9356b4f",
+      "fixedRevision": "a6588717db5075e0398b27601eb1e00dbdac621d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2766",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2766,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2766",
+      "title": "fix: save unsupported media formats to folder instead of gallery",
+      "mergedAt": "2025-10-27T01:33:43Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/1309",
+      "issueTitle": "[GalException/NOT_SUPPORTED_FORMAT]: Unsupported file formats",
+      "issueLabels": [
+        "bug",
+        "ios"
+      ],
+      "affectedRevision": "96a37c71b9c7c06727535906e45759e1002421ec",
+      "fixedRevision": "a9e01b078a3bc7677dbd3ff906dfa6b758617a0e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2742",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2742,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2742",
+      "title": "fix(android): preserve location data",
+      "mergedAt": "2025-10-17T12:49:05Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/237",
+      "issueTitle": "Don`t clear photo metadata",
+      "issueLabels": [
+        "bug",
+        "android"
+      ],
+      "affectedRevision": "5cf8c06eb34f80454b7f52d5910e19d272ca333c",
+      "fixedRevision": "6dea005c534ae706654c8bc40ec6fb9f59240262",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2716",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2716,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2716",
+      "title": "fix: enable Hardened Runtime for Mac App Store vesion",
+      "mergedAt": "2025-09-22T00:33:53Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/2085",
+      "issueTitle": "Feature request: Block potential of code injection via macOS' dynamic linker for improved security",
+      "issueLabels": [
+        "enhancement",
+        "macos"
+      ],
+      "affectedRevision": "9da194b71f8295c752e02cdc2c1dbe22fec3d8e0",
+      "fixedRevision": "343ef234482d040a993c18c34c3f38f206eaf23d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2728",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2728,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2728",
+      "title": "fix: detect DNG files as image",
+      "mergedAt": "2025-10-03T22:00:54Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/2706",
+      "issueTitle": "bug: DNG files wouldn't be stored in camera roll on iOS",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "7a1bef4fbd86f26d5fc1ebaf2fd13e8a31574167",
+      "fixedRevision": "8bd9a1d8435d5097cad27ac419096e2ebecdc891",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2718",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2718,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2718",
+      "title": "fix: link systemconfiguration framework",
+      "mergedAt": "2025-09-22T00:32:29Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/2649",
+      "issueTitle": "Undefined symbols for architecture arm64:",
+      "issueLabels": [
+        "bug",
+        "macos"
+      ],
+      "affectedRevision": "2823bee06236ff2108d37d99e31e8ddebb18ae64",
+      "fixedRevision": "d829a8b0a810a1c50ed3f8a9e17ddad941d40a85",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2711",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2711,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2711",
+      "title": "fix: macOS Dock icon file-drop & Share Extension",
+      "mergedAt": "2025-09-21T15:59:01Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/2023",
+      "issueTitle": "Feature request: Add as a sharing extension on macOS",
+      "issueLabels": [
+        "bug",
+        "macos",
+        "regression"
+      ],
+      "affectedRevision": "46d96a6da8b8608ea498544659b99dae68bf7059",
+      "fixedRevision": "b00e187b5bc36aa10f68d0610fc7910f8b376b5a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "localsend-2165",
+      "repository": "https://github.com/localsend/localsend",
+      "license": "Apache-2.0",
+      "pullRequest": 2165,
+      "pullRequestUrl": "https://github.com/localsend/localsend/pull/2165",
+      "title": "fix: window disappears on command key",
+      "mergedAt": "2024-12-27T01:51:09Z",
+      "issueUrl": "https://github.com/localsend/localsend/issues/2037",
+      "issueTitle": "v1.16.1 version of localsend disappears when Command key is clicked on macOS 15.1",
+      "issueLabels": [
+        "bug",
+        "macos"
+      ],
+      "affectedRevision": "98253fe44a9c5da2c7b8a9aa0ab914cafaf95f00",
+      "fixedRevision": "311ff64381b9560e1591b6465339ece4dac55e2d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "appflowy-8594",
+      "repository": "https://github.com/AppFlowy-IO/AppFlowy",
+      "license": "AGPL-3.0",
+      "pullRequest": 8594,
+      "pullRequestUrl": "https://github.com/AppFlowy-IO/AppFlowy/pull/8594",
+      "title": "fix: add autofillHints support to AFTextField",
+      "mergedAt": "2026-03-20T06:02:01Z",
+      "issueUrl": "https://github.com/AppFlowy-IO/AppFlowy/issues/8589",
+      "issueTitle": "[Bug] The named parameter 'autofillHints' isn't defined in AFTextField",
+      "issueLabels": [],
+      "affectedRevision": "bbe886fcdd5295ff49aaeec883181c67ca89ec29",
+      "fixedRevision": "4af02cdc87468be10ab15dbb4afd27fbf53ce89b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "appflowy-8278",
+      "repository": "https://github.com/AppFlowy-IO/AppFlowy",
+      "license": "AGPL-3.0",
+      "pullRequest": 8278,
+      "pullRequestUrl": "https://github.com/AppFlowy-IO/AppFlowy/pull/8278",
+      "title": "fix: prevent page flickering on rapid sidebar clicks",
+      "mergedAt": "2025-11-07T02:37:18Z",
+      "issueUrl": "https://github.com/AppFlowy-IO/AppFlowy/issues/8252",
+      "issueTitle": "[Bug] Switching too fast between pages causes issues",
+      "issueLabels": [],
+      "affectedRevision": "b5a1ccb4eedf27934a115f3d94cc7dd1ba0cdb9e",
+      "fixedRevision": "f0f10b05f4f2a22ed8632287e9e81d4eaf6fbbbd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "appflowy-8049",
+      "repository": "https://github.com/AppFlowy-IO/AppFlowy",
+      "license": "AGPL-3.0",
+      "pullRequest": 8049,
+      "pullRequestUrl": "https://github.com/AppFlowy-IO/AppFlowy/pull/8049",
+      "title": "fix: outline doesn't show when @dates are used in the headline",
+      "mergedAt": "2025-06-10T12:53:06Z",
+      "issueUrl": "https://github.com/AppFlowy-IO/AppFlowy/issues/8027",
+      "issueTitle": "[Bug] Mobile: Database falling infinitely",
+      "issueLabels": [],
+      "affectedRevision": "8d0d968e9b37e35b17fb661fa8ed294a08de6d66",
+      "fixedRevision": "ca8b4f93848136e6c2839d0c30ca634bc114b43f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "appflowy-7929",
+      "repository": "https://github.com/AppFlowy-IO/AppFlowy",
+      "license": "AGPL-3.0",
+      "pullRequest": 7929,
+      "pullRequestUrl": "https://github.com/AppFlowy-IO/AppFlowy/pull/7929",
+      "title": "fix(mobile): initialize scale factor on startup",
+      "mergedAt": "2025-05-13T13:50:37Z",
+      "issueUrl": "https://github.com/AppFlowy-IO/AppFlowy/issues/7912",
+      "issueTitle": "[Bug] Font size reseting after app reboot",
+      "issueLabels": [],
+      "affectedRevision": "e8b864471645ec9736ecf9d59f67adbc2a328802",
+      "fixedRevision": "13fe4a2395ba388be2514d01da4d741f60c6bc34",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kazumi-2368",
+      "repository": "https://github.com/Predidit/Kazumi",
+      "license": "GPL-3.0",
+      "pullRequest": 2368,
+      "pullRequestUrl": "https://github.com/Predidit/Kazumi/pull/2368",
+      "title": "fix: 修复首页推荐重复卡片",
+      "mergedAt": "2026-07-20T03:51:22Z",
+      "issueUrl": "https://github.com/Predidit/Kazumi/issues/1341",
+      "issueTitle": "[Bug]: 首页推荐同时刷出两个相同卡片，并且响应点击的始终为其中之一",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1296df14e7c1ac2355f5f7c5d049ffd669de7106",
+      "fixedRevision": "a4f6097873317b0b760a96f31a7379a3d5f28ef7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kazumi-2339",
+      "repository": "https://github.com/Predidit/Kazumi",
+      "license": "GPL-3.0",
+      "pullRequest": 2339,
+      "pullRequestUrl": "https://github.com/Predidit/Kazumi/pull/2339",
+      "title": "fix(syncplay): wait for STARTTLS before joining rooms",
+      "mergedAt": "2026-07-13T09:42:13Z",
+      "issueUrl": "https://github.com/Predidit/Kazumi/issues/1710",
+      "issueTitle": "[Bug]: 2.0.0版本的一起看功能好像寄了",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "4d840164b5ad62cd02408489edd619d5073aa5ea",
+      "fixedRevision": "f92cf819ca22a83cdf86c66fb73f55d8579d48bb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kazumi-1784",
+      "repository": "https://github.com/Predidit/Kazumi",
+      "license": "GPL-3.0",
+      "pullRequest": 1784,
+      "pullRequestUrl": "https://github.com/Predidit/Kazumi/pull/1784",
+      "title": "fix: migrate danmaku data from Hive to standalone files to prevent OOM",
+      "mergedAt": "2026-02-16T02:53:07Z",
+      "issueUrl": "https://github.com/Predidit/Kazumi/issues/1772",
+      "issueTitle": "[Bug]: 疑似下载很多剧集后丢失缓存内容",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "cfaf66b13f8ebe5b83576d20d22f9788b76ae93d",
+      "fixedRevision": "9eef4bcb4561afdbedd32dc5e07aa67132146788",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kazumi-1739",
+      "repository": "https://github.com/Predidit/Kazumi",
+      "license": "GPL-3.0",
+      "pullRequest": 1739,
+      "pullRequestUrl": "https://github.com/Predidit/Kazumi/pull/1739",
+      "title": "调整了对旧版本Android的降级处理",
+      "mergedAt": "2026-02-11T02:55:41Z",
+      "issueUrl": "https://github.com/Predidit/Kazumi/issues/1726",
+      "issueTitle": "[Bug]: 视频解析失败",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "0327ee699ab03e15cbd3fd9f7ec94cc22cda5229",
+      "fixedRevision": "e35126c8891e8bf4d324242fd5ca8edaf1833255",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "kazumi-1730",
+      "repository": "https://github.com/Predidit/Kazumi",
+      "license": "GPL-3.0",
+      "pullRequest": 1730,
+      "pullRequestUrl": "https://github.com/Predidit/Kazumi/pull/1730",
+      "title": "解决了下载单集时评论区一直处于第一集的问题",
+      "mergedAt": "2026-02-09T02:26:24Z",
+      "issueUrl": "https://github.com/Predidit/Kazumi/issues/1727",
+      "issueTitle": "使用下载功能后如果只下单集观看时加载出的是第一集评论区",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9782e416792caec19dd8ec1d77897919dc434ed2",
+      "fixedRevision": "9bc286f6e9c87a47616223ef368d8d442c396acc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1352",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1352,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1352",
+      "title": "fix: persist download directory changes",
+      "mergedAt": "2026-04-19T08:56:08Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1350",
+      "issueTitle": "设置了默认的下载文件夹，结果还是原来的。",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d7f6c3b206da5074c7e35b90306760842de71fe3",
+      "fixedRevision": "ae70dc240c25887d10a87e8f88c8a2b076f0001d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1336",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1336,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1336",
+      "title": "feat: update flutter to 3.24.6",
+      "mergedAt": "2026-04-03T06:42:32Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1319",
+      "issueTitle": "CPU占用高",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d46c06f08dbdeaafa145be59e2267da570521d7c",
+      "fixedRevision": "a83e38dac4f568370375fd1d17c236c39db19cd6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1317",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1317,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1317",
+      "title": "fix: non-range HTTP downloaded bytes exceeding total file size",
+      "mergedAt": "2026-03-18T10:53:49Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1306",
+      "issueTitle": "bug",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3d20e818e50cb0fcadbb551f44af2efbbeefbefe",
+      "fixedRevision": "847e88881d24f2f3db30b122737a245b46c26df2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1314",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1314,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1314",
+      "title": "fix: update isCreate logic for pending tasks",
+      "mergedAt": "2026-03-18T10:35:39Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1286",
+      "issueTitle": "[Bug] Automatic file renaming for duplicate file names does not work when queuing multiple files for download and instead overwrites existing files",
+      "issueLabels": [],
+      "affectedRevision": "09f7c88ed350b23a54c904c9c6a9ecb03447f88a",
+      "fixedRevision": "3d20e818e50cb0fcadbb551f44af2efbbeefbefe",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1309",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1309,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1309",
+      "title": "fix: update RPM icon path",
+      "mergedAt": "2026-03-12T13:33:32Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1291",
+      "issueTitle": "RPM 安装包内 SVG 图标问题",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "1907f404ac3c000912895aec6fc05c8e278796b9",
+      "fixedRevision": "9704d4af2792b86913e6af17b73fd7a30ef6a838",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1279",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1279,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1279",
+      "title": "fix: low FPS on Windows",
+      "mergedAt": "2026-02-06T14:38:31Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1268",
+      "issueTitle": "运行时严重掉帧",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "969615f3530ec531b820535fecf5af356eaa9dca",
+      "fixedRevision": "6de63c3f6376ff88da4a20120cfef0d0e7fa7e94",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1260",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1260,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1260",
+      "title": "fix: gbk filename encoding in ZIP extraction",
+      "mergedAt": "2026-01-29T14:37:13Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1259",
+      "issueTitle": "解压文件名乱码",
+      "issueLabels": [],
+      "affectedRevision": "93088b22f1a11015054bfa1aee4c6058550b4f72",
+      "fixedRevision": "4c90b38247fe68f6fcd3b049bc4bf25bd498f7cd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1273",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1273,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1273",
+      "title": "fix: add missing lib to Windows ARM64 bundle",
+      "mergedAt": "2026-02-04T10:41:32Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1272",
+      "issueTitle": "client@728157683' 尚未初始化",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "2674b1c39e38767ff155b2e53fc21a416631b39a",
+      "fixedRevision": "5a88b98314810560fa2a1b84188c97ae2ad912c3",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1263",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1263,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1263",
+      "title": "fix: improve retry handling for expired HTTP redirect url",
+      "mergedAt": "2026-01-29T14:13:43Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1261",
+      "issueTitle": "最新版本失败任务无法重新恢复下载",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "fe90c1d2610b04d04f09dd986a52a987188fd23e",
+      "fixedRevision": "93088b22f1a11015054bfa1aee4c6058550b4f72",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1240",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1240,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1240",
+      "title": "fix: filesystem error when creating long filename",
+      "mergedAt": "2026-01-21T15:12:39Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1237",
+      "issueTitle": "Error FileName too long",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "af1c8b2719a1d7ee86cce572b9e6c925bbf9744c",
+      "fixedRevision": "bad7f1d06cb4eb556abb0dfce1851ae286574996",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1242",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1242,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1242",
+      "title": "fix: update goja to avoid some special cases stack overflow",
+      "mergedAt": "2026-01-15T10:49:19Z",
+      "issueUrl": "https://github.com/monkeyWie/gopeed-extension-youtube/issues/16",
+      "issueTitle": "doesn't work",
+      "issueLabels": [],
+      "affectedRevision": "c9626cb3896d4fdd7f2c9462aaf02758fa1f181e",
+      "fixedRevision": "e275fd58bdfbdb3d8540372e062e6e5682309c4a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1215",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1215,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1215",
+      "title": "fix: filename truncation for HTML-encoded ampersands in Content-Disposition",
+      "mergedAt": "2026-01-05T14:56:04Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1194",
+      "issueTitle": "文件名不全",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6756d82ffa9a17c20266baa686ba3af2ca609a1b",
+      "fixedRevision": "abd16d53264c71837e93d02943723022656dc5f9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1214",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1214,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1214",
+      "title": "fix: use PathUnescape for filename URL decoding",
+      "mergedAt": "2026-01-05T13:46:50Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1213",
+      "issueTitle": "下载总是自动停止，文件名不正确",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "71c9e6947a6454b1acc3a2c60280f43250d29dce",
+      "fixedRevision": "6756d82ffa9a17c20266baa686ba3af2ca609a1b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1200",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1200,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1200",
+      "title": "fix: ByteFmt panic on negative int64 values",
+      "mergedAt": "2025-12-28T13:57:40Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1199",
+      "issueTitle": "疑似类型溢出",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "3abf6ed933215914474c94ef66fd1dfae58ac252",
+      "fixedRevision": "5515a1c48cd017304b8c4b566b2897877aead53a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1189",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1189,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1189",
+      "title": "fix: HTTP filename parsing for mixed encodings and GBK-encoded",
+      "mergedAt": "2025-11-29T03:34:50Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1172",
+      "issueTitle": "文件名乱码",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "49b4d99b5e0e909445e28bff8d2d37da2bab75bd",
+      "fixedRevision": "2f5fbfb17c284a9db3d66df8a84626ded8f82d4d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1183",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1183,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1183",
+      "title": "fix: proxy username and password not persisting in settings",
+      "mergedAt": "2025-11-24T11:29:49Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1180",
+      "issueTitle": "代理账号、密码无法保存",
+      "issueLabels": [],
+      "affectedRevision": "f7189668fd014696c9716bf7687ecc48fb91cd3b",
+      "fixedRevision": "5bb85413854f2f4202bdc8e6026a3a856358b4d4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1173",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1173,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1173",
+      "title": "fix: defect in extension process during rename duplicate file (#1158)",
+      "mergedAt": "2025-11-14T10:49:21Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1158",
+      "issueTitle": "[Bug] 下载多个重名文件时，已下载的文件会被覆盖",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "07dc196c3ce7f1d59760561fd378bb0e7d3be401",
+      "fixedRevision": "1b36ed1807b210e581fc00ecb5f76cabbdac318d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1116",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1116,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1116",
+      "title": "fix: add timeout to server shutdown",
+      "mergedAt": "2025-09-13T13:19:28Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1105",
+      "issueTitle": "win10系統無法退出客戶端必須強制殺掉進程",
+      "issueLabels": [],
+      "affectedRevision": "7f08fa0b2356af999ba7ce0ba0a656621740a95b",
+      "fixedRevision": "04b0e691eb2a934066e5bdf66a127d753842e728",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1136",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1136,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1136",
+      "title": "fix: certain special single-file torrent downloads",
+      "mergedAt": "2025-09-29T14:52:07Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1133",
+      "issueTitle": "1.81 版本无法进行 BT 下载",
+      "issueLabels": [],
+      "affectedRevision": "d33546a4b52380d1bb9d285f838af91117044fb0",
+      "fixedRevision": "20a70d7f9109bc085c60a924ea94eaedd306f801",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1127",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1127,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1127",
+      "title": "fix: update deleteAll method to accept force parameter",
+      "mergedAt": "2025-09-29T11:41:48Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1125",
+      "issueTitle": "api删除文件force=false貌似有bug",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "93614d46a8542c1cbe55727f67ee3afe2409c9f2",
+      "fixedRevision": "d33546a4b52380d1bb9d285f838af91117044fb0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1111",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1111,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1111",
+      "title": "fix: resolve incorrect download path for single file torrent",
+      "mergedAt": "2025-09-09T23:59:11Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1021",
+      "issueTitle": "删除任务提示目录非空",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "46cd9f7a3e5a352dbd733ca1a71b75599779516f",
+      "fixedRevision": "46c379d556b744e3b30d9122cf2172acdfbcbf05",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1108",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1108,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1108",
+      "title": "fix: windows tray disappearing after sleep/wake cycles",
+      "mergedAt": "2025-09-09T14:44:09Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/549",
+      "issueTitle": "win11 睡眠结束后托盘图标消失",
+      "issueLabels": [],
+      "affectedRevision": "5c2f66f4b6aa173100def21cacc4f2a6361118a9",
+      "fixedRevision": "46cd9f7a3e5a352dbd733ca1a71b75599779516f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "gopeed-1094",
+      "repository": "https://github.com/GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "pullRequest": 1094,
+      "pullRequestUrl": "https://github.com/GopeedLab/gopeed/pull/1094",
+      "title": "fix: web auth config",
+      "mergedAt": "2025-09-09T10:35:04Z",
+      "issueUrl": "https://github.com/GopeedLab/gopeed/issues/1092",
+      "issueTitle": "🐛 Bug: Docker Image Segmentation Fault on Startup (v1.8.0 / latest)",
+      "issueLabels": [],
+      "affectedRevision": "cfdcb586ee451b97001a523f0726d8d4f06ffa42",
+      "fixedRevision": "5c2f66f4b6aa173100def21cacc4f2a6361118a9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6710",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6710,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6710",
+      "title": "fix(flet-charts): release stale frame-ack futures so MatplotlibChart survives view remounts",
+      "mergedAt": "2026-07-25T21:25:17Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6709",
+      "issueTitle": "MatplotlibChart stops rendering permanently after tab switch — frame-ack await deadlocks _receive_loop",
+      "issueLabels": [],
+      "affectedRevision": "cf5af0fbb045eca7ed5012e39b8d4dffbc3503da",
+      "fixedRevision": "2ce46bb6ef0086cc569dfb3fcf2698d633885123",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6704",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6704,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6704",
+      "title": "Fix hidden-tab frame flood in RawImage and MatplotlibChart web animations (#6691)",
+      "mergedAt": "2026-07-22T15:40:00Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6691",
+      "issueTitle": "bug: web animation (RawImage / matplotlib chart) floods exceptions after backgrounding and returning to the browser tab",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "a0e4697ea9f559eb72f4036821e2cc02f8a24d56",
+      "fixedRevision": "2b0c23ad655caff925879469315a842f6e846933",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6697",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6697,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6697",
+      "title": "fix(`SearchBar`): fire `on_tap_outside_view` when tapping outside the open view",
+      "mergedAt": "2026-07-21T03:09:55Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6593",
+      "issueTitle": "bug: on_tap_outside_bar from SearchBar not working",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d18f14bbfb0abbb213fcb70611d63b07f06e5425",
+      "fixedRevision": "a700498295c07917c6ccb074e4df934634ad7fc4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6690",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6690,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6690",
+      "title": "Prepare 0.86.2 release: fix stale code under `flet debug android` (serious_python 4.3.4)",
+      "mergedAt": "2026-07-20T18:51:18Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6682",
+      "issueTitle": "bug: In version 0.86.0, after modifying code while in debug mode and re-running the command uv run flet debug android --device-id 29e6fb8f -vv, the app still executes the old unmodified code; the new code changes do not take effect.",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "158978d4cb59d204bbc13d6c0f428ea3e4607f84",
+      "fixedRevision": "5af0f4e6f317b896af355455d34990fe37d7b7bc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6694",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6694,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6694",
+      "title": "fix(`flet-video`): re-apply player settings after visibility toggle",
+      "mergedAt": "2026-07-20T00:04:04Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6683",
+      "issueTitle": "bug: Volume settings for flet Video are not applied",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "438e5e8be9c209ce1404a98cf058867c03e6f7bc",
+      "fixedRevision": "004d053b5f3112dc487fbca6032f16a7d65dec72",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6687",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6687,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6687",
+      "title": "Fix Windows build on non-UTF-8 locales (/utf-8 template + serious_python 4.3.3)",
+      "mergedAt": "2026-07-16T19:28:13Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6686",
+      "issueTitle": "bug: Windows build fails with C4819+C2220 error when using serious_python after upgrading Flet to 0.86",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "fe6ff19025b9aba52604e58d7616694d1b8cbac6",
+      "fixedRevision": "e1eb3fdc1ddae39e0909babe010da36b8dd1c84e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6654",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6654,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6654",
+      "title": "flet-mcp: token-efficient get_api, ranked icon search, agent tool fixes",
+      "mergedAt": "2026-07-07T23:58:20Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6655",
+      "issueTitle": "bug: desktop flet build fails with \"No file or variants found for asset: app/app.zip\"",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "401182b4c81ace36824dbf3812eb77e733f4d0f8",
+      "fixedRevision": "1ba0abea0ab458bf7b32dafff044e9eeb29e33c7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6573",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6573,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6573",
+      "title": "feat(`FilePicker`): add `compression_quality` and `cancel_upload_on_window_blur` to `pick_files()`",
+      "mergedAt": "2026-06-18T14:57:45Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/771",
+      "issueTitle": "`FilePicker` times out when picking files on a slow network",
+      "issueLabels": [
+        "bug",
+        "controls",
+        "has-upstream"
+      ],
+      "affectedRevision": "d8a2c138a36fb43a68ee34e06c753f412fef8f1e",
+      "fixedRevision": "ea7435cbdd8f90938edafa1469d4f63b60170a0e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6571",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6571,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6571",
+      "title": "fix(android): `pickFirsts` `libc++_shared.so` to unblock multi-plugin Flet apps",
+      "mergedAt": "2026-06-18T14:09:37Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6570",
+      "issueTitle": "bug:  flet build apk  opencv-python  Encountered an error, Failed to package successfully",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "aa399926d0746b9e821378be2e227cd3a6331cd2",
+      "fixedRevision": "d8a2c138a36fb43a68ee34e06c753f412fef8f1e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6527",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6527,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6527",
+      "title": "fix: honor AppView.FLET_APP_HIDDEN in Windows and Linux desktop runners",
+      "mergedAt": "2026-06-04T20:21:19Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/5914",
+      "issueTitle": "Flet windows don't open centered by default",
+      "issueLabels": [],
+      "affectedRevision": "1b2e914aecb0b2d6d8794a54a9d9f1284a4ae2d9",
+      "fixedRevision": "c066139b23d7398ebb670788b642595f5a521cf4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6538",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6538,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6538",
+      "title": "fix(flet-audio): replaying `Audio` after completion under `ReleaseMode.RELEASE` raises `TimeoutException`",
+      "mergedAt": "2026-06-04T22:12:47Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6536",
+      "issueTitle": "bug: Flet Audio TimeoutException",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "a8d3b341562f66fad943473591e697092694cbe9",
+      "fixedRevision": "f8858911fa63f9df69c063331afbc12e3414b5c4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6513",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6513,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6513",
+      "title": "fix: reject session reuse when existing connection is still active",
+      "mergedAt": "2026-05-22T21:03:54Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6512",
+      "issueTitle": "bug: Web mode multi-tab session cross-contamination — events from one tab affect another tab",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "88ac763b9bfcb2016f0ddf1eddfed3a90e8abc14",
+      "fixedRevision": "b0a2b738dfdede64edc67efafc51f29f377cf42b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flet-6482",
+      "repository": "https://github.com/flet-dev/flet",
+      "license": "Apache-2.0",
+      "pullRequest": 6482,
+      "pullRequestUrl": "https://github.com/flet-dev/flet/pull/6482",
+      "title": "fix: `TooltipTheme` decoration not applying to `Control.tooltip`",
+      "mergedAt": "2026-05-12T03:16:48Z",
+      "issueUrl": "https://github.com/flet-dev/flet/issues/6432",
+      "issueTitle": "bug: TooltipTheme: decoration has no effect (only works on individual Tooltip instance)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "56c93c2243dbcbec085387072cc0cd98818eb387",
+      "fixedRevision": "a3ba9cb97e1c2c323df9a321f1efce5f34756288",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "piliplus-2374",
+      "repository": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+      "license": "GPL-3.0",
+      "pullRequest": 2374,
+      "pullRequestUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/pull/2374",
+      "title": "fix RichTextField selection",
+      "mergedAt": "2026-06-10T03:11:50Z",
+      "issueUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2123",
+      "issueTitle": "[Bug] Linux下在发布评论时无法通过拼音输入法正常打字",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "8784cb9df821fab5384991da736f5c895993ed59",
+      "fixedRevision": "6cf41d137776c23b5c9c94c956d73f3e4925ba00",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "piliplus-2341",
+      "repository": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+      "license": "GPL-3.0",
+      "pullRequest": 2341,
+      "pullRequestUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/pull/2341",
+      "title": "fix: mob geetest",
+      "mergedAt": "2026-06-07T02:54:44Z",
+      "issueUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2330",
+      "issueTitle": "【BUG】最新版本（V2.0.8）登录验证码错位",
+      "issueLabels": [
+        "bug",
+        "dep issue"
+      ],
+      "affectedRevision": "3b9403a3291a3bde724416a780d8a1c31c2462c6",
+      "fixedRevision": "b67756c152424825d0bc076588a2a54833d8e632",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "piliplus-1972",
+      "repository": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+      "license": "GPL-3.0",
+      "pullRequest": 1972,
+      "pullRequestUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/pull/1972",
+      "title": "fix: html numeric character",
+      "mergedAt": "2026-05-04T11:16:46Z",
+      "issueUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/issues/1956",
+      "issueTitle": "[Bug] 搜索结果标题中符号乱码",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "0f07dccc4b57026d8f0e97e745b587902fca0184",
+      "fixedRevision": "4228f918d78ba2906194d6672c127ee0ed496ff6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "piliplus-1935",
+      "repository": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+      "license": "GPL-3.0",
+      "pullRequest": 1935,
+      "pullRequestUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/pull/1935",
+      "title": "fix: orientation",
+      "mergedAt": "2026-05-01T13:07:41Z",
+      "issueUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/issues/1926",
+      "issueTitle": "[Bug]",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "7b6d8bef994c5a50c2b476978e739dee651129df",
+      "fixedRevision": "3f34d1a251862d8079eff0553137f7c2d040b198",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pilipala-569",
+      "repository": "https://github.com/guozhigq/pilipala",
+      "license": "GPL-3.0",
+      "pullRequest": 569,
+      "pullRequestUrl": "https://github.com/guozhigq/pilipala/pull/569",
+      "title": "fix dynamic risk challenge",
+      "mergedAt": "2024-02-23T18:01:08Z",
+      "issueUrl": "https://github.com/guozhigq/pilipala/issues/302",
+      "issueTitle": "未登录无法查看up主动态和视频",
+      "issueLabels": [],
+      "affectedRevision": "e536f58ff443d94cf65afd52584b69cc076d1235",
+      "fixedRevision": "cb0ff334b3c51fc18b86ffde1db989c308f7d5e9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10778",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10778,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10778",
+      "title": "fix(backend): declare the action-items due-range Firestore index (#10777)",
+      "mergedAt": "2026-07-28T16:16:18Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10777",
+      "issueTitle": "Action items with a due-date filter 500 in prod: missing (completed ASC, due_at ASC) Firestore index",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5e9c0d5adb884179e2719122d5ffacb690f11452",
+      "fixedRevision": "867cf7b423ed4e1badc1267d7ffe39a96e4a439a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10054",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10054,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10054",
+      "title": "fix(chat): FC-4 request deadline budget for the Anthropic chat path",
+      "mergedAt": "2026-07-28T14:38:48Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/9835",
+      "issueTitle": "FC-4: request deadline budget for the Anthropic chat path — stop fixing per-hop timeouts retail",
+      "issueLabels": [],
+      "affectedRevision": "84e5066b7e084d6937dcaaff349bdf9adc4596a2",
+      "fixedRevision": "5e9c0d5adb884179e2719122d5ffacb690f11452",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10610",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10610,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10610",
+      "title": "fix(desktop-windows): scope updater feeds to Windows releases",
+      "mergedAt": "2026-07-28T14:38:41Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10508",
+      "issueTitle": "Bug: Omi Desktop for Windows updater fails with 404 trying to fetch latest.yml",
+      "issueLabels": [],
+      "affectedRevision": "8c3493e4eb189a064dd5d74e71ef535e57e23f9d",
+      "fixedRevision": "cd99cbd5c9b2f630d2b6bbe25b8379b68bec6d93",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10743",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10743,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10743",
+      "title": "fix(backend): report denied MCP memory reads instead of an empty success",
+      "mergedAt": "2026-07-28T14:38:31Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10735",
+      "issueTitle": "Hosted MCP returns an empty 200 instead of an error when a memory read is denied",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ffbe129c999a1e99862ce28cef7b1f40184b9399",
+      "fixedRevision": "79d1816b663c57e35dde3c30ddd00be618ab7961",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10771",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10771,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10771",
+      "title": "fix(desktop): surface the notifications gate that silences proactive insights (#10731)",
+      "mergedAt": "2026-07-28T12:21:31Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10731",
+      "issueTitle": "Bug: Omi Desktop for Windows proactive insights do not fire even when enabled, while test notifications work",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "90cef82cd2d71f3db57221b1171b39e2d3e5e574",
+      "fixedRevision": "31593552fb1f84e79a09c797518246ae568bc8c9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10750",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10750,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10750",
+      "title": "fix(backend): bound Firestore list reads to stop 30s GET 504s",
+      "mergedAt": "2026-07-28T03:09:30Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10746",
+      "issueTitle": "[P1] Prod GET action-items/memories/knowledge-graph hit HTTP_GET_TIMEOUT (30s) → 504; unbounded Firestore reads",
+      "issueLabels": [
+        "bug",
+        "backend",
+        "p1",
+        "reliability"
+      ],
+      "affectedRevision": "7bb12e98db9ca42aa574f6f1d10f3647694e36d5",
+      "fixedRevision": "aad6f2308e6df47cc7fbd32adc97311323ce975b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10752",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10752,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10752",
+      "title": "fix(chat): serve legacy memories when a legacy-cohort account has no rollout state (#10736)",
+      "mergedAt": "2026-07-28T02:47:57Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10736",
+      "issueTitle": "In-app chat memory tools still hard-deny on missing_rollout_state — #10094 fixed the Developer API path but not chat",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "713a30ea22447624442312a2a5a288a4f923f121",
+      "fixedRevision": "e0893286f94ecc75aacb4cbc441f653f347e382b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10151",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10151,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10151",
+      "title": "fix(ci): make pre-push single-flight runner signal handling portable (Windows SIGHUP crash)",
+      "mergedAt": "2026-07-27T14:40:11Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/9610",
+      "issueTitle": "fix(ci): make pre-push preflight portable on Windows",
+      "issueLabels": [],
+      "affectedRevision": "68ed33b5194c2cf2373d67eafcb3ea3f67d0f15e",
+      "fixedRevision": "f630fe2fb23aa33c4c55804e137d5cd10b698b90",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10695",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10695,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10695",
+      "title": "fix(desktop): resolve PTT input routing off the main actor",
+      "mergedAt": "2026-07-27T14:38:42Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10442",
+      "issueTitle": "Desktop: move synchronous CoreAudio PTT routing off MainActor",
+      "issueLabels": [],
+      "affectedRevision": "ab35d287f63d5c78b67b7f9ada47a49dd7aa1a02",
+      "fixedRevision": "a8dc6efc1448e60c8cafa2d922daf3264adcd027",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "omi-10655",
+      "repository": "https://github.com/BasedHardware/omi",
+      "license": "MIT",
+      "pullRequest": 10655,
+      "pullRequestUrl": "https://github.com/BasedHardware/omi/pull/10655",
+      "title": "fix(windows/rewind): let users raise screen-capture quality for readable OCR",
+      "mergedAt": "2026-07-26T21:03:37Z",
+      "issueUrl": "https://github.com/BasedHardware/omi/issues/10489",
+      "issueTitle": "Bug: Omi Desktop for Windows captures low-resolution screenshots and provides no way to improve OCR quality",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "823c7dccdbb9cea087e43d6a5b18ad4954576a3b",
+      "fixedRevision": "105e1493e9851a7ad278ee94f5ed9a3589d9ab0b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dio-2572",
+      "repository": "https://github.com/cfug/dio",
+      "license": "MIT",
+      "pullRequest": 2572,
+      "pullRequestUrl": "https://github.com/cfug/dio/pull/2572",
+      "title": "fix(cookie_manager): prevent duplicate cookies on reused request options",
+      "mergedAt": "2026-07-21T01:30:47Z",
+      "issueUrl": "https://github.com/cfug/dio/issues/2442",
+      "issueTitle": "[Question][CookieManager] About override the old cookies by new cookies when they have the same keys?",
+      "issueLabels": [
+        "h: need triage",
+        "s: bug"
+      ],
+      "affectedRevision": "775572fb18eb76b041e5187f9c02c18230105359",
+      "fixedRevision": "3b5cd7d989a216449187c30218821a51fba3c724",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dio-2567",
+      "repository": "https://github.com/cfug/dio",
+      "license": "MIT",
+      "pullRequest": 2567,
+      "pullRequestUrl": "https://github.com/cfug/dio/pull/2567",
+      "title": "fix(dio): preserve shared Future errors across interceptors",
+      "mergedAt": "2026-07-19T04:19:20Z",
+      "issueUrl": "https://github.com/cfug/dio/issues/2565",
+      "issueTitle": "Concurrent requests can expose unhandled errors in custom deduplication interceptors",
+      "issueLabels": [
+        "p: dio",
+        "s: bug",
+        "b: regression",
+        "fixed"
+      ],
+      "affectedRevision": "c655c5e0eeb7d74c104ab367b0d305f94d1bf48d",
+      "fixedRevision": "7e48c85b6ae6a5d76559ac10710660c483dc258e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dio-2499",
+      "repository": "https://github.com/cfug/dio",
+      "license": "MIT",
+      "pullRequest": 2499,
+      "pullRequestUrl": "https://github.com/cfug/dio/pull/2499",
+      "title": "fix(dio): prevent request hang when async interceptor throws",
+      "mergedAt": "2026-05-20T05:15:52Z",
+      "issueUrl": "https://github.com/cfug/dio/issues/2138",
+      "issueTitle": "A request with an interceptor, which produces an error, makes the code stuck.",
+      "issueLabels": [
+        "p: dio",
+        "s: bug"
+      ],
+      "affectedRevision": "955c32ade4f343f765e2a87447d65382eba06c4c",
+      "fixedRevision": "5f24541036d1688528d2762ebbb5b42b127f50ee",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dio-2517",
+      "repository": "https://github.com/cfug/dio",
+      "license": "MIT",
+      "pullRequest": 2517,
+      "pullRequestUrl": "https://github.com/cfug/dio/pull/2517",
+      "title": "fix(native_dio_adapter): memory leak on Android — release CronetUrlRequest and upload body after request completes",
+      "mergedAt": "2026-05-19T05:06:35Z",
+      "issueUrl": "https://github.com/cfug/dio/issues/2516",
+      "issueTitle": "[native_dio_adapter] Memory leak on Android: CronetUrlRequest + upload body retained in heap after request completes",
+      "issueLabels": [
+        "h: need triage",
+        "s: bug"
+      ],
+      "affectedRevision": "816276795af2724feaf45c6d9aac7957eefdb5e0",
+      "fixedRevision": "1180c3a8c29404a25a9155327046b301a76e6f0f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "dio-2491",
+      "repository": "https://github.com/cfug/dio",
+      "license": "MIT",
+      "pullRequest": 2491,
+      "pullRequestUrl": "https://github.com/cfug/dio/pull/2491",
+      "title": "fix: use readyState for accurate timeout type detection",
+      "mergedAt": "2026-02-28T16:31:42Z",
+      "issueUrl": "https://github.com/cfug/dio/issues/2421",
+      "issueTitle": "🐛 Bug Report: Inaccurate Timeout Type Detection in Dio",
+      "issueLabels": [
+        "h: need triage",
+        "s: bug"
+      ],
+      "affectedRevision": "de86dc2ae3ce772756452d4e31cd1951758f7373",
+      "fixedRevision": "e763b3e1ef3cfcdfa7969659a9dd4a9220982e45",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bloc-4809",
+      "repository": "https://github.com/felangel/bloc",
+      "license": "MIT",
+      "pullRequest": 4809,
+      "pullRequestUrl": "https://github.com/felangel/bloc/pull/4809",
+      "title": "fix(bloc): `isClosed` incorporates event controller state",
+      "mergedAt": "2026-05-10T19:58:06Z",
+      "issueUrl": "https://github.com/felangel/bloc/issues/4749",
+      "issueTitle": "isClosed is false although the bloc is closed",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f984d63dd8ffe4b74a0011ceacd5e1398d22a99e",
+      "fixedRevision": "bca34a6179147f9e78e4f586b1fea88cef053003",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bloc-4568",
+      "repository": "https://github.com/felangel/bloc",
+      "license": "MIT",
+      "pullRequest": 4568,
+      "pullRequestUrl": "https://github.com/felangel/bloc/pull/4568",
+      "title": "fix(hydrated_bloc): make `defaultOnHydrationError` public",
+      "mergedAt": "2025-07-17T03:01:46Z",
+      "issueUrl": "https://github.com/felangel/bloc/issues/4567",
+      "issueTitle": "fix (hydrated_bloc): Unable to generate mock with mockito after update to 10.1.0",
+      "issueLabels": [
+        "bug",
+        "pkg:hydrated_bloc"
+      ],
+      "affectedRevision": "f4c619e13d281a76fabd02ff76b3c10923b9603f",
+      "fixedRevision": "69385bf530459f86b69a748d8396e118a4c7860c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "bloc-4758",
+      "repository": "https://github.com/felangel/bloc",
+      "license": "MIT",
+      "pullRequest": 4758,
+      "pullRequestUrl": "https://github.com/felangel/bloc/pull/4758",
+      "title": "fix(hydrated_bloc): serialize non-string map keys",
+      "mergedAt": "2026-03-14T20:40:32Z",
+      "issueUrl": "https://github.com/felangel/bloc/issues/3983",
+      "issueTitle": "fix: `Enum` with `int` type cannot be stored",
+      "issueLabels": [
+        "bug",
+        "pkg:hydrated_bloc"
+      ],
+      "affectedRevision": "c4c0f0a4fd05ec0070aebc055571113928d40e9e",
+      "fixedRevision": "81701f309370ef177f01e0fe1c33d26b0524f040",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-1113",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 1113,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/1113",
+      "title": "修复一些Windows版发现的问题",
+      "mergedAt": "2026-01-07T14:37:37Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/1035",
+      "issueTitle": "win端多选保存弹窗无法关闭",
+      "issueLabels": [
+        "bug",
+        "Platform: Windows"
+      ],
+      "affectedRevision": "6acd1738c819211ed5554631de4ed2af0589c097",
+      "fixedRevision": "3417f67f3c6fea5519f25caf7cd157caa63cad65",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-1228",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 1228,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/1228",
+      "title": "迁移 soup_store 到 rhttp",
+      "mergedAt": "2026-06-14T16:06:36Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/1227",
+      "issueTitle": "特辑/亮点 正文图片无法加载",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "04142d3c07e6d58b2b4092b638e06b954376d880",
+      "fixedRevision": "a3badc3eb0f3c85a48fdbc7b0b24683ca30ac0c0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-1276",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 1276,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/1276",
+      "title": "修复了搜索不能用的BUG",
+      "mergedAt": "2026-06-27T16:57:21Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/1149",
+      "issueTitle": "PC端无法进行搜索",
+      "issueLabels": [
+        "bug",
+        "Platform: Windows",
+        "UI: Fluent"
+      ],
+      "affectedRevision": "f2c45d1aaffd59005fc17220fca75b0ac71bc622",
+      "fixedRevision": "47a5b9113ee7974dbc80ebe58b044085bf6055b8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-1239",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 1239,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/1239",
+      "title": "enable ECH for all pixiv.net subdomains",
+      "mergedAt": "2026-06-17T14:44:13Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/1234",
+      "issueTitle": "无法登录 This exception was thrown because the response has a status code of 421",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "cb834b4e7dc1d4b0c30e9bb13a9241731046ef80",
+      "fixedRevision": "c921df3a6460c0c90121edd4f20515f933b8dd17",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-1146",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 1146,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/1146",
+      "title": "fix(fluent_ui): 修复了全屏模式下会渲染原生窗口按钮的问题",
+      "mergedAt": "2026-03-02T11:31:57Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/1112",
+      "issueTitle": "Build Windows #122 在全屏模式下打开窗口时出现错误",
+      "issueLabels": [
+        "bug",
+        "Platform: Windows"
+      ],
+      "affectedRevision": "801314e1a21093ba3b001e5dc79336547453c333",
+      "fixedRevision": "e1b22103ca5f653d18d40f45a6e9a0aa8e01c959",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-1141",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 1141,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/1141",
+      "title": "修复 Windows 无法弹出窗口的错误",
+      "mergedAt": "2026-03-01T14:42:03Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/1139",
+      "issueTitle": "[bug] Build Windows #136 安装成功后启动无窗口",
+      "issueLabels": [
+        "bug",
+        "Platform: Windows"
+      ],
+      "affectedRevision": "107975f56beb2e9b90494d65b9549ea3948d09ee",
+      "fixedRevision": "de4aab7aa5ab7981ed6d5d88ec1fa55673e62dfc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-1122",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 1122,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/1122",
+      "title": "feat(search): 新增搜索动图 (Ugoira) 过滤功能并优化筛选器设置保存逻辑",
+      "mergedAt": "2026-02-22T15:10:31Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/1120",
+      "issueTitle": "[BUG] 搜索筛选修改了筛选条件并且勾选了“记住当前选择”直接关闭页面会保存数据但不会自动刷新",
+      "issueLabels": [
+        "bug",
+        "UI: Material"
+      ],
+      "affectedRevision": "eed09cf44f0ca6b10f9fa9c752a50d2152278d3a",
+      "fixedRevision": "1e2c2486f5d8c364c88dcaf15c5d1f427f6c01b4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-977",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 977,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/977",
+      "title": "fix: text error",
+      "mergedAt": "2025-05-24T09:51:20Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/824",
+      "issueTitle": "有没有导出历史记录的方法？",
+      "issueLabels": [],
+      "affectedRevision": "3eac3c30339b70d5ea4c6916402ae543675371bc",
+      "fixedRevision": "e1723be2c07be2405c05331cd50c9233719ba61b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixez-flutter-848",
+      "repository": "https://github.com/Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "pullRequest": 848,
+      "pullRequestUrl": "https://github.com/Notsfsssf/pixez-flutter/pull/848",
+      "title": "Fix 421 error",
+      "mergedAt": "2024-12-04T06:51:29Z",
+      "issueUrl": "https://github.com/Notsfsssf/pixez-flutter/issues/845",
+      "issueTitle": "[bug] 最新版出现网络连接错误和软件内部错误",
+      "issueLabels": [],
+      "affectedRevision": "d1e3e7c0a36ec3c72eb09ab912987648271c01d5",
+      "fixedRevision": "0ca5b4355d2fa277eca1e551fd982906573239d9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "getx-3318",
+      "repository": "https://github.com/jonataslaw/getx",
+      "license": "MIT",
+      "pullRequest": 3318,
+      "pullRequestUrl": "https://github.com/jonataslaw/getx/pull/3318",
+      "title": "Fix default pop gesture",
+      "mergedAt": "2025-02-21T22:14:49Z",
+      "issueUrl": "https://github.com/jonataslaw/getx/issues/3310",
+      "issueTitle": "GetMaterialApp popGesture: false is not working getx 5.0",
+      "issueLabels": [],
+      "affectedRevision": "5bf58a40f42aa1a6bd1004f9e75dab4ec3e17c76",
+      "fixedRevision": "6356d698c29ebfd68cdfa8cf8d890694989562cb",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "getx-3298",
+      "repository": "https://github.com/jonataslaw/getx",
+      "license": "MIT",
+      "pullRequest": 3298,
+      "pullRequestUrl": "https://github.com/jonataslaw/getx/pull/3298",
+      "title": "fix routename being ignored",
+      "mergedAt": "2025-02-11T16:28:51Z",
+      "issueUrl": "https://github.com/jonataslaw/getx/issues/3284",
+      "issueTitle": "[RC5-9.2.1]routeName in Get.to is not work",
+      "issueLabels": [],
+      "affectedRevision": "5016dead991d854a4cf7d4d44f24c66e94c0f9cd",
+      "fixedRevision": "64736ca54a732ff68849e79091fecd16745c190c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3939",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3939,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3939",
+      "title": "fix: Workaround for the TextBoxComponent entering an endless loop",
+      "mergedAt": "2026-07-01T20:11:50Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3938",
+      "issueTitle": "fix: TextBoxComponent crashes with the text in the examples",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "a95ca6fa10beec27ee42c18b9672a1ee3f34ba0b",
+      "fixedRevision": "0b42aa000f0280b041991c12d54309feda10ed51",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3920",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3920,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3920",
+      "title": "fix: HasWorldReference.onRemove() should call super.onRemove()",
+      "mergedAt": "2026-05-17T12:36:29Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3919",
+      "issueTitle": "HasWorldReference.onRemove() doesn't call super.onRemove()",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "4c775db08ffc4357420131251510bdbf71585948",
+      "fixedRevision": "412702c7a8ae2d969db002eb355b3359406929d9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3923",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3923,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3923",
+      "title": "fix(flame_tiled): Anchor oversized orthogonal tiles at bottom-left of cell",
+      "mergedAt": "2026-05-17T12:24:26Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3922",
+      "issueTitle": "[flame_tiled] Oversized orthogonal tiles anchor at cell's bottom-right instead of bottom-left",
+      "issueLabels": [],
+      "affectedRevision": "8adeea69764002e763a4a9236945c2b8f57a8a3b",
+      "fixedRevision": "4c775db08ffc4357420131251510bdbf71585948",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3921",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3921,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3921",
+      "title": "fix: Bloc instance was null on initial state",
+      "mergedAt": "2026-05-16T11:20:47Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3918",
+      "issueTitle": "flame_bloc cannot access bloc in onInitialState",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "2be34f8e780abcc2737c1dbcdf4b12cbd835352f",
+      "fixedRevision": "8adeea69764002e763a4a9236945c2b8f57a8a3b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3912",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3912,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3912",
+      "title": "fix!: Add HoverCallbacks.onHoverCancel for press-while-hovering",
+      "mergedAt": "2026-05-08T15:50:02Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/2741",
+      "issueTitle": "Incorrect behavior of HoverCallbacks when the mouse is pressed",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "48894135587218690f7faa7382ba24d45658e235",
+      "fixedRevision": "ab354fb37b26e4f5d6398b57a3300a9735fdcdef",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3909",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3909,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3909",
+      "title": "fix: Guard against double-dispose of TextBoxComponent cached image",
+      "mergedAt": "2026-05-08T14:45:41Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3724",
+      "issueTitle": "TextBoxComponent: A Dart object attempted to access a native peer...",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9c88ff8cd9f2e6d351592eecf6156940c0361dd9",
+      "fixedRevision": "271288fb8bd9bb10348798f9ea1d31b6b3e0a0be",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3911",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3911,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3911",
+      "title": "fix(flame_devtools): Fix component tree growing list and stale snapshot",
+      "mergedAt": "2026-05-07T06:31:49Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3289",
+      "issueTitle": "DevTools extension is buggy with constant animations",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "933395e233bf8a84aff435352054cd357c6acfa2",
+      "fixedRevision": "036650abe28d3978f7f49c468174157ae5fb9e6c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3901",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3901,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3901",
+      "title": "fix: Prevent drag updates from reaching removed components",
+      "mergedAt": "2026-04-14T09:14:36Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3897",
+      "issueTitle": "Joystick crash when component is removed during active drag (DisplacementEvent.localEndPosition -> List.last)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "8ee838c415eb8c18653fe759fdf0086ab421da35",
+      "fixedRevision": "3d58c9ac5b6cf6d6e85cf59c5a8f9c6d234fe60f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3864",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3864,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3864",
+      "title": "fix: Use proper hash combining in CollisionProspect to fix flaky test",
+      "mergedAt": "2026-03-18T21:49:12Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3401",
+      "issueTitle": "Flaky collisision detection test",
+      "issueLabels": [
+        "bug",
+        "hacktoberfest"
+      ],
+      "affectedRevision": "bb5350133be424d65923a14f10eadfb21a3166e9",
+      "fixedRevision": "bff137e5c1c97ae98e867a933f6790aeb349f90f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3860",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3860,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3860",
+      "title": "fix: Remove async from flame test helpers",
+      "mergedAt": "2026-03-15T07:43:05Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3856",
+      "issueTitle": "`flame_test` test helpers create linter errors",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6d052afd086cd1e6ce28579798ea3874ef6dfd40",
+      "fixedRevision": "4e63e93eb78d5e6e3c48e0cc02577bf2581b0e87",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3842",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3842,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3842",
+      "title": "fix: Initialize center offset in `CircleComponent` ctor",
+      "mergedAt": "2026-03-05T09:02:59Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/2962",
+      "issueTitle": "`ComponentParticle` fails with `CircleComponent`",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6c6ccf317f3f397edf30a61c90ed00d087a96e9a",
+      "fixedRevision": "a0d2a5f3a2db6ca2b0c25c93ca48fe12a4bdbc11",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3838",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3838,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3838",
+      "title": "fix: Resolve `fontPackage` in `IconComponent` (`_rasterizeIcon`)",
+      "mergedAt": "2026-03-03T14:55:54Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3837",
+      "issueTitle": "Add the ability to remove a child that is enqueued to be added",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "957ff2e085f03ab43f40f4213d94730b52e2cfc6",
+      "fixedRevision": "cdb2a0ddf8ec6db733c904696a17ceeaed2e7b5f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3834",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3834,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3834",
+      "title": "fix: Hitboxes now correctly account for parent scale and rotation",
+      "mergedAt": "2026-03-02T21:20:07Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/1075",
+      "issueTitle": "Hitboxes do not take `scale` into consideration",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "60bfcb30e7751ee65caa6425d79bbd7bb82ae3ed",
+      "fixedRevision": "57adcd60970efb2dbf4f52e396a4e78a51e47be8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3831",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3831,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3831",
+      "title": "fix: `NoiseEffectController` producing zero progress on some platforms",
+      "mergedAt": "2026-03-02T15:54:08Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/3193",
+      "issueTitle": "`MoveEffect` with noise does nothing on some platforms",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c44643f1afdf9890d9890d6653f7429366e7f03b",
+      "fixedRevision": "5d88832fa522a6880beeecb617b565aebcb703e7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3830",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3830,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3830",
+      "title": "fix: Add CJK wrapping for `TextBoxComponent`",
+      "mergedAt": "2026-03-02T10:55:34Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/1791",
+      "issueTitle": "TextBoxComponent cannot wrap correctly when using Chinese",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "c87324d38f3a73629e40d1406146ef78eaadf572",
+      "fixedRevision": "7f41c2614e1669398bb08858df30270d75dced68",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "flame-3824",
+      "repository": "https://github.com/flame-engine/flame",
+      "license": "MIT",
+      "pullRequest": 3824,
+      "pullRequestUrl": "https://github.com/flame-engine/flame/pull/3824",
+      "title": "fix: Prevent removed children from being re-added when parent is moved",
+      "mergedAt": "2026-03-01T21:28:01Z",
+      "issueUrl": "https://github.com/flame-engine/flame/issues/2920",
+      "issueTitle": "Removed children are added again if parent component is moved to other parent",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "bbdff9230f96ab18ee83a1a0ffab5b4d7f4a43bf",
+      "fixedRevision": "8e77bc2d87300a52c03177fb187c4e35b810acc4",
+      "qualification": "unqualified"
+    }
+  ],
+  "perRepository": [
+    {
+      "repository": "flutter/flutter",
+      "license": "BSD-3-Clause",
+      "error": null,
+      "candidates": 1,
+      "rejected": 99
+    },
+    {
+      "repository": "rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 6,
+      "rejected": 94
+    },
+    {
+      "repository": "localsend/localsend",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 10,
+      "rejected": 90
+    },
+    {
+      "repository": "AppFlowy-IO/AppFlowy",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 4,
+      "rejected": 96
+    },
+    {
+      "repository": "dkhamsing/open-source-ios-apps",
+      "license": "CC0-1.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "chen08209/FlClash",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 2
+    },
+    {
+      "repository": "ente/ente",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "Predidit/Kazumi",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 5,
+      "rejected": 95
+    },
+    {
+      "repository": "GopeedLab/gopeed",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 23,
+      "rejected": 77
+    },
+    {
+      "repository": "flet-dev/flet",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 13,
+      "rejected": 87
+    },
+    {
+      "repository": "bggRGjQaUbCoE/PiliPlus",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 4,
+      "rejected": 96
+    },
+    {
+      "repository": "CarGuo/gsy_github_app_flutter",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 12
+    },
+    {
+      "repository": "guozhigq/pilipala",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 1,
+      "rejected": 76
+    },
+    {
+      "repository": "supertone-inc/supertonic",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 8
+    },
+    {
+      "repository": "BasedHardware/omi",
+      "license": "MIT",
+      "error": null,
+      "candidates": 10,
+      "rejected": 90
+    },
+    {
+      "repository": "cfug/dio",
+      "license": "MIT",
+      "error": null,
+      "candidates": 5,
+      "rejected": 95
+    },
+    {
+      "repository": "felangel/bloc",
+      "license": "MIT",
+      "error": null,
+      "candidates": 3,
+      "rejected": 97
+    },
+    {
+      "repository": "Notsfsssf/pixez-flutter",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 9,
+      "rejected": 91
+    },
+    {
+      "repository": "jonataslaw/getx",
+      "license": "MIT",
+      "error": null,
+      "candidates": 2,
+      "rejected": 98
+    },
+    {
+      "repository": "microsoft/fluentui-system-icons",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "flame-engine/flame",
+      "license": "MIT",
+      "error": null,
+      "candidates": 16,
+      "rejected": 84
+    }
+  ],
+  "digest": "sha256:ba18b91ce6f1ba0bbf6e85f1955514b2e1e1022f2e121263fd168cef51ebd4cc"
+}

@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "platform": "android",
+  "repositoriesScanned": 10,
+  "candidateCount": 20,
+  "candidates": [
+    {
+      "id": "simpmusic-2091",
+      "repository": "https://github.com/maxrave-dev/SimpMusic",
+      "license": "GPL-3.0",
+      "pullRequest": 2091,
+      "pullRequestUrl": "https://github.com/maxrave-dev/SimpMusic/pull/2091",
+      "title": "Fix: Resolve DataStore IOException by checking single instance before Koin (#2044)",
+      "mergedAt": "2026-06-01T02:52:36Z",
+      "issueUrl": "https://github.com/maxrave-dev/SimpMusic/issues/2044",
+      "issueTitle": "SimpMusic has crashed on Windows",
+      "issueLabels": [],
+      "affectedRevision": "77ec749b0cbe6296e32ff4ee4fc211756d1da3bd",
+      "fixedRevision": "7b38deafa64febad3ea7ab8825f87b3982100b8b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "simpmusic-1201",
+      "repository": "https://github.com/maxrave-dev/SimpMusic",
+      "license": "GPL-3.0",
+      "pullRequest": 1201,
+      "pullRequestUrl": "https://github.com/maxrave-dev/SimpMusic/pull/1201",
+      "title": "V0.2.20:  Update channel: Fdroid and Github",
+      "mergedAt": "2025-08-25T16:41:49Z",
+      "issueUrl": "https://github.com/maxrave-dev/SimpMusic/issues/895",
+      "issueTitle": "App from F-Droid wants to update from github",
+      "issueLabels": [
+        "bug",
+        "build"
+      ],
+      "affectedRevision": "75405ea218486c97d94034ed04160de1e325a95d",
+      "fixedRevision": "ddcc9abd8bc503c308780c9db8c530e05404d35d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixiv-shaft-830",
+      "repository": "https://github.com/CeuiLiSA/Pixiv-Shaft",
+      "license": "MIT",
+      "pullRequest": 830,
+      "pullRequestUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/pull/830",
+      "title": "Fix avatar selection on Android 13+",
+      "mergedAt": "2026-04-13T02:02:20Z",
+      "issueUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/issues/829",
+      "issueTitle": "头像无法更换",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "55e4b9a6fab4b74a09adaaa1dff0d45625464a3f",
+      "fixedRevision": "d30819c9fd1f7f8827af59bbe84f5a68cf060b83",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixiv-shaft-828",
+      "repository": "https://github.com/CeuiLiSA/Pixiv-Shaft",
+      "license": "MIT",
+      "pullRequest": 828,
+      "pullRequestUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/pull/828",
+      "title": "Fix misleading download folder error message",
+      "mergedAt": "2026-04-11T03:15:06Z",
+      "issueUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/issues/827",
+      "issueTitle": "文件下載模式=傳統模式、實際系統版本高於 Android 10 → 系統版本判定為低於 10",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9d72847e9fddeeb7920d452d3db4fe3ae21fdb0f",
+      "fixedRevision": "221800e8557af37608b06ee777a61545b9af4f46",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixiv-shaft-824",
+      "repository": "https://github.com/CeuiLiSA/Pixiv-Shaft",
+      "license": "MIT",
+      "pullRequest": 824,
+      "pullRequestUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/pull/824",
+      "title": "Fix text color inconsistency in novel display",
+      "mergedAt": "2026-04-09T02:32:02Z",
+      "issueUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/issues/788",
+      "issueTitle": "新UI小说文字是黑色，其他文字是白色",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "550c1359105c360e441a01d83354990722a22b07",
+      "fixedRevision": "fde55eb3d01ff9dc70cab8a3ec534f2d611510d3",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixiv-shaft-675",
+      "repository": "https://github.com/CeuiLiSA/Pixiv-Shaft",
+      "license": "MIT",
+      "pullRequest": 675,
+      "pullRequestUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/pull/675",
+      "title": "fix actions badges url",
+      "mergedAt": "2024-12-30T06:23:18Z",
+      "issueUrl": "https://github.com/badges/shields/issues/8671",
+      "issueTitle": "Change to GitHub workflow badge routes",
+      "issueLabels": [],
+      "affectedRevision": "d8dea183f6a23f1a57719ae656c67ab1c738c5c8",
+      "fixedRevision": "6bf25cce7563f2715b7b4681e6544d1c1cd296dd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pixiv-shaft-458",
+      "repository": "https://github.com/CeuiLiSA/Pixiv-Shaft",
+      "license": "MIT",
+      "pullRequest": 458,
+      "pullRequestUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/pull/458",
+      "title": "一些修改",
+      "mergedAt": "2022-01-23T15:51:42Z",
+      "issueUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/issues/432",
+      "issueTitle": "希望小说合集下载到本地可以添加章节",
+      "issueLabels": [
+        "enhancement",
+        "question"
+      ],
+      "affectedRevision": "c2c86f911dda185d4d2b35b3b285a80c5b9841ce",
+      "fixedRevision": "97c0636b13f3d20c426e7ecdf05f8d902da3ca0e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "alerter-268",
+      "repository": "https://github.com/Tapadoo/Alerter",
+      "license": "MIT",
+      "pullRequest": 268,
+      "pullRequestUrl": "https://github.com/Tapadoo/Alerter/pull/268",
+      "title": "Fix. Extra bottom margin when displayed with Gravity.BOTTOM",
+      "mergedAt": "2021-07-27T11:14:00Z",
+      "issueUrl": "https://github.com/Tapadoo/Alerter/issues/267",
+      "issueTitle": "Alert may has extra bottom margin when displayed with Gravity.BOTTOM",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d47a334e22e880643126dd3f930ca287f8559446",
+      "fixedRevision": "86ed4efbd8adc35c9693d0c46828816007205234",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2841",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2841,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2841",
+      "title": "fix: isActiveIfaceCellular returns metered flag instead of cellular flag",
+      "mergedAt": "2026-07-04T23:48:32Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2820",
+      "issueTitle": "v055x: Connectivity issues with WiFi and Airplane mode?",
+      "issueLabels": [],
+      "affectedRevision": "ba886684e540f93435221d8a66b49126719bd024",
+      "fixedRevision": "0aa0b54a96ca2e2990c746cfb201c43b2d34b2fc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2398",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2398,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2398",
+      "title": "Fix UninitializedPropertyAccessException in UniversalFirewallSettingsActivity",
+      "mergedAt": "2025-11-19T14:57:45Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2369",
+      "issueTitle": "v055u: UninitializedPropertyAccessException lateinit property blockedUniversalRules has not been initialized in UniversalFirewallSettingsActivity.startActivity",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "fc542f2060575c418e7513c79c7ce461b0ca88cd",
+      "fixedRevision": "0485007278fe1b76f76f1a11155d73ba10c7c25b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2395",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2395,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2395",
+      "title": "Fix IllegalStateException from accessing view binding after fragment detachment",
+      "mergedAt": "2025-11-18T05:34:09Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2377",
+      "issueTitle": "v055u: IllegalStateException Fragment isn't added in HomeScreenFragment.getB (HomeScreenFragment.kt:114)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6e4d2ea085ed55b74148efa2990cb89acf052901",
+      "fixedRevision": "6e548f4820718f10732d1cf1018a055878f918ba",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2397",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2397,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2397",
+      "title": "Fix UninitializedPropertyAccessException in AppInfoActivity click listeners",
+      "mergedAt": "2025-11-19T15:00:41Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2372",
+      "issueTitle": "v055u: UninitializedPropertyAccessException in AppInfoActivity.setupClickListeners (AppInfoActivity.kt:347)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "0485007278fe1b76f76f1a11155d73ba10c7c25b",
+      "fixedRevision": "b366f8dd37751bfed73da493c27a5175289e2a3d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2081",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2081,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2081",
+      "title": "Fix IP address rules being ignored when IPv4-in-IPv6 filtering is enabled",
+      "mergedAt": "2025-08-15T19:31:16Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2077",
+      "issueTitle": "IP address rules are ignored by firewall",
+      "issueLabels": [
+        "bug",
+        "P0"
+      ],
+      "affectedRevision": "35b178bc468c748ea32244d052e05c9df71b25b8",
+      "fixedRevision": "215cf1229debe602e2f2ea2e80e621b5f6bfc482",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2101",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2101,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2101",
+      "title": "Fix DNS bypass counter not increasing in Universal Firewall Settings",
+      "mergedAt": "2025-08-17T17:27:46Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2100",
+      "issueTitle": "V055q: counter for universal firewall rule like dns bypass is not increasing",
+      "issueLabels": [],
+      "affectedRevision": "0a7637744becfdf0dddbcd8310c8e4407725eb7b",
+      "fixedRevision": "6ad1ad9211fafc7bc7f0754f475b41d52f6dd625",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2279",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2279,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2279",
+      "title": "Fix UI bug: Icons overlap text in Other DNS cards",
+      "mergedAt": "2025-10-08T16:10:24Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/1534",
+      "issueTitle": "UI Bug: Icons in Other DNS overlaps on text",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "e3365bbf0e9153ae0ccdf462bc70d42b38a0980b",
+      "fixedRevision": "e14cbe9f8c5266a4e3cd39b98ae391e6aafeaf49",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2113",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2113,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2113",
+      "title": "Fix counter for universal firewall rule \"block newly installed apps by default\"",
+      "mergedAt": "2025-08-25T18:30:54Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2112",
+      "issueTitle": "V055q: counter for universal firewall rule \"block newly installed apps by default\" is not increasing",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "5ab15219bf7eeac7ba1846090b33ad260af60c43",
+      "fixedRevision": "eb511d6a72481fe45443efda67a83ca102fe7eb1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2115",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2115,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2115",
+      "title": "Fix IndexOutOfBoundsException in FirewallAppListAdapter getSectionName method",
+      "mergedAt": "2025-08-19T21:10:34Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2114",
+      "issueTitle": "v055o: IndexOutOfBoundsException in FirewallAppListAdapter FastScrollRecyclerView",
+      "issueLabels": [],
+      "affectedRevision": "553540347a3f6d56af033f288d7468f6c6e23aa2",
+      "fixedRevision": "cf65d98f9b38863e1420d8b44adae64b5f1e5b43",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2165",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2165,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2165",
+      "title": "Fix WireGuard mobile-only toggle requiring proxy restart",
+      "mergedAt": "2025-08-26T12:02:37Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2164",
+      "issueTitle": "v055t: Setting Wireguard Mobile-only requires proxy restart?",
+      "issueLabels": [],
+      "affectedRevision": "e4b18c22c406248336a07c5a9c9ed72dacca26a1",
+      "fixedRevision": "dea590c38f6a985f2b3a185d2c22674bbd0ae923",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2158",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2158,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2158",
+      "title": "Fix Universal Firewall rule log deletion to preserve other rules' counters",
+      "mergedAt": "2025-08-26T12:03:12Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/2131",
+      "issueTitle": "V0.5.5r: deleting network log in view of one rule dont reset counter for rule(s) in universal firewall rules but delete logs of all active rules",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "dea590c38f6a985f2b3a185d2c22674bbd0ae923",
+      "fixedRevision": "cc51882b57203155fb5bbfc82424dd046231948f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "rethink-app-2191",
+      "repository": "https://github.com/celzero/rethink-app",
+      "license": "Apache-2.0",
+      "pullRequest": 2191,
+      "pullRequestUrl": "https://github.com/celzero/rethink-app/pull/2191",
+      "title": "Fix NoSuchFileException in BugReportZipper causing WorkManager job crashes",
+      "mergedAt": "2025-09-01T12:46:58Z",
+      "issueUrl": "https://github.com/celzero/rethink-app/issues/1870",
+      "issueTitle": "[Bug] In-app debug log collector throws `NoSuchFileException`",
+      "issueLabels": [],
+      "affectedRevision": "f897f0fcae80afeca26f3c770c6f69eff479507b",
+      "fixedRevision": "3b4bf7f7455e84cbaab75d5d2185e5e8f163c43b",
+      "qualification": "unqualified"
+    }
+  ],
+  "perRepository": [
+    {
+      "repository": "BeyondDimension/SteamTools",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 100
+    },
+    {
+      "repository": "niedev/RTranslator",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 17
+    },
+    {
+      "repository": "maxrave-dev/SimpMusic",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 2,
+      "rejected": 98
+    },
+    {
+      "repository": "CeuiLiSA/Pixiv-Shaft",
+      "license": "MIT",
+      "error": null,
+      "candidates": 5,
+      "rejected": 95
+    },
+    {
+      "repository": "moonlight-stream/moonlight-android",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 90
+    },
+    {
+      "repository": "plainhub/plain-app",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 11
+    },
+    {
+      "repository": "czy0729/Bangumi",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 27
+    },
+    {
+      "repository": "Tapadoo/Alerter",
+      "license": "MIT",
+      "error": null,
+      "candidates": 1,
+      "rejected": 82
+    },
+    {
+      "repository": "benoitvallon/react-native-nw-react-calculator",
+      "license": "MIT",
+      "error": null,
+      "candidates": 0,
+      "rejected": 13
+    },
+    {
+      "repository": "celzero/rethink-app",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 12,
+      "rejected": 88
+    }
+  ],
+  "digest": "sha256:91dd214a443fd27ccc6571072c0551b8fb32ffe30af30cc7f8003ca069c56a67"
+}

@@ -1,0 +1,2247 @@
+{
+  "schemaVersion": 1,
+  "platform": "winui",
+  "repositoriesScanned": 9,
+  "candidateCount": 127,
+  "candidates": [
+    {
+      "id": "files-18767",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18767,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18767",
+      "title": "Code Quality: Report archive progress without dispatching to the UI thread per file",
+      "mergedAt": "2026-07-26T19:18:21Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/14306",
+      "issueTitle": "Bug: Crash when navigating and creating an archive at the same time",
+      "issueLabels": [
+        "crash",
+        "area - archives"
+      ],
+      "affectedRevision": "e6b1b9b7d6daaf51710174137883dce7168e5fd0",
+      "fixedRevision": "36b702fd453ef019b1d43435e4452dd4bad2036c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18762",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18762,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18762",
+      "title": "Fix: Fixed issue where the Customize tab was shown for folders that don't support custom icons",
+      "mergedAt": "2026-07-26T14:11:01Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/6689",
+      "issueTitle": "Bug: Customize page is shown for network folder that don't support changing it",
+      "issueLabels": [
+        "area - properties window"
+      ],
+      "affectedRevision": "30625e91eff276009ebfbb33e9db29f014a06f7d",
+      "fixedRevision": "3dfd70aead4be7d906aebcfa01e26c7f61c44831",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18763",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18763,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18763",
+      "title": "Fix: Fixed issue with git repo status",
+      "mergedAt": "2026-07-26T03:06:26Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18722",
+      "issueTitle": "Bug: Git repos aren't fetched for changes",
+      "issueLabels": [
+        "area - git"
+      ],
+      "affectedRevision": "c4a4ff95b413b8ea3d0f04fc13ef99512bf135cc",
+      "fixedRevision": "30625e91eff276009ebfbb33e9db29f014a06f7d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18759",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18759,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18759",
+      "title": "Fix: Fixed issue with opening archives from network locations",
+      "mergedAt": "2026-07-21T16:21:09Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18753",
+      "issueTitle": "Bug: Can't open archives from network locations",
+      "issueLabels": [
+        "area - archives"
+      ],
+      "affectedRevision": "e57f6a06f6c2d878cf22e4a2a2ac51c3652fa14c",
+      "fixedRevision": "7cf27ad4ba21802ddc27fa7e371140bc7bfa387e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18756",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18756,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18756",
+      "title": "Fix: Fixed issue where folder sizes weren't calculated in network share listings",
+      "mergedAt": "2026-07-20T22:56:42Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18754",
+      "issueTitle": "Bug: Folder size isn't calculated on network devices",
+      "issueLabels": [],
+      "affectedRevision": "971aa9759658c7867bbd857eac86d6c05022ed49",
+      "fixedRevision": "f18ae43eeb690c5b68db7e82d5ae6c481c636f56",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18747",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18747,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18747",
+      "title": "Fix: Fixed an issue where drives were duplicated on the Home page after changing the drive letter",
+      "mergedAt": "2026-07-20T19:57:39Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18736",
+      "issueTitle": "Bug: Drive entry on Files 'Home' screen duplicates when assigning a new drive letter",
+      "issueLabels": [],
+      "affectedRevision": "3b0fcd66d7f17c24f368000491cd52f571ef39fe",
+      "fixedRevision": "971aa9759658c7867bbd857eac86d6c05022ed49",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18751",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18751,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18751",
+      "title": "Fix: Report failed status when copying or moving items that no longer exist",
+      "mergedAt": "2026-07-20T19:57:00Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/17213",
+      "issueTitle": "Bug: Report proper status when trying to copy/paste deleted item",
+      "issueLabels": [
+        "area - status center"
+      ],
+      "affectedRevision": "e221ba42d46d0911b19b54f47c0e82beef0c3556",
+      "fixedRevision": "3b0fcd66d7f17c24f368000491cd52f571ef39fe",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18752",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18752,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18752",
+      "title": "Fix: Fixed reading .gz archives that don't store the original file name",
+      "mergedAt": "2026-07-20T18:51:39Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/16633",
+      "issueTitle": "Bug: Files doesn't read .gz archive correctly",
+      "issueLabels": [
+        "area - archives"
+      ],
+      "affectedRevision": "7a017e7f598036531d82f111cf89f1172429acc3",
+      "fixedRevision": "e221ba42d46d0911b19b54f47c0e82beef0c3556",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18748",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18748,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18748",
+      "title": "Fix: Fixed an issue where no warning was shown when moving an open file",
+      "mergedAt": "2026-07-20T13:38:37Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/14570",
+      "issueTitle": "Bug: No warning message is shown moving open exe file",
+      "issueLabels": [
+        "area - file operations"
+      ],
+      "affectedRevision": "e3e466b796e111bbc9e682af614f15fbc78427df",
+      "fixedRevision": "7a017e7f598036531d82f111cf89f1172429acc3",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18745",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18745,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18745",
+      "title": "Fix: Fixed an issue where folder related actions were enabled for archives",
+      "mergedAt": "2026-07-19T20:32:34Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18740",
+      "issueTitle": "Bug: `ListedItem.IsFolder` is set to `true` if the item is a zip file which causes the app to crash",
+      "issueLabels": [
+        "area - context menu"
+      ],
+      "affectedRevision": "1f4556447359b1266e500afc32b41848782bb1de",
+      "fixedRevision": "4fc8795dcb23c8ca9f9ce067ce8cbf1276cb91d5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18728",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18728,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18728",
+      "title": "Fix: Fixed an issue where Windows Terminal wouldn't open when launched from Files",
+      "mergedAt": "2026-07-19T02:22:23Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18709",
+      "issueTitle": "Bug: Clicking on Open in Windows Terminal button doesn't open Windows Terminal program",
+      "issueLabels": [
+        "needs - reproducing"
+      ],
+      "affectedRevision": "d3b400fcb0802d1502073701804bf9ea7a2fdcb0",
+      "fixedRevision": "8a1a750432dccc4f947a77f00d10733a1b57d95d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18725",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18725,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18725",
+      "title": "Fix: Fixed an issue where extracted files were not grouped correctly",
+      "mergedAt": "2026-07-16T18:59:30Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/14461",
+      "issueTitle": "Bug: Files extracted from archive are not grouped correctly",
+      "issueLabels": [
+        "area - file operations"
+      ],
+      "affectedRevision": "b30f334ae69cd47facfcacf7f6d70d5e9ae3964e",
+      "fixedRevision": "05955df4c8a3dc9ef2de00b8ec4982227b0f874f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18713",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18713,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18713",
+      "title": "Fix: Fixed issue where 'Give access' menu option was missing",
+      "mergedAt": "2026-07-16T15:42:17Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/13761",
+      "issueTitle": "Bug: Missing \"Give access to\" menu item",
+      "issueLabels": [
+        "area - context menu"
+      ],
+      "affectedRevision": "93dfb047bbc975bea658949ff9e8c2ce05219d8e",
+      "fixedRevision": "4e5b85b4b648f1de97deb7ae7e14beb7a7a92786",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18721",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18721,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18721",
+      "title": "Fix: Fixed issue where no error was displayed when opening corrupted exe",
+      "mergedAt": "2026-07-15T20:06:43Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/17454",
+      "issueTitle": "Bug: Launching a corrupted executable from Files doesn't display the \"This app can't run on your PC\" dialog",
+      "issueLabels": [],
+      "affectedRevision": "ab7a46bc39070498c36a22e129584d1554de39fe",
+      "fixedRevision": "8674d762956b649eed08f5ec31bd9759fc59522e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18712",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18712,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18712",
+      "title": "Fix: Fixed issue where properties window sometimes opened in the background",
+      "mergedAt": "2026-07-14T14:09:26Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/13697",
+      "issueTitle": "Bug: Properties window is opening in the background",
+      "issueLabels": [
+        "good first issue",
+        "area - properties window"
+      ],
+      "affectedRevision": "a063416bfada2f5dbf20151b813433615ec5cea2",
+      "fixedRevision": "bf4e202b9dabbc157dc9a743f56b602511fd224d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18706",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18706,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18706",
+      "title": "Fix: Fixed issue where clicking selected file would switch focus to the main window",
+      "mergedAt": "2026-07-12T20:25:49Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18700",
+      "issueTitle": "Bug: Sometimes the QuickLook window fails to activate.",
+      "issueLabels": [
+        "needs - additional info"
+      ],
+      "affectedRevision": "cdb263b1009cfd0ba33ad85fab63d40476f04642",
+      "fixedRevision": "da5dcd9da4cbdbe5db5c465c79d4b06c330598ca",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18646",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18646,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18646",
+      "title": "Fix: Fixed issue where search continued running after navigating away or closing a tab",
+      "mergedAt": "2026-07-06T15:24:56Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18393",
+      "issueTitle": "Bug: Search functions continue querying even after exiting search or closing tab.",
+      "issueLabels": [],
+      "affectedRevision": "810986fbee469f72fa3d00c11d558a2387044403",
+      "fixedRevision": "5c0d7866c27a4f354303476ff39fc7522c5bb943",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18554",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18554,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18554",
+      "title": "Fix: Fixed issue with opening files from jar archives",
+      "mergedAt": "2026-07-03T14:57:54Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18533",
+      "issueTitle": "Bug: Cannot open files inside a .jar archive by double-clicking like in .zip archive",
+      "issueLabels": [
+        "area - archives"
+      ],
+      "affectedRevision": "74e29fc0af1b5a79f5d6b5501824c1d1382b2afe",
+      "fixedRevision": "7c8349ec007dcd7f14aa0a0c0400e0fa6e38957e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18070",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18070,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18070",
+      "title": "Fix: Fixed an issue where archives with reserved item names wouldn't extract correctly",
+      "mergedAt": "2026-06-09T19:54:15Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18035",
+      "issueTitle": "Bug: Smart extracting a .tar file with \".\" as the only directory in root is not properly handled",
+      "issueLabels": [
+        "area - archives"
+      ],
+      "affectedRevision": "cbe216e9be2df36cd8acd9fa317b37055e486a8e",
+      "fixedRevision": "65b680145a1f3aa3761fa4215fce6846a2c7a0a0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18650",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18650,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18650",
+      "title": "Fix: Fixed column tracing in Columns View",
+      "mergedAt": "2026-06-28T19:59:10Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/12577",
+      "issueTitle": "Bug: Trace to visualize the path in column view don't work if the app theme is different than system theme",
+      "issueLabels": [
+        "good first issue",
+        "area - columns view"
+      ],
+      "affectedRevision": "e124bb5497dbc392d00671efc49b4c52745e656a",
+      "fixedRevision": "176c9c38b1b731b00c44b12bbead5f7b005482b0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18649",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18649,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18649",
+      "title": "Fix: Fixed issue with launching Files from command line",
+      "mergedAt": "2026-06-26T15:57:18Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/16982",
+      "issueTitle": "Bug: `files-stable.exe .` doesn't open current terminal path in Files",
+      "issueLabels": [],
+      "affectedRevision": "48f02bdc487bbaa25b92890a1a5a0bd73d450866",
+      "fixedRevision": "d9a8aee5ac5cda7c029cef2be05e15f2df4e96a2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18645",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18645,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18645",
+      "title": "Fix: Fixed issue where toolbar buttons were sometimes missing",
+      "mergedAt": "2026-06-25T19:36:38Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18577",
+      "issueTitle": "Bug: Initial-load toolbar state race that could leave the right-side toolbar buttons showing only the filter button instead of all 5 buttons.",
+      "issueLabels": [
+        "area - toolbar"
+      ],
+      "affectedRevision": "cb5aa2d3d45ed242fb2dd1c93aa099b2b675d0be",
+      "fixedRevision": "784b68d600fa09599cf95c77ce516bc37b747ffd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18643",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18643,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18643",
+      "title": "Fix: Fixed keyboard focus in Columns View",
+      "mergedAt": "2026-06-25T18:43:12Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/13813",
+      "issueTitle": "Bug: Focus switches to Tabs when fast browsing with arrows in column view",
+      "issueLabels": [
+        "area - columns view",
+        "area - accessibility"
+      ],
+      "affectedRevision": "f216d2b94d05447e89e89d32972002f4cf42781c",
+      "fixedRevision": "cb5aa2d3d45ed242fb2dd1c93aa099b2b675d0be",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18640",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18640,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18640",
+      "title": "Fix: Fixed issue where archives weren't displayed in Recent Files widget",
+      "mergedAt": "2026-06-24T22:25:17Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/16972",
+      "issueTitle": "Bug: Compressed files don't appear under recent files in Home tab",
+      "issueLabels": [
+        "area - archives"
+      ],
+      "affectedRevision": "48b50bc014ca63f54763871080f52c8eb0afab21",
+      "fixedRevision": "2d3fed194eadf6dc0e212c7f0c3a94be19acc551",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18639",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18639,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18639",
+      "title": "Fix: Fixed issue where pinned library didn't display correctly",
+      "mergedAt": "2026-06-24T21:20:06Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/16854",
+      "issueTitle": "Bug: Pinned library shows the default location name and icon rather then the libraries",
+      "issueLabels": [],
+      "affectedRevision": "cc1491c49be5170a7632ebe96e7a69cb36c670d2",
+      "fixedRevision": "a5f3062857b37986644bb20d491cd0b44a889343",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18628",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18628,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18628",
+      "title": "Fix: Fixed an issue where shortcuts weren't displayed in search results",
+      "mergedAt": "2026-06-24T18:38:40Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/16979",
+      "issueTitle": "Bug: Shortcut files aren't included in search",
+      "issueLabels": [],
+      "affectedRevision": "ce6648a51f8c4298b693f6a6f238887813ca7138",
+      "fixedRevision": "441604bf88f6f1dd62c71af87b93412e5db765e1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18626",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18626,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18626",
+      "title": "Fix: Fixed issue where omnibar would sometimes lose focus",
+      "mergedAt": "2026-06-22T15:23:04Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/16434",
+      "issueTitle": "Bug: Don't unfocus text inputs when folder fully loads",
+      "issueLabels": [
+        "area - omnibar"
+      ],
+      "affectedRevision": "c1dc3758c64acb03dfe03c25b67fa678dc18da23",
+      "fixedRevision": "9740ffad582b1c73ba76aa6b5bb1cf3a7c3198e8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18496",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18496,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18496",
+      "title": "Fix: Fixed issue where Command Palette had duplicate entries",
+      "mergedAt": "2026-06-21T15:54:42Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18395",
+      "issueTitle": "Bug: Duplicate entries in command list",
+      "issueLabels": [
+        "area - omnibar"
+      ],
+      "affectedRevision": "8f3bfa098d88034f8e4369c9d7e9771c2ad1b936",
+      "fixedRevision": "c1dc3758c64acb03dfe03c25b67fa678dc18da23",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18613",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18613,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18613",
+      "title": "Fix: Fixed issue where 'Open with' option was shown in context menu when multiple items were selected",
+      "mergedAt": "2026-06-18T22:51:33Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/16342",
+      "issueTitle": "Bug: Open With is incorrectly displayed when multiple files are selected",
+      "issueLabels": [
+        "area - context menu"
+      ],
+      "affectedRevision": "78bbf217dc75c25d861704cda0946257e3e21590",
+      "fixedRevision": "7c473a4731bc22db114c1bd7256c808d85bb5eff",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18612",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18612,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18612",
+      "title": "Fix: Fixed issue where shortcut overlay was too large",
+      "mergedAt": "2026-06-18T22:49:07Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18204",
+      "issueTitle": "Bug: 表示快捷方式的箭头显示过大 / The arrow indicating a shortcut is too large.",
+      "issueLabels": [],
+      "affectedRevision": "28dfdbcd12808ba814a9d3c440a7a780855f55db",
+      "fixedRevision": "78bbf217dc75c25d861704cda0946257e3e21590",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18609",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18609,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18609",
+      "title": "Fix: Fixed issue where drag & hover didn't work with sidebar",
+      "mergedAt": "2026-06-18T20:00:23Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/15693",
+      "issueTitle": "Bug: Drag & hover to open doesn't work on the sidebar",
+      "issueLabels": [
+        "area - sidebar"
+      ],
+      "affectedRevision": "3217ee282b7f8c7f67570585c881d24ef69501d8",
+      "fixedRevision": "240ad7222034954bdad4756f9621eb6e432a7acd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18600",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18600,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18600",
+      "title": "Fix: Fixed issue where right clicking a folder in Columns View would open it",
+      "mergedAt": "2026-06-16T21:10:22Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18584",
+      "issueTitle": "Bug: Right-clicking a directory in column view opens it",
+      "issueLabels": [
+        "area - columns view"
+      ],
+      "affectedRevision": "76b8d0d8c51b7e6ef710da1ed47b76393893992f",
+      "fixedRevision": "588324128bd66278125553945177163bea4f526d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "files-18595",
+      "repository": "https://github.com/files-community/Files",
+      "license": "MIT",
+      "pullRequest": 18595,
+      "pullRequestUrl": "https://github.com/files-community/Files/pull/18595",
+      "title": "Fix: Fixed issue where opening shell flyouts sometimes closed the context menu",
+      "mergedAt": "2026-06-16T15:27:40Z",
+      "issueUrl": "https://github.com/files-community/Files/issues/18475",
+      "issueTitle": "Bug: Clicking on a 1st level choice (ex : Nanazip) in contextual menu makes the menu close itself",
+      "issueLabels": [
+        "area - context menu"
+      ],
+      "affectedRevision": "734831e332690a87b601e251ed7fbf3f002069c4",
+      "fixedRevision": "f9e69b28a6aaaa0c9970ca0e58356cac79552aab",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1643",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1643,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1643",
+      "title": "Updated extensions manager to handle CWE-22 & CWE-23",
+      "mergedAt": "2026-01-08T21:23:49Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1641",
+      "issueTitle": "Critical Path Traversal (Zip Slip) Vulnerability in DevToys Extension Installation.",
+      "issueLabels": [
+        "bug",
+        "app-kind:GUI",
+        "platforms:Windows"
+      ],
+      "affectedRevision": "bfeafa7f29267836d038d186d42647720fd82dd6",
+      "fixedRevision": "02fb7d46d9c663a4ee6ed968baa6a8810405047f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1457",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1457,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1457",
+      "title": "Fixed blank window on Linux",
+      "mergedAt": "2024-11-17T22:13:50Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1446",
+      "issueTitle": "Blank window",
+      "issueLabels": [
+        "bug",
+        "untriaged",
+        "platforms:Linux",
+        "app-kind:GUI"
+      ],
+      "affectedRevision": "6706cf5e3845a90589b18baf924095184c795ac1",
+      "fixedRevision": "3937fe7b9f3104e26c01b62358d2d799d852194a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1456",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1456,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1456",
+      "title": "Fixed issue where a blank window appears in Alt+Tab in Windows",
+      "mergedAt": "2024-11-17T22:13:36Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1455",
+      "issueTitle": "Blank window appearing in Alt+Tab on Window",
+      "issueLabels": [
+        "bug",
+        "app-kind:GUI",
+        "platforms:Windows"
+      ],
+      "affectedRevision": "453ffd1b342ad4237fa9b8f7c03589383bc8ab0b",
+      "fixedRevision": "6706cf5e3845a90589b18baf924095184c795ac1",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1429",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1429,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1429",
+      "title": " Fix GetChildElementById no access to elements inside Card",
+      "mergedAt": "2024-10-27T19:24:33Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1406",
+      "issueTitle": "[API] GetChildElementById doesn't work with Card",
+      "issueLabels": [
+        "bug",
+        "untriaged",
+        "app-kind:GUI"
+      ],
+      "affectedRevision": "0fddec07ee651aef31462c83b655e269002ee283",
+      "fixedRevision": "003e38b87a6d15082911e0e21778aa60fbc51d78",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1431",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1431,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1431",
+      "title": "Added support of per-extension assembly isolation",
+      "mergedAt": "2024-10-27T19:07:22Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1430",
+      "issueTitle": "Extension assembly isolation",
+      "issueLabels": [
+        "bug",
+        "app-kind:GUI"
+      ],
+      "affectedRevision": "b3a49f09ea723bb95ab2feb586534281f89a8494",
+      "fixedRevision": "0fddec07ee651aef31462c83b655e269002ee283",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1432",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1432,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1432",
+      "title": "Fixed sizing issue in Image Viewer",
+      "mergedAt": "2024-10-27T19:01:55Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1208",
+      "issueTitle": "Color Blindness Simulator page is not responsive (MacOS)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "be339a9f218b8a35d4bc1158dec344ebc7d3c255",
+      "fixedRevision": "b3a49f09ea723bb95ab2feb586534281f89a8494",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1425",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1425,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1425",
+      "title": "Fixed issue where context menu and drop down list may appear over the title bar",
+      "mergedAt": "2024-10-23T16:36:15Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1217",
+      "issueTitle": "Dropdown list extends off-screen in Language Settings",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "581b05fc1c740441758089845a053c103f00325c",
+      "fixedRevision": "a8f22e522727fe8ae91e06ac81ad42829390fcad",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1382",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1382,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1382",
+      "title": "Fixed a regression where Linux theme is not properly detected",
+      "mergedAt": "2024-10-23T15:34:20Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1381",
+      "issueTitle": "Linux: Use desktop portals to get dark theme information",
+      "issueLabels": [],
+      "affectedRevision": "4bbb9d159dcc3a7993a109bafb2e1f3e7f570019",
+      "fixedRevision": "d0344eb5ff9896ed19ce7bb93cb8329dc85401c4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1423",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1423,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1423",
+      "title": "Improved search accuracy",
+      "mergedAt": "2024-10-21T00:22:57Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1401",
+      "issueTitle": "Searching json not discover \"json formatter\"",
+      "issueLabels": [
+        "bug",
+        "app-kind:GUI",
+        "platforms:Windows"
+      ],
+      "affectedRevision": "3db6ee284de92c89ae9b617f1b91bca8cd5a668f",
+      "fixedRevision": "d50a877fc18f6872572d769d30162d54d4651822",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1421",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1421,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1421",
+      "title": "Fixed NuGet vulnerabilities",
+      "mergedAt": "2024-10-21T00:22:46Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1410",
+      "issueTitle": "SixLabors.ImageSharp 3.1.4 vulnerable",
+      "issueLabels": [
+        "bug",
+        "untriaged",
+        "app-kind:GUI",
+        "app-kind:CLI"
+      ],
+      "affectedRevision": "87dc5cac532d085affe996bee3bf70c5068e36ef",
+      "fixedRevision": "3db6ee284de92c89ae9b617f1b91bca8cd5a668f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-522",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 522,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/522",
+      "title": "Added \"One tab\" indentation for SQL Formatter",
+      "mergedAt": "2022-05-14T15:56:51Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/471",
+      "issueTitle": "Accessibility Issue : Tabs vs Spaces - SQL Formatter",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "b11f267ef738501bbf993c677013777cb764b1aa",
+      "fixedRevision": "9dae5cd3018ea53647df80a64182f848b874b0c2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1371",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1371,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1371",
+      "title": "New Crowdin updates",
+      "mergedAt": "2024-08-11T06:09:45Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1301",
+      "issueTitle": "Category name translation",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "78a727427f746f1dd8f0673fde58d9a518c88b16",
+      "fixedRevision": "785f47f1d1399069ea7287f92e784f31b666a060",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1350",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1350,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1350",
+      "title": "Reduced animations",
+      "mergedAt": "2024-08-07T01:05:15Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1269",
+      "issueTitle": "Lag When Expanding/Collapsing Sidebar on macOS",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ec4ce50e73d68aecfc664c86fc3f21a548ec5c6a",
+      "fixedRevision": "96f76d9ce9f88cc7387b8a023e5e0fec8cf520d6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1329",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1329,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1329",
+      "title": "[MacOS] added menu bar items for Copy, Cut, Paste, Select All",
+      "mergedAt": "2024-07-22T00:24:50Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1203",
+      "issueTitle": "[MacOS] Paste Shortcut is not working",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6b5f92b924c0ecf808700a6411c444bb7fc49ee2",
+      "fixedRevision": "191f3d7218d548169ec9b551acc2d4815cf16a69",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1321",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1321,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1321",
+      "title": "[Windows] the window may be off screen after unplugging a monitor",
+      "mergedAt": "2024-07-20T04:23:49Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1315",
+      "issueTitle": "Window opens offscreen and I can't move it",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "6cc42016876a3e423a6895286a11060ac4b1b9ec",
+      "fixedRevision": "6d56e37f2efddeb03031187154464c7fd373c99c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1328",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1328,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1328",
+      "title": "[Windows] Fixed icon for DevToys preview and Stable in MSIX",
+      "mergedAt": "2024-07-20T04:23:36Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1311",
+      "issueTitle": "New MS store icon looks off",
+      "issueLabels": [
+        "bug",
+        "untriaged"
+      ],
+      "affectedRevision": "b439eb067a5d178ec9f71afc7bf9001b91408eef",
+      "fixedRevision": "6cc42016876a3e423a6895286a11060ac4b1b9ec",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1299",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1299,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1299",
+      "title": "[Windows] fixed a bug where title bar's background color was misaligned",
+      "mergedAt": "2024-07-17T00:03:08Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1228",
+      "issueTitle": "Windows 11 misaligned title bar color",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "b071d39c581ed03452b7491ac48b58f59d5b7b8f",
+      "fixedRevision": "a9de87bbcccaf82e87e7e63fbe36f268d044ed0f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1284",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1284,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1284",
+      "title": "[MacOS] Fixed an issue where the app is completely blank on MacOS 15 Beta",
+      "mergedAt": "2024-07-17T00:02:22Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1279",
+      "issueTitle": "App stays blank forever in macos 15",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "10af3f58adf822c9d78a9b1d2b5e94cf1f7a0c2b",
+      "fixedRevision": "b071d39c581ed03452b7491ac48b58f59d5b7b8f",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1283",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1283,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1283",
+      "title": "Fix issue on NuGet install where DevToys.Api doesn't get to the build…",
+      "mergedAt": "2024-07-17T00:02:08Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1282",
+      "issueTitle": "DevToys extension : Struggling with nuget package",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "966a7677bc68f299fe89117670da6181c5489bae",
+      "fixedRevision": "10af3f58adf822c9d78a9b1d2b5e94cf1f7a0c2b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1265",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1265,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1265",
+      "title": "[Windows 10] Fixed lagging window",
+      "mergedAt": "2024-06-25T00:03:38Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1258",
+      "issueTitle": "Acrylic effect on Windows 10 causes performance issues, while not working at all",
+      "issueLabels": [
+        "bug",
+        "need more info"
+      ],
+      "affectedRevision": "93c9de0d6f2d933541225a0ad8fe777efae7fb08",
+      "fixedRevision": "b61f4e16d9058c3fd28360b3f914cfb5b5884f1b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1260",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1260,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1260",
+      "title": "Remove loading indication for Monaco",
+      "mergedAt": "2024-06-25T00:03:28Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1243",
+      "issueTitle": "laggy behavior after opening individual tools",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "08a556a8be03c6663d05d5e79aab6b82c1ab1208",
+      "fixedRevision": "93c9de0d6f2d933541225a0ad8fe777efae7fb08",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1259",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1259,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1259",
+      "title": "[Linux] Fixed crash when navigating between tools",
+      "mergedAt": "2024-06-25T00:03:12Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1194",
+      "issueTitle": "App Randomly Triggers Exceptions Between Page Loads",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "ee1070d0ef6020427d1220b9922a8b77fe188741",
+      "fixedRevision": "08a556a8be03c6663d05d5e79aab6b82c1ab1208",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1255",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1255,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1255",
+      "title": "Fixed a bug where Chinese language were unavailable",
+      "mergedAt": "2024-06-25T00:02:54Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1254",
+      "issueTitle": "DevToys 2.x: Hope to add simplified chinese  support",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f4314074ab43d9037f8840edf98d536446db6cde",
+      "fixedRevision": "ee1070d0ef6020427d1220b9922a8b77fe188741",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1223",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1223,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1223",
+      "title": "Fixed Windows 10 theme",
+      "mergedAt": "2024-06-17T15:31:16Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1191",
+      "issueTitle": "Windows color accent fully changes the UI theme",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "58f3414fcc88881db48ef4e65ac1ee4e185818cc",
+      "fixedRevision": "9a88b60743f207d9fc0acd1e033d0960abb9c4a7",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1226",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1226,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1226",
+      "title": "Fix bug where we can't restore the window when maximized on Windows 10/11",
+      "mergedAt": "2024-06-17T15:31:35Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1219",
+      "issueTitle": "Bug in behavior of maximizing window size on dual displays",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "9a88b60743f207d9fc0acd1e033d0960abb9c4a7",
+      "fixedRevision": "03958870c99d388bd3cba51442eee0f6b7898e41",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1205",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1205,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1205",
+      "title": "Fixed failure to access clipboard in MacOS",
+      "mergedAt": "2024-06-17T15:30:45Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1203",
+      "issueTitle": "[MacOS] Paste Shortcut is not working",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "81baa84d5fa4297cc384c6ef4a86cee3b9e8241d",
+      "fixedRevision": "8fe6c218f401d8f8de223c50d632f34f35474228",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1202",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1202,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1202",
+      "title": "Add DPI awareness in WPF app. fix #1200",
+      "mergedAt": "2024-06-17T15:30:20Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1200",
+      "issueTitle": "Crash on startup due to mismatched DPI",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "23efb0bd896e22517fc62d14c53b1e3e6920763b",
+      "fixedRevision": "8df10d81281e5a0582bb371a924652f95b79a5a6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1168",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1168,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1168",
+      "title": "Detect LongPath enabled on Windows",
+      "mergedAt": "2024-05-26T19:09:24Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1167",
+      "issueTitle": "Windows: Build Failure (DevToys.Business)",
+      "issueLabels": [
+        "bug",
+        "devtoys-v2.0"
+      ],
+      "affectedRevision": "8d4ea06742b0c6804c72ee7148b094b7e27c812c",
+      "fixedRevision": "9e465afec4c19b01c3b58f3d1681aae39d950d89",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "devtoys-1161",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "license": "MIT",
+      "pullRequest": 1161,
+      "pullRequestUrl": "https://github.com/DevToys-app/DevToys/pull/1161",
+      "title": "Safely handle misconfigured extensions",
+      "mergedAt": "2024-05-26T15:55:05Z",
+      "issueUrl": "https://github.com/DevToys-app/DevToys/issues/1160",
+      "issueTitle": "App safe mode (DevToys Ver.2)",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "0cdb70738d03214335f58b4ccde82f3f905f0294",
+      "fixedRevision": "8d4ea06742b0c6804c72ee7148b094b7e27c812c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "maui-34351",
+      "repository": "https://github.com/dotnet/maui",
+      "license": "MIT",
+      "pullRequest": 34351,
+      "pullRequestUrl": "https://github.com/dotnet/maui/pull/34351",
+      "title": "Fix Shell Navigating event not firing on ShellContent change",
+      "mergedAt": "2026-06-27T17:47:20Z",
+      "issueUrl": "https://github.com/dotnet/maui/issues/34318",
+      "issueTitle": "[Windows]  Shell.Navigating Event Not Triggered on Windows When Switching Tab Contents",
+      "issueLabels": [
+        "t/bug",
+        "platform/windows",
+        "area-controls-shell",
+        "s/verified",
+        "s/triaged",
+        "partner/syncfusion"
+      ],
+      "affectedRevision": "a1772a74fa2ba11d909339dfd090dd70f38a5efa",
+      "fixedRevision": "3ddaaf3c48dc80585382dcd73351618bed6547c4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "maui-36758",
+      "repository": "https://github.com/dotnet/maui",
+      "license": "MIT",
+      "pullRequest": 36758,
+      "pullRequestUrl": "https://github.com/dotnet/maui/pull/36758",
+      "title": "Fix grouped CollectionView section removal on iOS",
+      "mergedAt": "2026-07-26T19:30:44Z",
+      "issueUrl": "https://github.com/dotnet/maui/issues/34691",
+      "issueTitle": "[iOS] CollectionView (grouped): ArgumentOutOfRangeException in ObservableGroupedSource.GetGroupCount when removing a section",
+      "issueLabels": [
+        "t/bug",
+        "platform/ios",
+        "area-controls-collectionview",
+        "s/triaged"
+      ],
+      "affectedRevision": "11d03e23ffd831706933a09cbee116ebd3589939",
+      "fixedRevision": "1d3dd357825f0748e40170a1df6d7e6dfe68bac0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "maui-36746",
+      "repository": "https://github.com/dotnet/maui",
+      "license": "MIT",
+      "pullRequest": 36746,
+      "pullRequestUrl": "https://github.com/dotnet/maui/pull/36746",
+      "title": "Fix GradientBrush.GradientStops.Clear() leaks brushes when stops are shared",
+      "mergedAt": "2026-07-26T09:49:16Z",
+      "issueUrl": "https://github.com/dotnet/maui/issues/36743",
+      "issueTitle": "GradientBrush.GradientStops.Clear() leaks brushes when stops are shared",
+      "issueLabels": [
+        "t/bug",
+        "platform/macos",
+        "platform/windows",
+        "platform/android",
+        "area-drawing",
+        "platform/ios",
+        "s/verified",
+        "s/triaged",
+        "partner/syncfusion"
+      ],
+      "affectedRevision": "5e357c4d3db9a31a9dcb32550f9847420a4185d6",
+      "fixedRevision": "3fd966b05d879811cc719d7a29473dedee8b68b5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "maui-36097",
+      "repository": "https://github.com/dotnet/maui",
+      "license": "MIT",
+      "pullRequest": 36097,
+      "pullRequestUrl": "https://github.com/dotnet/maui/pull/36097",
+      "title": "Fix Path.Data and Path.RenderTransform visual tree leaks with shared resources",
+      "mergedAt": "2026-06-24T22:17:51Z",
+      "issueUrl": "https://github.com/dotnet/maui/issues/35860",
+      "issueTitle": "`Path.Data` / `Path.RenderTransform` leaks `Path` visual trees when using shared app-level `PathGeometry` or `ScaleTransform`",
+      "issueLabels": [
+        "t/bug",
+        "platform/android",
+        "area-drawing",
+        "platform/ios",
+        "s/verified",
+        "s/triaged",
+        "partner/syncfusion"
+      ],
+      "affectedRevision": "5079676a327de3fae24323aefc28bcfd9be6cf68",
+      "fixedRevision": "7cb6e69c66401de06cc1dfa0cd86c2dc13d14cb9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "maui-35893",
+      "repository": "https://github.com/dotnet/maui",
+      "license": "MIT",
+      "pullRequest": 35893,
+      "pullRequestUrl": "https://github.com/dotnet/maui/pull/35893",
+      "title": "Fix SearchHandler.QueryIcon, ClearIcon, and ClearPlaceholderIcon do not update dynamically at runtime",
+      "mergedAt": "2026-06-24T10:50:15Z",
+      "issueUrl": "https://github.com/dotnet/maui/issues/35736",
+      "issueTitle": "SearchHandler.QueryIcon, ClearIcon, and ClearPlaceholderIcon do not update dynamically at runtime",
+      "issueLabels": [
+        "t/bug",
+        "platform/macos",
+        "platform/windows",
+        "platform/android",
+        "platform/ios",
+        "area-controls-shell",
+        "s/verified",
+        "s/triaged",
+        "partner/syncfusion"
+      ],
+      "affectedRevision": "6f40d85e93dd4110e96b44791701dd7e7db5e3b3",
+      "fixedRevision": "55468a425e20efe453be8f3054cffc865f24d1bc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "lively-293",
+      "repository": "https://github.com/rocksdanister/lively",
+      "license": "GPL-3.0",
+      "pullRequest": 293,
+      "pullRequestUrl": "https://github.com/rocksdanister/lively/pull/293",
+      "title": "Multiple monitor fixes",
+      "mergedAt": "2021-02-05T15:48:01Z",
+      "issueUrl": "https://github.com/rocksdanister/lively/issues/25",
+      "issueTitle": "Display disconnect behavior change.",
+      "issueLabels": [
+        "enhancement"
+      ],
+      "affectedRevision": "c5886f659f5dbb72a6983461fa0a4cadea3ffdb1",
+      "fixedRevision": "b2ed6046a7411981885f0a5a83f375e859bb1990",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "lively-40",
+      "repository": "https://github.com/rocksdanister/lively",
+      "license": "GPL-3.0",
+      "pullRequest": 40,
+      "pullRequestUrl": "https://github.com/rocksdanister/lively/pull/40",
+      "title": "Incorrect mouse location on when using span monitor setup",
+      "mergedAt": "2020-04-15T09:04:48Z",
+      "issueUrl": "https://github.com/rocksdanister/lively/issues/34",
+      "issueTitle": "Span wallpaper & incorrect mouse location",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "fc5f45255a3d14179eedcbe8089f9710e7f3f5dd",
+      "fixedRevision": "967aca2d144681e00fd577400e5ca48e3512ab07",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23874",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23874,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23874",
+      "title": "fix(GLCanvasElement): blank canvas on physical iOS devices — probe GLES BGRA readback support",
+      "mergedAt": "2026-07-28T16:55:19Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23873",
+      "issueTitle": "GLCanvasElement renders a blank canvas on physical iOS devices (works in the iOS simulator)",
+      "issueLabels": [],
+      "affectedRevision": "b494147852839c22dc130992707e2e28d0bcf45e",
+      "fixedRevision": "53f6737de3b5499435cf7d71245e4fcbcbd6d81a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23290",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23290,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23290",
+      "title": "fix(x11): crash on first frame when software rendering",
+      "mergedAt": "2026-05-21T00:56:19Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23275",
+      "issueTitle": "[Skia X11] X11SoftwareRenderer.Flush() throws \"Nullable object must have a value\" on first frame when UpdateSize() has not yet run",
+      "issueLabels": [],
+      "affectedRevision": "90278c0a76c9810bd6f3ccf06173713d2828b1a5",
+      "fixedRevision": "b3352cd869edb3fed6a5d6a0dc80fb41101627d5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23877",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23877,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23877",
+      "title": "fix(itemcontainer): snapshot isOver before capture release",
+      "mergedAt": "2026-07-27T14:35:50Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23876",
+      "issueTitle": "SelectorBar/ItemsView items not selected on touch tap (Skia iOS/Android)",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "4015afd604200bf0d9afa4d1b0dc274381145326",
+      "fixedRevision": "524193c388c34e7c186ea3a7a610bda2d85ac1c5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23845",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23845,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23845",
+      "title": "fix(hr): reject UpdateFile requests issued before the first hot-reload status",
+      "mergedAt": "2026-07-27T14:34:45Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23838",
+      "issueTitle": "[HotReload] TryUpdateFilesAsync fails with a NullReferenceException when called before the first hot-reload status",
+      "issueLabels": [],
+      "affectedRevision": "5927220d673e9cfdcb13905b24fe0a7131f22545",
+      "fixedRevision": "4015afd604200bf0d9afa4d1b0dc274381145326",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23312",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23312,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23312",
+      "title": "fix: Correct inverted Shift+wheel scrolling",
+      "mergedAt": "2026-07-25T23:25:49Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/22007",
+      "issueTitle": "[Skia] mouse wheel + Shift scrolling is inverted",
+      "issueLabels": [
+        "project/pointers 🖱️"
+      ],
+      "affectedRevision": "d5ac98fa36e013291a864846c08d086f67723179",
+      "fixedRevision": "5927220d673e9cfdcb13905b24fe0a7131f22545",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-22492",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 22492,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/22492",
+      "title": "fix: macOS window behavior for borderless and windows without title bar",
+      "mergedAt": "2026-07-25T23:24:41Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/22400",
+      "issueTitle": "[Skia Desktop] TextBox keyboard input not working in Popup/Custom Dialog overlay on macOS",
+      "issueLabels": [],
+      "affectedRevision": "31343886eb05cb284b55fb1dcc0c8f9aecb30f12",
+      "fixedRevision": "5536808fede77d1acc6e365a244b83fa2de335e2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23867",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23867,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23867",
+      "title": "fix(hr): create missing parent directories when writing a new file",
+      "mergedAt": "2026-07-24T00:11:13Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23866",
+      "issueTitle": "[HR] Create-file edits fail with IO_PathNotFound_Path when the target directory does not exist (Hot Design page creation in Studio Live WASM)",
+      "issueLabels": [],
+      "affectedRevision": "5301ecb430f5cd9c2a45a5ebc954839f47bda3e6",
+      "fixedRevision": "14c147d6974e96cf55f371aefa73c25afdaef00b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23835",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23835,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23835",
+      "title": "fix(x11): Disable GDK frame sync on embedded webview window",
+      "mergedAt": "2026-07-23T16:55:52Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23159",
+      "issueTitle": "[X11] WebView2 crash on Linux",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "624a257aab8d17dc9ad08c0b8fcddef28a494992",
+      "fixedRevision": "02b5732f5627b763803dd979c4e7ac9ae1be80d8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23827",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23827,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23827",
+      "title": "fix(textbox): Drop iOS autocorrect autospace on caret move",
+      "mergedAt": "2026-07-23T18:27:40Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23818",
+      "issueTitle": "Skia iOS: TextBox inserts a stray space when moving the caret by tap",
+      "issueLabels": [],
+      "affectedRevision": "db3153f0bada0320c45e787c7b5a678e50ff270a",
+      "fixedRevision": "5301ecb430f5cd9c2a45a5ebc954839f47bda3e6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23851",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23851,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23851",
+      "title": "fix(hr): suppress Debug assembly version attributes via the DevServer targets",
+      "mergedAt": "2026-07-23T13:14:42Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23839",
+      "issueTitle": "[Sdk] Bake the Debug-only 'GenerateAssemblyInfo=false' hot-reload workaround into the Uno.Sdk",
+      "issueLabels": [],
+      "affectedRevision": "ab4a3ab25fac8a1e08e3a4fef8eeebce1e8f30b9",
+      "fixedRevision": "1366576791efc6aaf39eeae3799ce84c2d428e31",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23795",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23795,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23795",
+      "title": "fix(skia): Load WebView2Loader under dotnet host",
+      "mergedAt": "2026-07-23T00:40:13Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23794",
+      "issueTitle": "[WebView2][Skia/Win32] webview2aot backend fails to load WebView2Loader.dll when launched via `dotnet App.dll`",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "9b215cfb4ee928897bb0241ba705c13dd36dfec7",
+      "fixedRevision": "3a4f77a1a2ddc1f4afde5acd78ebc9e55e34cc69",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23727",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23727,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23727",
+      "title": "fix: macOS TextBox keyboard navigation shortcuts",
+      "mergedAt": "2026-07-22T15:22:50Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23647",
+      "issueTitle": "Keyboard text navigation shortcuts broken on macOS",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "7f66b06b6a62473b4a2488b7aa4a91172a496972",
+      "fixedRevision": "ff7263f268b991ba374692d3e33ec4efebe7c788",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23789",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23789,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23789",
+      "title": "fix(hr): gate UpdateFile requests on workspace initialization (spec 050)",
+      "mergedAt": "2026-07-21T13:58:41Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23787",
+      "issueTitle": "Hot reload: UpdateFile requests received before the workspace is initialized corrupt the delta baseline",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "e84f849127f6a11ceb24a2f4e30abfbc5931e846",
+      "fixedRevision": "dd48d866b5c7a6f70703e969fd52ff8cd0af0eaa",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23736",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23736,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23736",
+      "title": "fix(x11): Fix WebView2 native element embedding on WSLg (Weston/XWayland)",
+      "mergedAt": "2026-07-16T19:43:19Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23735",
+      "issueTitle": "WebView2 is not displayed on the X11 Skia target under WSLg (Weston/XWayland)",
+      "issueLabels": [],
+      "affectedRevision": "afb6871a6aa4453a164d1b77460eaa5eb378f802",
+      "fixedRevision": "21bf1ad68954ba329f7ff6d7673feff2be4b6205",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23709",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23709,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23709",
+      "title": "fix(xaml): seal the auto-generated XAML code-behind to avoid ENC0004 rude edits",
+      "mergedAt": "2026-07-09T21:40:26Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23708",
+      "issueTitle": "XAML codegen: implicit Page/Control code-behind is internal/non-sealed → ENC0004 rude edit under hot reload",
+      "issueLabels": [],
+      "affectedRevision": "69a69c9a28310a9399f7cb0c3c3e9ca4cbcde8ed",
+      "fixedRevision": "efcde1c7ec6cddde480319f2cc88d1323038b468",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23753",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23753,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23753",
+      "title": "fix(focus): Prevent detached elements from receiving focus",
+      "mergedAt": "2026-07-16T13:46:17Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23750",
+      "issueTitle": "Detached elements can receive or retain keyboard focus",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "b3a8f18c36feb4b8588ecd7d58738d7d89c3bd96",
+      "fixedRevision": "9ca702cd1ba5d91278216680148c49e41d01873e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23726",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23726,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23726",
+      "title": "fix(AsyncInfo): Remove incorrect `NotImplemented` attribute from `AsyncInfo.Run<TResult>`",
+      "mergedAt": "2026-07-15T13:29:32Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23725",
+      "issueTitle": "Remove incorrect `NotImplemented` attribute from `AsyncInfo.Run<TResult>`",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "3c02722ed2f114282c0cfa22d6ab92cba87f43aa",
+      "fixedRevision": "0036d02f7b35865034187a9870e481f485731ef9",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-22796",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 22796,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/22796",
+      "title": "fix: Map FileAccessMode to appropriate FileMode in StorageFile.OpenStreamAsync",
+      "mergedAt": "2026-07-15T07:41:59Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/21311",
+      "issueTitle": "`StorageFile.Local.OpenStreamAsync` always use `File.Open` instead of the `FileAccessMode` argument",
+      "issueLabels": [
+        "area/storage 📦"
+      ],
+      "affectedRevision": "6cebf8dc3940db2de0f653e2a6422819ad85600c",
+      "fixedRevision": "f3d64ea29889ea1d5d7352bd9c081964b4f31ba5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23743",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23743,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23743",
+      "title": "fix(devserver): forward host logs to console in direct mode",
+      "mergedAt": "2026-07-14T15:46:33Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23742",
+      "issueTitle": "DevServer host logs (incl. Hot Reload) not visible in IDE output (e.g. VS Code)",
+      "issueLabels": [],
+      "affectedRevision": "5f0296c581e1aa286752f4672b5cc60eb889896c",
+      "fixedRevision": "73b13dfb6fd9de1725a3ab216535335b238e4f9c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-23572",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 23572,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/23572",
+      "title": "fix(wasm): Map forward mouse button to XButton2",
+      "mergedAt": "2026-07-12T06:00:37Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/23509",
+      "issueTitle": "[WASM] Mouse forward button reports as mouse back button",
+      "issueLabels": [
+        "triage/untriaged"
+      ],
+      "affectedRevision": "77edbf0cca799bd953e44283cb6bfa2a2c97c26a",
+      "fixedRevision": "0caeb14d69108eba0a759fcf957ab7a821654d89",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "uno-22138",
+      "repository": "https://github.com/unoplatform/uno",
+      "license": "Apache-2.0",
+      "pullRequest": 22138,
+      "pullRequestUrl": "https://github.com/unoplatform/uno/pull/22138",
+      "title": "fix: Emit bindings on controls that have a companion markup extension",
+      "mergedAt": "2026-07-10T13:29:25Z",
+      "issueUrl": "https://github.com/unoplatform/uno/issues/21992",
+      "issueTitle": "Binding codes are not emitted when the type `{Control}Extension` exists in the same namespace",
+      "issueLabels": [
+        "area/code-generation",
+        "area/xaml-reader",
+        "kind/papercut"
+      ],
+      "affectedRevision": "f445a7b303f6022d43e35ab8137202e69c789a43",
+      "fixedRevision": "496158c9917208b4869548f92af08b793a63ec81",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4555",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4555,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4555",
+      "title": "Use WindowInteropHelper to get the window handle",
+      "mergedAt": "2025-09-12T17:03:58Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4554",
+      "issueTitle": "Windows not movable with .NET 10",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "e4bb7608cb108c377ea877118c3113b4565a62bc",
+      "fixedRevision": "8d2220df9196b37f51acc730a16f7add5e170fa4",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4471",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4471,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4471",
+      "title": "Change SplitView to ContentControl",
+      "mergedAt": "2024-03-05T08:24:19Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4468",
+      "issueTitle": "Bindings are broken in SplitView",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "d432fcc68c42025e6cffa57910bd97e2901efa2b",
+      "fixedRevision": "8f1d02b457d21910fb0cedfff28b750db60ee6ee",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4446",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4446,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4446",
+      "title": "Add new property CloseOnIconDoubleClick to MetroWindow",
+      "mergedAt": "2023-12-10T21:10:38Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4445",
+      "issueTitle": "MetroWindow: Application Crash on Double-Clicking Upper Left Icon",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "28bf41397b28dc738bf4db634994a4afcec826ad",
+      "fixedRevision": "c28bcced2e7a045cfc12bfce41a0f6e4068264a0",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4412",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4412,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4412",
+      "title": "Make GetSelectedTimeFromGUI virtual",
+      "mergedAt": "2023-12-08T22:24:37Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4274",
+      "issueTitle": "DateTimePicker no longer supports milliseconds.",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "833cf44681e102c522c7f6e1d6984f101202bc48",
+      "fixedRevision": "924425fd8dc76d05680cd179172d154b3ea0b2c2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4403",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4403,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4403",
+      "title": "Fix HSV-Invalidation",
+      "mergedAt": "2023-07-06T10:11:06Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4402",
+      "issueTitle": "Color Canvas Background Color is not updated",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "3fce0224bcdc62112dabecbb3757a438559bf86e",
+      "fixedRevision": "2fb0e1b0d126739e2a54b207d86ebeed9ae270dc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4380",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4380,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4380",
+      "title": "Fixes #4379 by using NonClientControlProperties where required",
+      "mergedAt": "2023-02-06T22:11:02Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4379",
+      "issueTitle": "[DEV] Wrong colour for mouse-over of the close button",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "ac945ce8a4cdc98867652a92325adedfe6cdf4a1",
+      "fixedRevision": "df8a3eb689caa921b936c4aeba15f5fe2bb57163",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4376",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4376,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4376",
+      "title": "fix for GH #4375",
+      "mergedAt": "2023-01-02T20:39:20Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4375",
+      "issueTitle": "MultiSelectionComboBox looks like it's disabled in dark mode.",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "2818c8a7114c0d386d0191f85f0bf68953bff753",
+      "fixedRevision": "68658b082f4e043b5d5ca78584242c00bb521a6a",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4076",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4076,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4076",
+      "title": "Fixed issue #4072",
+      "mergedAt": "2021-04-20T14:35:18Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4072",
+      "issueTitle": "Running Window in another Thread results in a crash",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "cab7d25670fddd30314e189741d947214e4a8790",
+      "fixedRevision": "d38b21d0f8d1f2673f30dd8e15c62b3c1366c874",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-3970",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 3970,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/3970",
+      "title": "Changing the binding for ValidationError.ErrorContent to mode=OneTime…",
+      "mergedAt": "2020-11-21T14:07:51Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/3969",
+      "issueTitle": "Memory leak in MahApps.Templates.ValidationError ",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "2ab3d8c5f012548e27e84e3093e206f0581b6aef",
+      "fixedRevision": "0fbb6e1d94d9edd166b355aa96baaca1ba0aa105",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4364",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4364,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4364",
+      "title": "fix: #4363 MultiSelectionComboBox item duplicating",
+      "mergedAt": "2022-11-22T21:06:33Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4363",
+      "issueTitle": "MultiSelectionComboBox item duplicating",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "6bce9f8733318a7f1f50ff112f834e917e766ae8",
+      "fixedRevision": "2818c8a7114c0d386d0191f85f0bf68953bff753",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4300",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4300,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4300",
+      "title": "Update ControlzEx to version 6.0",
+      "mergedAt": "2022-08-17T13:52:46Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/3867",
+      "issueTitle": "MetroWindow not detectable by applications as Screen2Gif and WinSnap",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "05906a202087db16757411e2438022d9f32278c5",
+      "fixedRevision": "8f28aba44d5ce661b4b982ce1f44ff6b2b71e61e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4332",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4332,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4332",
+      "title": "Improve Square button disabled style",
+      "mergedAt": "2022-07-15T22:24:23Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4330",
+      "issueTitle": "Square Button light theme disabled status is too subtle to notice... ",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "70fb2b7210aee4f5b9ba750e277740d6dac0e9eb",
+      "fixedRevision": "7202fa85345f012d007ffd6df6106c4557ab83f8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4087",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4087,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4087",
+      "title": "Fix bug #4083",
+      "mergedAt": "2021-04-20T14:49:48Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4083",
+      "issueTitle": "Bug at TimePicker when IsClockVisible=\"False\"",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "d38b21d0f8d1f2673f30dd8e15c62b3c1366c874",
+      "fixedRevision": "0914c1f53f2928fa005984f9d87cd3613482f14d",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4319",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4319,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4319",
+      "title": "Don't change NUD value on lost focus event (because of binding problems)",
+      "mergedAt": "2022-06-30T15:42:25Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4257",
+      "issueTitle": "Value binding to NumericUpDown.Value bleeds into another instance of NumericUpDown within the same TabControl",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "c1992b0538941d737e2e3a2abdd738554f855e55",
+      "fixedRevision": "d45cde9ad2758ecfc9f19c7c338abc00878e2d69",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4317",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4317,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4317",
+      "title": "Allow set the thumb height of the Win10 slider style",
+      "mergedAt": "2022-06-29T16:01:40Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4287",
+      "issueTitle": "Slider (Win 10 Default Style) Thumb Height",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "70959ceaac66dfa2bd408e247a5658456b223c72",
+      "fixedRevision": "c1992b0538941d737e2e3a2abdd738554f855e55",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4310",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4310,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4310",
+      "title": "Fix scrolling and width of RichTextBox",
+      "mergedAt": "2022-06-21T13:25:36Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4124",
+      "issueTitle": "RichTextBox superfluous scrollbar",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "0d15780047abf9014c5125abfc6de01a7174cbc0",
+      "fixedRevision": "cd7a85fadd43fa5f8328dfb8653f3ab663466247",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4259",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4259,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4259",
+      "title": "Fix MultiSelectionComboBox SelectedItems Duplicate",
+      "mergedAt": "2022-02-08T00:17:00Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4245",
+      "issueTitle": "MultiSelectionComboBox SelectedItems Duplicate",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "628a03187f8ce835c3ff43b17df58c0a704d4670",
+      "fixedRevision": "17f51ef475452b92c2e248e047ec4de46a010ab2",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4240",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4240,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4240",
+      "title": "Change Flyout header template to ControlTemplate",
+      "mergedAt": "2021-12-31T15:13:41Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/3916",
+      "issueTitle": "Bound header value of flyout causes exception when changing data context",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "a9813bcb39d819b231ff3d100a87b1e3ea3fdad7",
+      "fixedRevision": "ed4efa1b10bbee63605b8b4deda7a068ba987bfe",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4237",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4237,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4237",
+      "title": "Add fallback value to floating message converters",
+      "mergedAt": "2021-12-28T16:19:52Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4217",
+      "issueTitle": "Binding Information messages - slowing down performance (System.Windows.Data Information: 10)",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "1474e63b88497f95d6854aebf250cec727c80181",
+      "fixedRevision": "906b1451d02f3131333438b89de39f20466c6191",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4233",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4233,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4233",
+      "title": "Fix HamburgerButton visibility",
+      "mergedAt": "2021-12-27T11:07:00Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4093",
+      "issueTitle": "HamburgerMenu // DisplayMode \"Overlay\" // HamburgerButton collapsed",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "a0f8dc3389a0d1171813a2057c3bf8b3478c9cbd",
+      "fixedRevision": "da194d3e3eec0f5344ad5c3b283711199c1f706e",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4230",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4230,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4230",
+      "title": "Fix incorrect visuals after changing visibility",
+      "mergedAt": "2021-12-15T22:46:19Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4210",
+      "issueTitle": "RangeSlider displayed incorrect, when the values are manipulated while Collapsed",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "d2d4f9334c70fa1b93798df29d5cdec28b49680e",
+      "fixedRevision": "a0f8dc3389a0d1171813a2057c3bf8b3478c9cbd",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4195",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4195,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4195",
+      "title": "Fix BindingExpression errors to SelectedHSVColor and SelectedColor",
+      "mergedAt": "2021-10-16T22:33:05Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4157",
+      "issueTitle": "Xaml reports binding errors when ColorPicker is in Flyout",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "1f2a9ae66a5ec19dac4af98f13d05eae2ebfd4b2",
+      "fixedRevision": "46e35f1a4f423ccccd9d9a28c5fe4a4d752ab9d8",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4220",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4220,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4220",
+      "title": "Refactoring and fixing dialogs",
+      "mergedAt": "2021-12-02T10:56:08Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/2400",
+      "issueTitle": "Modal dialogs can be bypassed with keyboard navigation",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "85f3fe98dbadc3543bd8878f1b880916ee19286b",
+      "fixedRevision": "330d211958f16ddd6480031fd340fa52dafa7c59",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4215",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4215,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4215",
+      "title": "Improve flat toggle button disabled checked style",
+      "mergedAt": "2021-11-27T11:23:00Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4211",
+      "issueTitle": "ToggleButton Style when disabled and checked.",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "35f2b40bbf75b26e0a57c973c39c8664b58c7980",
+      "fixedRevision": "85f3fe98dbadc3543bd8878f1b880916ee19286b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4213",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4213,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4213",
+      "title": "Add an automation peer for the ProgressRing control",
+      "mergedAt": "2021-11-26T16:44:18Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4212",
+      "issueTitle": "Unable to find Progress ring using automation identifier",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "bb9b7aef5350aaa5685ee28518afa4a7abadfb35",
+      "fixedRevision": "11a02732fd807fc71fe7a77c1693008087a9b6fc",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4208",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4208,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4208",
+      "title": "Toggle UseNoneWindowStyle should return to correct state of ShowTitleBar",
+      "mergedAt": "2021-11-10T22:21:15Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4169",
+      "issueTitle": "Setting false in UseNoneWindowStyle does not return to correct state",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "5fffb169db9517dd20b4b797a983f6f8ab3ce72e",
+      "fixedRevision": "33f8abb8dee30fbe8b7c90ca844814f2569b1e37",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4198",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4198,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4198",
+      "title": "(#4197) Floating Watermark should only be visible if it's not empty",
+      "mergedAt": "2021-10-22T22:03:00Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4197",
+      "issueTitle": "TextBox Watermark still displayed even if empty ",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "f024a8a67e18672aefaaa948ae79b842c7ad3531",
+      "fixedRevision": "58b6bfd6db9dcac8b17c17b15afb8242bec679ac",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4196",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4196,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4196",
+      "title": "Add Tests for MultiSelectionHelper",
+      "mergedAt": "2021-10-21T13:33:59Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4161",
+      "issueTitle": "The `MultiSelectorHelper` crashes in some rare cases",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "cf98cc4d759c93b2f8541078f2c57767e5d533d7",
+      "fixedRevision": "a6f8fdf4aa84f845f32f76ce709bec57c29b8baa",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4190",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4190,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4190",
+      "title": "Fix wrong WatermarkAlignment for NUD",
+      "mergedAt": "2021-10-10T20:47:52Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4189",
+      "issueTitle": "WatermarkAlignment doesn't work for NumericUpDown",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "ee63390e64f4688ca049bafb8a0c74f224a4ecb9",
+      "fixedRevision": "d73d2d04c7f5c86fc13799795f58fa75cec6efb6",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4133",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4133,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4133",
+      "title": "Fix wrong translation for color names",
+      "mergedAt": "2021-06-29T10:08:41Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4131",
+      "issueTitle": "ColorPicker: add (easier) option to ignore automatic translation of color names",
+      "issueLabels": [
+        "Feature Request"
+      ],
+      "affectedRevision": "4c13d5ced6ed4d873348b36b3ce152c135d59345",
+      "fixedRevision": "00ec156ec06ac6a66828683093a94708adf948bf",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4123",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4123,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4123",
+      "title": "Fix getting the wrong Ancestor (ScrollViewer) at CustomValidationPopup",
+      "mergedAt": "2021-06-10T14:22:09Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4117",
+      "issueTitle": "CustomValidationPopup: The specified Visual is not an ancestor of this Visual",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "5c5fd3925e301d0bb8b5a5b7ae057afbf7e57bc5",
+      "fixedRevision": "54c0b0a821447125ad7596a2eae086a86cfc8e6c",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "mahapps.metro-4122",
+      "repository": "https://github.com/MahApps/MahApps.Metro",
+      "license": "MIT",
+      "pullRequest": 4122,
+      "pullRequestUrl": "https://github.com/MahApps/MahApps.Metro/pull/4122",
+      "title": "Fix position of ValidationErrorTemplate together with ValidatesOnExceptions",
+      "mergedAt": "2021-06-10T14:07:05Z",
+      "issueUrl": "https://github.com/MahApps/MahApps.Metro/issues/4120",
+      "issueTitle": "ValidatesOnExceptions=True causes ValidationErrorTemplate to jump around",
+      "issueLabels": [
+        "Bug"
+      ],
+      "affectedRevision": "80792848a392d40a642ebe8ecd895c71335204ff",
+      "fixedRevision": "5c5fd3925e301d0bb8b5a5b7ae057afbf7e57bc5",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pyqt-fluent-widgets-875",
+      "repository": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets",
+      "license": "GPL-3.0",
+      "pullRequest": 875,
+      "pullRequestUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/pull/875",
+      "title": "Make InfoBadge transparent for mouse event",
+      "mergedAt": "2024-05-12T13:01:39Z",
+      "issueUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/issues/870",
+      "issueTitle": "[Bug]: InfoBadge covers navigation menu, but it can't be clicked.",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f618551e7899e511366da4cda6aab95d5a89c34b",
+      "fixedRevision": "2012558350f1ef54801702cdf784b0f3886d615b",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pyqt-fluent-widgets-819",
+      "repository": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets",
+      "license": "GPL-3.0",
+      "pullRequest": 819,
+      "pullRequestUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/pull/819",
+      "title": "Fix #818: Disable IME for PasswordLineEdit",
+      "mergedAt": "2024-03-24T13:57:18Z",
+      "issueUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/issues/818",
+      "issueTitle": "[Bug]: 中文输入法与密码框",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "4b9e18125eeb477fe44a4bda733c567d45b4ebd3",
+      "fixedRevision": "5676acb83db723cd51dfbe5c2d23acf2b9903964",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pyqt-fluent-widgets-82",
+      "repository": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets",
+      "license": "GPL-3.0",
+      "pullRequest": 82,
+      "pullRequestUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/pull/82",
+      "title": "fix: #41",
+      "mergedAt": "2023-04-04T13:16:26Z",
+      "issueUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/issues/41",
+      "issueTitle": "RoundMenu在父组件隐藏后子菜单不能正常隐藏",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "d6cda6ed583c3daf50eb8bbb594e6dcaa76c64c3",
+      "fixedRevision": "cae37b4f780d20b935ca40c9c7ba7b9f7826a365",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "pyqt-fluent-widgets-31",
+      "repository": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets",
+      "license": "GPL-3.0",
+      "pullRequest": 31,
+      "pullRequestUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/pull/31",
+      "title": "fixes #30",
+      "mergedAt": "2023-03-21T14:06:52Z",
+      "issueUrl": "https://github.com/zhiyiYo/PyQt-Fluent-Widgets/issues/30",
+      "issueTitle": "combobox下拉选项宽度不一致",
+      "issueLabels": [],
+      "affectedRevision": "3c3ef14931b98998342bb6a13c601ad0558f04e7",
+      "fixedRevision": "0295d76438ce6559df0adf4c92430cd12979e525",
+      "qualification": "unqualified"
+    },
+    {
+      "id": "microsoft-ui-xaml-11211",
+      "repository": "https://github.com/microsoft/microsoft-ui-xaml",
+      "license": "MIT",
+      "pullRequest": 11211,
+      "pullRequestUrl": "https://github.com/microsoft/microsoft-ui-xaml/pull/11211",
+      "title": "Add missing Windows versions to bug report template",
+      "mergedAt": "2026-07-13T18:50:28Z",
+      "issueUrl": "https://github.com/microsoft/microsoft-ui-xaml/issues/10622",
+      "issueTitle": "Bug title:Bug title: The bug template target Windows version is missing versions 26120, 26200",
+      "issueLabels": [
+        "bug"
+      ],
+      "affectedRevision": "f9fe57aab95d7668d52e134ca55a9723387997a7",
+      "fixedRevision": "3cae15f071f1ab8565f9a7592dbf27f04bafe651",
+      "qualification": "unqualified"
+    }
+  ],
+  "perRepository": [
+    {
+      "repository": "files-community/Files",
+      "license": "MIT",
+      "error": null,
+      "candidates": 33,
+      "rejected": 67
+    },
+    {
+      "repository": "DevToys-app/DevToys",
+      "license": "MIT",
+      "error": null,
+      "candidates": 29,
+      "rejected": 71
+    },
+    {
+      "repository": "dotnet/maui",
+      "license": "MIT",
+      "error": null,
+      "candidates": 5,
+      "rejected": 95
+    },
+    {
+      "repository": "rocksdanister/lively",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 2,
+      "rejected": 45
+    },
+    {
+      "repository": "unoplatform/uno",
+      "license": "Apache-2.0",
+      "error": null,
+      "candidates": 21,
+      "rejected": 79
+    },
+    {
+      "repository": "MahApps/MahApps.Metro",
+      "license": "MIT",
+      "error": null,
+      "candidates": 32,
+      "rejected": 68
+    },
+    {
+      "repository": "zhiyiYo/PyQt-Fluent-Widgets",
+      "license": "GPL-3.0",
+      "error": null,
+      "candidates": 4,
+      "rejected": 62
+    },
+    {
+      "repository": "microsoft/microsoft-ui-xaml",
+      "license": "MIT",
+      "error": null,
+      "candidates": 1,
+      "rejected": 99
+    },
+    {
+      "repository": "rayenghanmi/RyTuneX",
+      "license": "AGPL-3.0",
+      "error": null,
+      "candidates": 0,
+      "rejected": 8
+    }
+  ],
+  "digest": "sha256:aad8e4df52a1b809b6e6ab7aa3637a1bbd49cdcd4ecb3d89bafe94ae6d90103a"
+}
