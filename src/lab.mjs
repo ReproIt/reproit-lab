@@ -14,6 +14,7 @@ import {
   runNativeRunnerPlan,
   validateNativeRunnerSpec,
 } from './native-runner.mjs';
+import { recallFunnelFromTargets } from './recall-funnel.mjs';
 import { runServiceStack } from './service-stack.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -472,6 +473,30 @@ function completeExecutionProof(proof) {
     && proof.observationReachedRuns === proof.completedRuns;
 }
 
+function exactCommit(revision) {
+  return typeof revision === 'string' && /^[0-9a-f]{40}$/.test(revision);
+}
+
+function independentCampaigns(affected, fixed, revisions) {
+  return affected?.status === 'verified'
+    && fixed?.status === 'verified'
+    && affected.applicationId
+    && affected.applicationId === fixed.applicationId
+    && affected.campaignId
+    && fixed.campaignId
+    && affected.campaignId !== fixed.campaignId
+    && affected.commit === revisions?.pinned?.revision
+    && fixed.commit === revisions?.fixed?.revision;
+}
+
+function exactNativeEvidence(nativeEvidence, revisions) {
+  if (nativeEvidence?.required === false) return true;
+  return nativeEvidence?.status === 'verified'
+    && nativeEvidence.commit === revisions?.pinned?.revision
+    && nativeEvidence.reset === 'verified'
+    && nativeEvidence.cleanup === 'verified';
+}
+
 function promotionGate({
   evidence,
   reproduction,
@@ -480,6 +505,9 @@ function promotionGate({
   neighboringBehavior,
   revisions,
   review,
+  affectedCampaign,
+  fixedCampaign,
+  nativeEvidence,
 }, minimumRuns) {
   const gates = {
     violation: evidence?.status === 'VIOLATION',
@@ -490,13 +518,20 @@ function promotionGate({
     fixedExecutionReached: completeExecutionProof(negativeControl),
     minimized: shrink?.status === 'verified_by_fuzz',
     neighboringBehavior: neighboringBehavior?.status === 'verified',
-    pinnedRevision: revisions?.pinned?.status === 'evaluated',
-    fixedRevision: revisions?.fixed?.status === 'evaluated',
-    currentMain: revisions?.currentMain?.status === 'evaluated',
+    independentAffectedAndFixedCampaigns: Boolean(
+      independentCampaigns(affectedCampaign, fixedCampaign, revisions),
+    ),
+    pinnedRevision: revisions?.pinned?.status === 'evaluated'
+      && exactCommit(revisions?.pinned?.revision),
+    fixedRevision: revisions?.fixed?.status === 'evaluated'
+      && exactCommit(revisions?.fixed?.revision),
+    currentMain: revisions?.currentMain?.status === 'evaluated'
+      && exactCommit(revisions?.currentMain?.revision),
+    exactCommitNativeEvidence: exactNativeEvidence(nativeEvidence, revisions),
     manualReview: review?.status === 'verified',
   };
   return {
-    status: Object.values(gates).every(Boolean) ? 'pr_ready' : 'needs_evidence',
+    status: Object.values(gates).every(Boolean) ? 'promotion_ready' : 'needs_evidence',
     minimumReproductionRuns: minimumRuns,
     gates,
   };
@@ -700,10 +735,36 @@ function selectTargets() {
 
 function writeReport(results, reportDir = REPORTS) {
   ensure(reportDir);
-  const canonical = { schemaVersion: 2, manifestDigest: `sha256:${sha256(JSON.stringify(manifest))}`, targets: [...results].sort((a, b) => a.id.localeCompare(b.id)) };
+  const targets = [...results].sort((a, b) => a.id.localeCompare(b.id));
+  const canonical = {
+    schemaVersion: 3,
+    manifestDigest: `sha256:${sha256(JSON.stringify(manifest))}`,
+    recallFunnel: recallFunnelFromTargets(targets),
+    targets,
+  };
   writeFileSync(join(reportDir, 'latest.json'), JSON.stringify(canonical, null, 2) + '\n');
-  const lines = ['# Reproit Lab', '', '| Target | Platform | Status | Promotions | Phases |', '|---|---|---|---|---|'];
-  for (const t of canonical.targets) lines.push(`| ${t.id} | ${t.platform} | ${t.status} | ${(t.promotions || []).filter((p) => p.status === 'pr_ready').length}/${(t.promotions || []).length} PR-ready | ${(t.phases || []).map((p) => `${p.kind}:${p.status}`).join(', ') || '-'} |`);
+  const funnel = canonical.recallFunnel.stages
+    .map((stage) => `${stage.stage}:${stage.count}`)
+    .join(', ');
+  const lines = [
+    '# Reproit Lab',
+    '',
+    `Recall funnel: ${funnel}`,
+    `Largest drop-off: ${canonical.recallFunnel.largestDropoff?.stage ?? 'none'}`,
+    '',
+    '| Target | Platform | Status | Promotions | Phases |',
+    '|---|---|---|---|---|',
+  ];
+  for (const target of canonical.targets) {
+    const ready = (target.promotions || [])
+      .filter((promotion) => promotion.status === 'promotion_ready').length;
+    const phases = (target.phases || [])
+      .map((phase) => `${phase.kind}:${phase.status}`).join(', ');
+    lines.push(
+      `| ${target.id} | ${target.platform} | ${target.status} | ${ready}/`
+      + `${(target.promotions || []).length} promotion-ready | ${phases || '-'} |`,
+    );
+  }
   lines.push('', 'Raw logs and Reproit evidence are under `artifacts/` (gitignored).');
   writeFileSync(join(reportDir, 'latest.md'), lines.join('\n') + '\n');
 }

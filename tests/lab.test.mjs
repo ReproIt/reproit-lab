@@ -200,7 +200,10 @@ test('reproduction requires structured check JSON and never infers from exit zer
   );
 });
 
-test('promotion fails closed until every PR evidence gate is explicit', () => {
+test('promotion fails closed until every exact evidence gate is explicit', () => {
+  const affectedCommit = 'a'.repeat(40);
+  const fixedCommit = 'b'.repeat(40);
+  const currentCommit = 'c'.repeat(40);
   const candidate = {
     evidence: { status: 'VIOLATION' },
     reproduction: {
@@ -224,10 +227,19 @@ test('promotion fails closed until every PR evidence gate is explicit', () => {
     shrink: { status: 'verified_by_fuzz' },
     neighboringBehavior: { status: 'verified' },
     revisions: {
-      pinned: { status: 'evaluated' },
-      fixed: { status: 'evaluated' },
-      currentMain: { status: 'not_run' },
+      pinned: { revision: affectedCommit, status: 'evaluated' },
+      fixed: { revision: fixedCommit, status: 'evaluated' },
+      currentMain: { revision: currentCommit, status: 'not_run' },
     },
+    affectedCampaign: {
+      status: 'verified', applicationId: 'example-app',
+      campaignId: 'affected-1', commit: affectedCommit,
+    },
+    fixedCampaign: {
+      status: 'verified', applicationId: 'example-app',
+      campaignId: 'fixed-1', commit: fixedCommit,
+    },
+    nativeEvidence: { required: false },
   };
   const blocked = promotionGate(candidate, 3);
   assert.equal(blocked.status, 'needs_evidence');
@@ -240,7 +252,7 @@ test('promotion fails closed until every PR evidence gate is explicit', () => {
   assert.equal(fixedBlocked.gates.fixedExecutionReached, false);
   candidate.revisions.currentMain.status = 'evaluated';
   candidate.review = { status: 'verified' };
-  assert.equal(promotionGate(candidate, 3).status, 'pr_ready');
+  assert.equal(promotionGate(candidate, 3).status, 'promotion_ready');
 });
 
 test('report output is sorted and excludes runtime metadata', () => {
@@ -250,8 +262,12 @@ test('report output is sorted and excludes runtime metadata', () => {
     { id: 'a', revision: 'b', platform: 'tui', status: 'pass', phases: [] },
   ], dir);
   const report = JSON.parse(readFileSync(join(dir, 'latest.json'), 'utf8'));
-  assert.equal(report.schemaVersion, 2);
+  assert.equal(report.schemaVersion, 3);
   assert.deepEqual(report.targets.map((t) => t.id), ['a', 'z']);
+  assert.deepEqual(
+    report.recallFunnel.stages.map((stage) => stage.stage),
+    ['observed', 'captured', 'eligible', 'executed', 'exact', 'minimized', 'fixed', 'guarded'],
+  );
   assert.equal(JSON.stringify(report).includes('duration'), false);
 });
 

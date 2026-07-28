@@ -29,7 +29,7 @@ This is complementary to `reproit-corpus`:
 - Do not enable a target until its setup and destructive-action surface have been
   reviewed. Never add real credentials or personal data.
 
-## Quick Start
+## Run a campaign
 
 Build Reproit first:
 
@@ -89,28 +89,6 @@ smoke set; heavier desktop/mobile targets remain disabled until their host worke
 is available. Current coverage includes web, TUI, Electron, Tauri, Flutter,
 Android, and WinUI applications.
 
-### GitHub discovery
-
-Generate a deterministic review queue from GitHub's repository API:
-
-```sh
-GITHUB_TOKEN=... npm run discover -- --min-stars 5000 --per-search 20
-npm run import
-```
-
-`GITHUB_TOKEN` is optional but recommended because anonymous API requests have a
-much lower rate limit. The token is read only from the environment and is never
-written. Discovery searches supported framework topics, rejects forks, archived
-projects, missing or ambiguous licenses, and repositories below the star
-threshold, then resolves each default branch to a full commit SHA. Results are
-sorted deterministically in the gitignored `candidates.json`.
-
-Import skips repositories already in `targets.json`, resolves ID collisions, and
-adds candidates with `enabled: false` and `needsConfiguration: true`. These
-entries cannot be enabled until their build, local launch target, permissions,
-and destructive-action surface have been reviewed and configured. Framework
-labels come from explicit discovery queries rather than repository-name guesses.
-
 Required fields:
 
 - stable `id` and `platform`;
@@ -156,10 +134,12 @@ Evidence and reproduction have independent vocabularies:
 - reproduction: `reproduced`, `not_reproduced`, `stale`, or `flaky`;
 - missing structured replay output: internal `could_not_replay`.
 
-`reports/latest.json` is schema version 2. Candidate promotion records include
-the pinned, fixed, and current-main revisions, shrink status, replay counts,
-exact observation counters, and a fail-closed gate map. A candidate remains
-`needs_evidence` until all of the following are independently recorded:
+`reports/latest.json` is schema version 3. It records the cumulative recall
+funnel from observed, captured, eligible, executed, exact, minimized, fixed, to
+guarded, including the largest measured drop-off. Candidate promotion records
+include the pinned, fixed, and current-main revisions, shrink status, replay
+counts, exact observation counters, and a fail-closed gate map. A candidate
+remains `needs_evidence` until all of the following are independently recorded:
 
 - an authoritative `VIOLATION`;
 - at least three affected-revision replays, all with the exact identity;
@@ -167,7 +147,11 @@ exact observation counters, and a fail-closed gate map. A candidate remains
 - clean launch and observation-point reachability for every affected and fixed run;
 - a verified minimized trace;
 - verified neighboring behavior, to reject over-broad oracles;
-- evaluation on the immutable pinned, fixed, and current `main` revisions;
+- independent affected and fixed application campaigns with distinct campaign
+  identities;
+- full immutable commit identities for pinned, fixed, and current `main`;
+- exact-commit native evidence with verified reset and cleanup where native
+  evidence is required;
 - manual evidence review.
 
 The harness intentionally leaves fixed, current-main, neighboring-behavior, and
@@ -186,24 +170,3 @@ Use these final review categories:
 
 Finding IDs are intentionally excluded from baseline comparison. Compare stable
 oracle/invariant/trigger fingerprints instead when extending the report schema.
-
-## Self-Hosted Cloud Dogfood
-
-The cloud workflow creates a uniquely named Compose project, bootstraps a
-throwaway app/key, checks health and readiness, runs the existing authenticated
-ingest-to-bucket-to-package smoke, scans the local dashboard, and always destroys
-containers and volumes:
-
-```sh
-npm run cloud
-```
-
-It defaults to `http://127.0.0.1:18080`. Override collisions with
-`CLOUD_PORT=18081`. Bootstrap secrets remain only in a permission-restricted,
-gitignored work directory and are never printed.
-
-The current cloud Compose stack does not yet provide a managed worker service or
-a shared `/jobs` checkout mount. Therefore this workflow validates the self-host
-API, bucket/package path, and dashboard, but does not pretend to validate remote
-job execution. Add that only after cloud and worker share a read-only target mount
-and the worker supports a bounded one-job lifecycle.
