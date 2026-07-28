@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "dog_cli_backend_root",
+  "status": "guarded",
+  "attempts": 3,
+  "controller": {
+    "repository": "https://github.com/ReproIt/reproit.git",
+    "revision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+    "sha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2"
+  },
+  "subject": {
+    "affected": {
+      "repository": "https://github.com/ReproIt/reproit.git",
+      "revision": "82cdedf1d96edf8b4b3fff50c7dd23ce75dd6d2d",
+      "sha256": "sha256:4ccffce5d7b53f66eeabbf0c08177ab9dd65bbfe51d74b4855252fff1ee640a9"
+    },
+    "fixed": {
+      "repository": "https://github.com/ReproIt/reproit.git",
+      "revision": "12733d2f106f4115f7d22b6bb7c0ec1889132bb1",
+      "sha256": "sha256:d007e615306946d5f3daab4a0474e3fcec59959610a342d369b0694321de533a"
+    }
+  },
+  "authority": {
+    "kind": "regression-test",
+    "reference": "crates/reproit/src/workflows/doctor.rs",
+    "summary": "doctor must print a non-empty absolute backend project root"
+  },
+  "expected": {
+    "identity": "doctor:blank-backend-project-root",
+    "observationPoint": "doctor/backend-project-root"
+  },
+  "provider": {
+    "id": "cli-backend-root",
+    "path": "self-dogfood/providers/cli-backend-root.mjs",
+    "sha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c"
+  },
+  "blocker": null,
+  "affectedRuns": [
+    {
+      "ordinal": 1,
+      "runId": "affected-1",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2",
+      "providerSha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c",
+      "subjectRevision": "82cdedf1d96edf8b4b3fff50c7dd23ce75dd6d2d",
+      "subjectSha256": "sha256:4ccffce5d7b53f66eeabbf0c08177ab9dd65bbfe51d74b4855252fff1ee640a9",
+      "verdict": "reproduced",
+      "observationReached": true,
+      "identity": "doctor:blank-backend-project-root",
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/affected-1.json",
+      "evidenceSha256": "sha256:61a5806990487c3f5fd84e652b867ec1af2aa712799c10c1e1a30d31a51ade7b",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 2,
+      "runId": "affected-2",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2",
+      "providerSha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c",
+      "subjectRevision": "82cdedf1d96edf8b4b3fff50c7dd23ce75dd6d2d",
+      "subjectSha256": "sha256:4ccffce5d7b53f66eeabbf0c08177ab9dd65bbfe51d74b4855252fff1ee640a9",
+      "verdict": "reproduced",
+      "observationReached": true,
+      "identity": "doctor:blank-backend-project-root",
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/affected-2.json",
+      "evidenceSha256": "sha256:891519ab85c2fbb6ba82b9b2655634c95ed75b59bcbbe767da8d51fd78cf7317",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 3,
+      "runId": "affected-3",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2",
+      "providerSha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c",
+      "subjectRevision": "82cdedf1d96edf8b4b3fff50c7dd23ce75dd6d2d",
+      "subjectSha256": "sha256:4ccffce5d7b53f66eeabbf0c08177ab9dd65bbfe51d74b4855252fff1ee640a9",
+      "verdict": "reproduced",
+      "observationReached": true,
+      "identity": "doctor:blank-backend-project-root",
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/affected-3.json",
+      "evidenceSha256": "sha256:e72615e909a651ab2e481e740d57fe83ec1c51e5c7727d9b18b3c9578ffb9223",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    }
+  ],
+  "fixedRuns": [
+    {
+      "ordinal": 1,
+      "runId": "fixed-1",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2",
+      "providerSha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c",
+      "subjectRevision": "12733d2f106f4115f7d22b6bb7c0ec1889132bb1",
+      "subjectSha256": "sha256:d007e615306946d5f3daab4a0474e3fcec59959610a342d369b0694321de533a",
+      "verdict": "not-reproduced",
+      "observationReached": true,
+      "identity": null,
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/fixed-1.json",
+      "evidenceSha256": "sha256:4dd03580deab2ec7b684bb4b8554fcdfceddbdacb682a1d7b17aee5d45375ee5",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 2,
+      "runId": "fixed-2",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2",
+      "providerSha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c",
+      "subjectRevision": "12733d2f106f4115f7d22b6bb7c0ec1889132bb1",
+      "subjectSha256": "sha256:d007e615306946d5f3daab4a0474e3fcec59959610a342d369b0694321de533a",
+      "verdict": "not-reproduced",
+      "observationReached": true,
+      "identity": null,
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/fixed-2.json",
+      "evidenceSha256": "sha256:af83fa1aec06ee30374a42b366fa37316c3737993e3f9dc4c4a1b9c2014fcb66",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 3,
+      "runId": "fixed-3",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2",
+      "providerSha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c",
+      "subjectRevision": "12733d2f106f4115f7d22b6bb7c0ec1889132bb1",
+      "subjectSha256": "sha256:d007e615306946d5f3daab4a0474e3fcec59959610a342d369b0694321de533a",
+      "verdict": "not-reproduced",
+      "observationReached": true,
+      "identity": null,
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/fixed-3.json",
+      "evidenceSha256": "sha256:f0860c49eb9fc5f46d575e45a674f43a900a7eb0cf4b15b755c98db92f2a05d0",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "affected-exact-identity",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/controls.json",
+      "evidenceSha256": "sha256:5816cf71de9d9a75cf0b0b6269f39286018a22f697931e85820fe52540cd5f02"
+    },
+    {
+      "name": "fixed-observation-reached",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/controls.json",
+      "evidenceSha256": "sha256:5816cf71de9d9a75cf0b0b6269f39286018a22f697931e85820fe52540cd5f02"
+    },
+    {
+      "name": "controller-artifact-isolated",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/controls.json",
+      "evidenceSha256": "sha256:5816cf71de9d9a75cf0b0b6269f39286018a22f697931e85820fe52540cd5f02"
+    },
+    {
+      "name": "subject-artifacts-differ",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/controls.json",
+      "evidenceSha256": "sha256:5816cf71de9d9a75cf0b0b6269f39286018a22f697931e85820fe52540cd5f02"
+    }
+  ],
+  "guard": {
+    "id": "rep_b1ab0f0eb617",
+    "path": ".reproit/repros/b1ab0f0eb617",
+    "repository": "https://github.com/ReproIt/reproit.git",
+    "status": "required",
+    "evidencePath": "self-dogfood/evidence/dog_cli_backend_root/guard.json",
+    "evidenceSha256": "sha256:be7652819901107c7f89099663db41803363e34e8111de1b534be145f9a9da15"
+  }
+}

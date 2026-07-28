@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "dog_cloud_migration_history",
+  "status": "guarded",
+  "attempts": 3,
+  "controller": {
+    "repository": "https://github.com/ReproIt/reproit.git",
+    "revision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+    "sha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc"
+  },
+  "subject": {
+    "affected": {
+      "repository": "https://github.com/ReproIt/reproit-cloud.git",
+      "revision": "955c9c4d868a634cad276833a7a95b55b3fcd677",
+      "sha256": "sha256:272b9d0174d0a807b85def4a49ac0b6ebedc407e68aafa6c006c5a2383df4d9f"
+    },
+    "fixed": {
+      "repository": "https://github.com/ReproIt/reproit-cloud.git",
+      "revision": "776250433d0f36d579b1f89d86a1a1aa3d820ed4",
+      "sha256": "sha256:a883802dffea8cb41acb7aa4b902113053e6df617160abf13fae26b8ff4dea12"
+    }
+  },
+  "authority": {
+    "kind": "database-state",
+    "reference": "src/db/migrations.rs",
+    "summary": "the migration ledger must be an exact prefix or Cloud must fail closed"
+  },
+  "expected": {
+    "identity": "cloud:migration-history-divergence",
+    "observationPoint": "cloud/control-schema-migration-ledger"
+  },
+  "provider": {
+    "id": "cloud-migration-history",
+    "path": "self-dogfood/providers/cloud-migration-history.mjs",
+    "sha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae"
+  },
+  "blocker": null,
+  "affectedRuns": [
+    {
+      "ordinal": 1,
+      "runId": "affected-1",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc",
+      "providerSha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae",
+      "subjectRevision": "955c9c4d868a634cad276833a7a95b55b3fcd677",
+      "subjectSha256": "sha256:272b9d0174d0a807b85def4a49ac0b6ebedc407e68aafa6c006c5a2383df4d9f",
+      "verdict": "reproduced",
+      "observationReached": true,
+      "identity": "cloud:migration-history-divergence",
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/affected-1.json",
+      "evidenceSha256": "sha256:5cefd78c0dd35384b8ca21c8d9bd546023a4efa3225762dc5e01ee728849f1e2",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 2,
+      "runId": "affected-2",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc",
+      "providerSha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae",
+      "subjectRevision": "955c9c4d868a634cad276833a7a95b55b3fcd677",
+      "subjectSha256": "sha256:272b9d0174d0a807b85def4a49ac0b6ebedc407e68aafa6c006c5a2383df4d9f",
+      "verdict": "reproduced",
+      "observationReached": true,
+      "identity": "cloud:migration-history-divergence",
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/affected-2.json",
+      "evidenceSha256": "sha256:f05ceea63cac1b56c6dc898571a8fe0133e9f34c8507b2684c4a79782fc74e5a",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 3,
+      "runId": "affected-3",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc",
+      "providerSha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae",
+      "subjectRevision": "955c9c4d868a634cad276833a7a95b55b3fcd677",
+      "subjectSha256": "sha256:272b9d0174d0a807b85def4a49ac0b6ebedc407e68aafa6c006c5a2383df4d9f",
+      "verdict": "reproduced",
+      "observationReached": true,
+      "identity": "cloud:migration-history-divergence",
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/affected-3.json",
+      "evidenceSha256": "sha256:772896df4272bebe90718b638e5a8499df4ebed93cdc8911c014f0ae4208c554",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    }
+  ],
+  "fixedRuns": [
+    {
+      "ordinal": 1,
+      "runId": "fixed-1",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc",
+      "providerSha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae",
+      "subjectRevision": "776250433d0f36d579b1f89d86a1a1aa3d820ed4",
+      "subjectSha256": "sha256:a883802dffea8cb41acb7aa4b902113053e6df617160abf13fae26b8ff4dea12",
+      "verdict": "not-reproduced",
+      "observationReached": true,
+      "identity": null,
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/fixed-1.json",
+      "evidenceSha256": "sha256:157b979e5c60706f85dc13c69299f56a805449f40e4f40524dfc0a45e6f351c9",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 2,
+      "runId": "fixed-2",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc",
+      "providerSha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae",
+      "subjectRevision": "776250433d0f36d579b1f89d86a1a1aa3d820ed4",
+      "subjectSha256": "sha256:a883802dffea8cb41acb7aa4b902113053e6df617160abf13fae26b8ff4dea12",
+      "verdict": "not-reproduced",
+      "observationReached": true,
+      "identity": null,
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/fixed-2.json",
+      "evidenceSha256": "sha256:83dd78d0536b8cb3d0e252da881e202ef81dde18f088affc909b3bcd60041548",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    {
+      "ordinal": 3,
+      "runId": "fixed-3",
+      "controllerRevision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+      "controllerSha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc",
+      "providerSha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae",
+      "subjectRevision": "776250433d0f36d579b1f89d86a1a1aa3d820ed4",
+      "subjectSha256": "sha256:a883802dffea8cb41acb7aa4b902113053e6df617160abf13fae26b8ff4dea12",
+      "verdict": "not-reproduced",
+      "observationReached": true,
+      "identity": null,
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/fixed-3.json",
+      "evidenceSha256": "sha256:67b320022eba4acf4c837d09fa84a989791be769458f92e0d3191905ad8d5dfd",
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    }
+  ],
+  "controls": [
+    {
+      "name": "affected-exact-identity",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/controls.json",
+      "evidenceSha256": "sha256:a78cab56d8f690b8ffafeebdc2812831c25f791672710e80045a1513eff0ecea"
+    },
+    {
+      "name": "fixed-observation-reached",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/controls.json",
+      "evidenceSha256": "sha256:a78cab56d8f690b8ffafeebdc2812831c25f791672710e80045a1513eff0ecea"
+    },
+    {
+      "name": "controller-artifact-isolated",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/controls.json",
+      "evidenceSha256": "sha256:a78cab56d8f690b8ffafeebdc2812831c25f791672710e80045a1513eff0ecea"
+    },
+    {
+      "name": "subject-artifacts-differ",
+      "passed": true,
+      "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/controls.json",
+      "evidenceSha256": "sha256:a78cab56d8f690b8ffafeebdc2812831c25f791672710e80045a1513eff0ecea"
+    }
+  ],
+  "guard": {
+    "id": "rep_40f619ef4a2c",
+    "path": ".reproit/repros/40f619ef4a2c",
+    "repository": "https://github.com/ReproIt/reproit-cloud.git",
+    "status": "required",
+    "evidencePath": "self-dogfood/evidence/dog_cloud_migration_history/guard.json",
+    "evidenceSha256": "sha256:a27cf3f3d0c32efa8dcd833b9f90ebfd595fd618ed8208625252278237dced1b"
+  }
+}

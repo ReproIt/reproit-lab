@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "caseId": "dog_cloud_migration_history",
+  "runId": "fixed-2",
+  "role": "fixed",
+  "controller": {
+    "revision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+    "sha256": "sha256:b1ac7fe1d78886806f8677cf10dce78134bffacac3c622801096c9a5cbdaa3dc"
+  },
+  "provider": {
+    "id": "cloud-migration-history",
+    "sha256": "sha256:f2195669b70e13f0b7a63ae72f015518c96533c31653ccba1ce1fce39becc1ae"
+  },
+  "subject": {
+    "revision": "776250433d0f36d579b1f89d86a1a1aa3d820ed4",
+    "sha256": "sha256:a883802dffea8cb41acb7aa4b902113053e6df617160abf13fae26b8ff4dea12"
+  },
+  "controllerExecution": {
+    "exitCode": 0,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 2361,
+    "stdoutSha256": "sha256:dded1729d8ba1b2e7defaf576f62ac2abd64b5ce936c60cce352976dd013c28c",
+    "stderrSha256": "sha256:8976cdf6ab3ffeca3d3d2e73656f792c2061946bb1659664f76d47b734daec29",
+    "stdoutTruncated": false,
+    "stderrTruncated": false,
+    "cleanupAttempted": true,
+    "cleanupPassed": true,
+    "result": {
+      "batchId": "cb_124781f1370fbc39",
+      "cloudOccurrenceId": null,
+      "command": "capture",
+      "directory": "$RUN_ROOT/.reproit/captures/cb_124781f1370fbc39",
+      "occurrenceId": null,
+      "process": {
+        "exitCode": 0,
+        "interrupted": false,
+        "signal": null,
+        "timedOut": false
+      },
+      "streams": {
+        "stderrBytes": 0,
+        "stdoutBytes": 84
+      }
+    }
+  },
+  "providerEvidence": {
+    "schemaVersion": 1,
+    "providerId": "cloud-migration-history",
+    "subject": {
+      "revision": "776250433d0f36d579b1f89d86a1a1aa3d820ed4",
+      "sha256": "sha256:a883802dffea8cb41acb7aa4b902113053e6df617160abf13fae26b8ff4dea12"
+    },
+    "command": [
+      "$SUBJECT",
+      "tenants"
+    ],
+    "execution": {
+      "exitCode": 1,
+      "signal": null,
+      "timedOut": false,
+      "durationMs": 109,
+      "stdoutSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderrSha256": "sha256:2b97226af4d0564d7f7097ae2b64298fc61453611e38576fc843a3778f3c9ab7",
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "error": null,
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    "observation": {
+      "point": "cloud/control-schema-migration-ledger",
+      "reached": true,
+      "seededHistory": "99:unknown-history"
+    },
+    "verdict": "not-reproduced",
+    "identity": null,
+    "controlsPassed": true
+  }
+}

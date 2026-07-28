@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "caseId": "dog_cloud_migration_history",
+  "checks": {
+    "affectedExactIdentity": true,
+    "fixedObservationReached": true,
+    "controllerArtifactIsolated": true,
+    "subjectArtifactsDiffer": true
+  }
+}

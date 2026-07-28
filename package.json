@@ -9,7 +9,11 @@
     "import": "node src/discovery.mjs import",
     "campaign:100": "node src/campaign100.mjs",
     "review": "node src/review.mjs",
+    "dogfood": "node src/self-dogfood-cli.mjs",
+    "dogfood:guard": "node src/self-dogfood-guard.mjs",
+    "dogfood:run": "node src/self-dogfood-runner.mjs run",
     "test": "node --test tests/*.test.mjs",
-    "cloud": "bash scripts/cloud-dogfood.sh"
+    "cloud": "bash scripts/cloud-dogfood.sh",
+    "qualify": "node src/target-qualification.mjs"
   }
 }

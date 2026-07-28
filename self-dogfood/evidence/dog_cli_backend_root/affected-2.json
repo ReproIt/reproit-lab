@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "caseId": "dog_cli_backend_root",
+  "runId": "affected-2",
+  "role": "affected",
+  "controller": {
+    "revision": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+    "sha256": "sha256:d578e43832ade56e66c9a4558db9e3bf602586b337afa1578dec3137c94817f2"
+  },
+  "provider": {
+    "id": "cli-backend-root",
+    "sha256": "sha256:e22ff6eed2ef1e46df2c248f09f3105acbbd3e3b28532084f45ea034bc123f5c"
+  },
+  "subject": {
+    "revision": "82cdedf1d96edf8b4b3fff50c7dd23ce75dd6d2d",
+    "sha256": "sha256:4ccffce5d7b53f66eeabbf0c08177ab9dd65bbfe51d74b4855252fff1ee640a9"
+  },
+  "controllerExecution": {
+    "exitCode": 17,
+    "signal": null,
+    "timedOut": false,
+    "durationMs": 200,
+    "stdoutSha256": "sha256:648d9decae906e39ec20c8b351507994a25cac69d36c41f56e7b2e5b3c7320b6",
+    "stderrSha256": "sha256:d86af10cf27a632084b5d1d4e19fa8cc0f705466b3aa2eeb9fcf97ca1f3f5c4d",
+    "stdoutTruncated": false,
+    "stderrTruncated": false,
+    "cleanupAttempted": true,
+    "cleanupPassed": true,
+    "result": {
+      "batchId": "cb_97717f73009fe70e",
+      "cloudOccurrenceId": null,
+      "command": "capture",
+      "directory": "$RUN_ROOT/.reproit/captures/cb_97717f73009fe70e",
+      "occurrenceId": "occ_ff640a68721a4756",
+      "process": {
+        "exitCode": 17,
+        "interrupted": false,
+        "signal": null,
+        "timedOut": false
+      },
+      "streams": {
+        "stderrBytes": 0,
+        "stdoutBytes": 104
+      }
+    }
+  },
+  "providerEvidence": {
+    "schemaVersion": 1,
+    "providerId": "cli-backend-root",
+    "subject": {
+      "revision": "82cdedf1d96edf8b4b3fff50c7dd23ce75dd6d2d",
+      "sha256": "sha256:4ccffce5d7b53f66eeabbf0c08177ab9dd65bbfe51d74b4855252fff1ee640a9"
+    },
+    "command": [
+      "$SUBJECT",
+      "--config",
+      "reproit.yaml",
+      "--json",
+      "doctor"
+    ],
+    "execution": {
+      "exitCode": 0,
+      "signal": null,
+      "timedOut": false,
+      "durationMs": 18,
+      "stdoutSha256": "sha256:9803a0eb8befe783a425eac0b67085d82c9067419dddf9cc47d49ac0dcb01280",
+      "stderrSha256": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdoutTruncated": false,
+      "stderrTruncated": false,
+      "error": null,
+      "cleanupAttempted": true,
+      "cleanupPassed": true
+    },
+    "observation": {
+      "point": "doctor/backend-project-root",
+      "reached": true,
+      "configDetail": "backend project root <empty>",
+      "schemaDetail": "openapi.yaml (1 operation(s))"
+    },
+    "verdict": "reproduced",
+    "identity": "doctor:blank-backend-project-root",
+    "controlsPassed": true
+  }
+}

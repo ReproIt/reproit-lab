@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "caseId": "dog_cli_backend_root",
+  "guard": {
+    "id": "rep_b1ab0f0eb617",
+    "path": ".reproit/repros/b1ab0f0eb617",
+    "repository": "https://github.com/ReproIt/reproit.git",
+    "status": "required"
+  },
+  "sourceState": {
+    "head": "2df687cc0a762ef647a36caf98077bb22e1e1572",
+    "dirty": true,
+    "status": [
+      "M crates/reproit/src/adapters/execution.rs",
+      " M crates/reproit/src/adapters/execution/runner.rs",
+      " M crates/reproit/src/adapters/execution/runner/automatic.rs",
+      " M crates/reproit/src/adapters/execution/runner/model.rs",
+      " M crates/reproit/src/adapters/execution/runner/tests.rs",
+      " M crates/reproit/src/interface/cli/args.rs",
+      " M crates/reproit/src/interface/cli/args/tests.rs",
+      " M crates/reproit/src/workflows/backend_target.rs",
+      " M crates/reproit/src/workflows/bundle.rs",
+      " M crates/reproit/src/workflows/command_capture.rs",
+      " M crates/reproit/src/workflows/mod.rs",
+      "?? .reproit/capsule.key",
+      "?? .reproit/repros/",
+      "?? crates/reproit/tests/occurrence_keep.rs",
+      "?? validation/self-dogfood/"
+    ],
+    "diffSha256": "sha256:f0865781ece4a083fd2ce91eca1f13240450d819b329ad49ed55e298b179dcea"
+  },
+  "artifacts": {
+    "binary": "sha256:daacf7bf80963201acd2a00a47026b2dcf90229c0cec6f462f022be8dd1ceea8",
+    "meta": "sha256:548bc5b58a3d14f39ed08a34799b894e29e688907614cb22675b501310e20b1b",
+    "package": "sha256:e068a6c1ee9921a990368ea55fcd7c6462596663d7db776789f6900dd43fcf84",
+    "plan": "sha256:0b1f9af96ab32cc36dd44d9001a8cbf44ad49891ad02532328c1c0b0ee659a7f",
+    "providerCatalog": "sha256:41e55b826ff6f58fa4ef2e145ccfbf93580ca5aa176652c9bb6dac7aaf158f49",
+    "providerSource": "sha256:c0f59bef03edcbea1737b934a2bbaebaac490c43d5de67001fc51f4926bde779"
+  },
+  "check": {
+    "command": "check",
+    "id": "rep_b1ab0f0eb617",
+    "occurrence": "occ_6afb619408a0fe3c",
+    "outcome": "pass",
+    "plan": "plan_5f679757d55c6411",
+    "promoted": false,
+    "runs": [
+      {
+        "occurrenceId": "occ_6afb619408a0fe3c",
+        "phases": [
+          {
+            "detail": "1 trusted provider(s)",
+            "phase": "validate",
+            "status": "passed"
+          },
+          {
+            "detail": "no provider",
+            "phase": "reserve",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "reset",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "build",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "seed",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "launch",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "readiness",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "debug",
+            "status": "skipped"
+          },
+          {
+            "detail": "1 provider run(s)",
+            "phase": "trigger",
+            "status": "passed"
+          },
+          {
+            "detail": "no provider",
+            "phase": "observe",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "retain",
+            "status": "skipped"
+          },
+          {
+            "detail": "owned cleanup attempted",
+            "phase": "cleanup",
+            "status": "passed"
+          }
+        ],
+        "planId": "plan_5f679757d55c6411",
+        "providerRuns": [
+          {
+            "exitCode": 0,
+            "observationMatched": false,
+            "outputTruncated": false,
+            "phase": "trigger",
+            "providerId": "local-occ_6afb619408a0fe3c",
+            "timedOut": false
+          }
+        ],
+        "verdict": "not_reproduced"
+      },
+      {
+        "occurrenceId": "occ_6afb619408a0fe3c",
+        "phases": [
+          {
+            "detail": "1 trusted provider(s)",
+            "phase": "validate",
+            "status": "passed"
+          },
+          {
+            "detail": "no provider",
+            "phase": "reserve",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "reset",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "build",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "seed",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "launch",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "readiness",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "debug",
+            "status": "skipped"
+          },
+          {
+            "detail": "1 provider run(s)",
+            "phase": "trigger",
+            "status": "passed"
+          },
+          {
+            "detail": "no provider",
+            "phase": "observe",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "retain",
+            "status": "skipped"
+          },
+          {
+            "detail": "owned cleanup attempted",
+            "phase": "cleanup",
+            "status": "passed"
+          }
+        ],
+        "planId": "plan_5f679757d55c6411",
+        "providerRuns": [
+          {
+            "exitCode": 0,
+            "observationMatched": false,
+            "outputTruncated": false,
+            "phase": "trigger",
+            "providerId": "local-occ_6afb619408a0fe3c",
+            "timedOut": false
+          }
+        ],
+        "verdict": "not_reproduced"
+      },
+      {
+        "occurrenceId": "occ_6afb619408a0fe3c",
+        "phases": [
+          {
+            "detail": "1 trusted provider(s)",
+            "phase": "validate",
+            "status": "passed"
+          },
+          {
+            "detail": "no provider",
+            "phase": "reserve",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "reset",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "build",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "seed",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "launch",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "readiness",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "debug",
+            "status": "skipped"
+          },
+          {
+            "detail": "1 provider run(s)",
+            "phase": "trigger",
+            "status": "passed"
+          },
+          {
+            "detail": "no provider",
+            "phase": "observe",
+            "status": "skipped"
+          },
+          {
+            "detail": "no provider",
+            "phase": "retain",
+            "status": "skipped"
+          },
+          {
+            "detail": "owned cleanup attempted",
+            "phase": "cleanup",
+            "status": "passed"
+          }
+        ],
+        "planId": "plan_5f679757d55c6411",
+        "providerRuns": [
+          {
+            "exitCode": 0,
+            "observationMatched": false,
+            "outputTruncated": false,
+            "phase": "trigger",
+            "providerId": "local-occ_6afb619408a0fe3c",
+            "timedOut": false
+          }
+        ],
+        "verdict": "not_reproduced"
+      }
+    ],
+    "verdicts": [
+      "not_reproduced",
+      "not_reproduced",
+      "not_reproduced"
+    ],
+    "verification": {
+      "cleanLaunchRuns": 3,
+      "contract": "exact-observation-v1",
+      "exactIdentityRuns": 0,
+      "observationReachedRuns": 3
+    }
+  }
+}

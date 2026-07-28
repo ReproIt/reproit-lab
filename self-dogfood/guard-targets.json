@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "targets": {
+    "cli-backend-root": {
+      "caseId": "dog_cli_backend_root",
+      "casePath": "self-dogfood/cases/dog_cli_backend_root.json",
+      "guardId": "rep_b1ab0f0eb617",
+      "repositoryRoot": "../reproit-cli",
+      "repositoryUrl": "https://github.com/ReproIt/reproit.git",
+      "binaryPath": "../reproit-cli/target/debug/reproit",
+      "providerSource": "validation/self-dogfood/cli-backend-root.mjs",
+      "invocation": "explicit",
+      "timeoutMs": 300000
+    },
+    "cloud-migration-history": {
+      "caseId": "dog_cloud_migration_history",
+      "casePath": "self-dogfood/cases/dog_cloud_migration_history.json",
+      "guardId": "rep_40f619ef4a2c",
+      "repositoryRoot": "../reproit-cloud",
+      "repositoryUrl": "https://github.com/ReproIt/reproit-cloud.git",
+      "binaryPath": "../reproit-cli/target/debug/reproit",
+      "providerSource": "validation/self-dogfood/migration-history-divergence.mjs",
+      "invocation": "suite",
+      "timeoutMs": 1800000
+    }
+  }
+}

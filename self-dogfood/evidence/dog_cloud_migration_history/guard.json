@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "caseId": "dog_cloud_migration_history",
+  "target": "cloud-migration-history",
+  "guard": {
+    "id": "rep_40f619ef4a2c",
+    "path": ".reproit/repros/40f619ef4a2c",
+    "repository": "https://github.com/ReproIt/reproit-cloud.git",
+    "status": "required"
+  },
+  "invocation": {
+    "mode": "suite",
+    "argv": [
+      "reproit",
+      "--json",
+      "--yes",
+      "check",
+      "--strict",
+      "--runs",
+      "3"
+    ],
+    "cwd": "repository root",
+    "runs": 3,
+    "timeoutMs": 1800000,
+    "durationMs": 6792
+  },
+  "sourceState": {
+    "head": "3a806b300a621a789ba74dc9c2b2555feb31f9ff",
+    "dirty": true,
+    "status": [
+      "M .gitignore",
+      "?? .reproit/",
+      "?? validation/self-dogfood/"
+    ],
+    "diffSha256": "sha256:132c5c36bc1c560913190122f6a00368e120991d0b67eb1fc14ff955782b7e24"
+  },
+  "artifacts": {
+    "binary": "sha256:daacf7bf80963201acd2a00a47026b2dcf90229c0cec6f462f022be8dd1ceea8",
+    "capsule-id": "sha256:a1d8b58f9efd0327a6a5422fe12f3e476667cc9c13aec2531e1b05633eb3e9a9",
+    "meta.json": "sha256:0012840eb86b86e5aa09b1cf90a94803af68caa93a5cc33aca181e21845db0e3",
+    "package.json": "sha256:4a65e5823f61da8a00b9ff51c9b78b6666e3e140f1735c52623d2d96ffd49069",
+    "plan.json": "sha256:20adf8983949021a155ab510ff1a90834b1b4a84063609ce84c2ffb08d60c96a",
+    "providers.yaml": "sha256:9f5c154419bbd52684f7756936d0559dc417d58bdac8cc371dcf8c6c909b57bc",
+    "replay.json": "sha256:f911e1fc48e3f6e2f9dad12d2d7c4399d124a1fd7553678475074ccc24000e62",
+    "providerSource": "sha256:f2ecc356d7563bb4437030a693c884110b9043ee27989f1721366ee5e2aa5d54"
+  },
+  "verdict": {
+    "invocation": "suite",
+    "guardId": "rep_40f619ef4a2c",
+    "suiteOutcome": "pass",
+    "outcome": "pass",
+    "verdicts": [
+      "not_reproduced",
+      "not_reproduced",
+      "not_reproduced"
+    ],
+    "verification": {
+      "cleanLaunchRuns": 3,
+      "contract": "exact-observation-v1",
+      "exactIdentityRuns": 0,
+      "observationReachedRuns": 3
+    }
+  },
+  "check": {
+    "command": "check",
+    "exit": 0,
+    "outcome": "pass",
+    "repros": [
+      {
+        "alias": "self-dogfood-cloud-migration-history",
+        "evidence": "/Users/obsidian/code/idea/reproit/reproit-cloud/.reproit/repros/40f619ef4a2c/plan-runs",
+        "exit": 0,
+        "green": 3,
+        "id": "rep_40f619ef4a2c",
+        "kind": "repro",
+        "outcome": "pass",
+        "plan": "plan_f4c6e4ba101ab5b8",
+        "promoted": false,
+        "rate": "3/3",
+        "status": "required",
+        "total": 3,
+        "verdicts": [
+          "not_reproduced",
+          "not_reproduced",
+          "not_reproduced"
+        ],
+        "verification": {
+          "cleanLaunchRuns": 3,
+          "contract": "exact-observation-v1",
+          "exactIdentityRuns": 0,
+          "observationReachedRuns": 3
+        }
+      }
+    ]
+  }
+}

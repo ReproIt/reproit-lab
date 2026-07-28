@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "caseId": "dog_cli_backend_root",
+  "checks": {
+    "affectedExactIdentity": true,
+    "fixedObservationReached": true,
+    "controllerArtifactIsolated": true,
+    "subjectArtifactsDiffer": true
+  }
+}
