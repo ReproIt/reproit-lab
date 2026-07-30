@@ -54,7 +54,7 @@ function killProcessGroup(child, signal) {
   }
 }
 
-function runCommand(argv, options = {}) {
+export function runCommand(argv, options = {}) {
   const timeoutMs = options.timeoutMs ?? COMMAND_TIMEOUT_MS;
   if (!Array.isArray(argv) || argv.length === 0 || argv.length > 128) {
     throw new Error('command argv must contain 1..128 entries');
@@ -125,7 +125,7 @@ function runCommand(argv, options = {}) {
   });
 }
 
-function requireSuccessfulCommand(command, label) {
+export function requireSuccessfulCommand(command, label) {
   if (
     command.exitCode !== 0
     || command.timedOut
@@ -139,7 +139,7 @@ function requireSuccessfulCommand(command, label) {
   }
 }
 
-function buildEnvironment(targetDirectory) {
+export function buildEnvironment(targetDirectory) {
   const names = [
     'CARGO_HOME',
     'DEVELOPER_DIR',
@@ -161,7 +161,7 @@ function buildEnvironment(targetDirectory) {
   return environment;
 }
 
-function controllerEnvironment(homePath) {
+export function controllerEnvironment(homePath) {
   const environment = {
     HOME: homePath,
     LANG: 'C.UTF-8',
@@ -251,7 +251,7 @@ function sanitizeString(value, replacements) {
   return sanitized;
 }
 
-function sanitizeValue(value, replacements) {
+export function sanitizeValue(value, replacements) {
   if (typeof value === 'string') return sanitizeString(value, replacements);
   if (Array.isArray(value)) return value.map((entry) => sanitizeValue(entry, replacements));
   if (!value || typeof value !== 'object') return value;
@@ -268,7 +268,7 @@ function parseControllerOutput(command) {
   }
 }
 
-function validateProviderEvidence(evidence, subject, expectedVerdict, provider) {
+export function validateProviderEvidence(evidence, subject, expectedVerdict, provider) {
   const expectedIdentity = expectedVerdict === 'reproduced' ? provider.identity : null;
   if (
     evidence?.schemaVersion !== 1
@@ -685,7 +685,9 @@ async function main(argv) {
   await runCampaign(providerPath);
 }
 
-main(process.argv.slice(2)).catch((error) => {
-  process.stderr.write(`self-dogfood runner: ${error.message}\n`);
-  process.exitCode = 1;
-});
+if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
+  main(process.argv.slice(2)).catch((error) => {
+    process.stderr.write(`self-dogfood runner: ${error.message}\n`);
+    process.exitCode = 1;
+  });
+}
