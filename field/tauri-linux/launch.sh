@@ -5,11 +5,23 @@
 # to the probe.
 #
 # The application under test is supplied by the campaign, not hard-coded here.
+#
+# The screen is larger than any window the probe asks for: the cc-switch window
+# is 1000x650 by configuration, which leaves most of the preset grid outside the
+# viewport, and the probe resizes to 1600x1100 so the same preset is pressed at
+# the same place every run.
+#
+# HOME is redirected into the container's own temporary directory. cc-switch
+# rewrites ~/.claude and ~/.codex, and a campaign must never write outside the
+# disposable worker.
 set -euo pipefail
 
 : "${APP_BIN:?}" "${SCENARIO:?}"
 
-Xvfb :99 -screen 0 1280x800x24 >/tmp/xvfb.log 2>&1 &
+export HOME=/tmp/home
+mkdir -p "$HOME"
+
+Xvfb :99 -screen 0 1920x1200x24 >/tmp/xvfb.log 2>&1 &
 export DISPLAY=:99
 export XDG_RUNTIME_DIR=/tmp/xdg
 mkdir -p "$XDG_RUNTIME_DIR" && chmod 700 "$XDG_RUNTIME_DIR"
